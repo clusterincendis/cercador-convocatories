@@ -285,8 +285,13 @@ def ted():
         dls = sorted(d for d in (iso_date(x) for x in (dl if isinstance(dl, list) else [dl])) if d)
         tanca = dls[-1] if dls else None
         tit = first_text(r.get("notice-title"))
+        tit = tit.split(" – ")[-1].strip() if tit.count(" – ") >= 2 else tit  # treu «País – CPV –»
         pais = first_text(r.get("buyer-country"))
         place = json.dumps(r.get("place-of-performance") or "")
+        if pais == "FRA" and not any(reg in place for reg in cfg.get("regions_franca", [])):
+            continue
+        if not relevant(tit, cpv_list(r.get("classification-cpv"))):
+            continue
         if pais == "ESP":
             amb = "Catalunya" if "ES51" in place else "Estat"
         else:
@@ -352,7 +357,14 @@ def bdns():
             except Exception:
                 pass
             nivel1 = norm(r.get("nivel1") or "")
-            amb = "Estat" if "estado" in nivel1 else ("Catalunya" if "catalu" in norm(org) else ("Local" if "local" in nivel1 else "Estat"))
+            o = norm(org)
+            catala = any(k in o for k in ["catalu", "barcelona", "girona", "lleida", "lerida", "tarragona"])
+            if "estado" in nivel1:
+                amb = "Estat"
+            elif catala:
+                amb = "Local" if "local" in nivel1 else "Catalunya"
+            else:
+                continue  # altres comunitats autònomes: fora d'abast
             out.append({
                 "id": f"bdns-{num}",
                 "tip": "Subvenció o ajut",
@@ -375,6 +387,13 @@ def bdns():
 
 
 # ---------------------------------------------------------------- execució
+def vigent(it):
+    """Oberta avui, o sense termini però publicada fa menys de 60 dies."""
+    if it.get("tanca"):
+        return it["tanca"][:10] >= TODAY.isoformat()
+    return (it.get("pub") or TODAY.isoformat()) >= (TODAY - timedelta(days=60)).isoformat()
+
+
 def main():
     previ = {}
     if OUT.exists():
@@ -385,7 +404,7 @@ def main():
     nous, estat = {}, {}
     for nom, fn in [("CIDO contractació", cido_contractes), ("CIDO subvencions", cido_subvencions), ("TED", ted), ("BDNS", bdns)]:
         try:
-            items = fn()
+            items = [it for it in fn() if vigent(it)]
             estat[nom] = {"ok": True, "n": len(items)}
             for it in items:
                 it["vist"] = TODAY.isoformat()
