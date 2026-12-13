@@ -1,0 +1,418 @@
+#!/usr/bin/env python3
+"""Recollida diària de convocatòries de seguretat contra incendis per al CLÚSIC.
+
+Fonts: CIDO (Diputació de Barcelona: contractació i subvencions de tot Catalunya),
+TED (Unió Europea) i BDNS (Base de Dades Nacional de Subvencions).
+Només fa servir la biblioteca estàndard de Python. Escriu docs/data.json i docs/diagnostic.json.
+"""
+import json, re, sys, time, unicodedata, urllib.request, urllib.parse, urllib.error
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+CFG = json.loads((ROOT / "collector" / "config.json").read_text(encoding="utf-8"))
+OUT = ROOT / "docs" / "data.json"
+DIAG = ROOT / "docs" / "diagnostic.json"
+TODAY = datetime.now(timezone.utc).date()
+UA = "CLUSIC-cercador-convocatories/1.0 (+https://clusterincendis.com)"
+diag = {"execucio": datetime.now(timezone.utc).isoformat(timespec="seconds"), "fonts": {}}
+
+
+def norm(s):
+    s = unicodedata.normalize("NFD", str(s or "").lower())
+    return "".join(c for c in s if unicodedata.category(c) != "Mn")
+
+
+KW = [norm(k) for k in CFG["paraules_clau"]]
+EXC = [norm(k) for k in CFG["exclusions"]]
+TEM = {t: [norm(k) for k in ks] for t, ks in CFG["tematiques"].items()}
+CPV = CFG["cpv_sector"]
+
+
+def http(url, data=None, headers=None, tries=3):
+    h = {"User-Agent": UA, "Accept": "application/json"}
+    h.update(headers or {})
+    body = json.dumps(data).encode() if data is not None else None
+    if body is not None:
+        h["Content-Type"] = "application/json"
+    last = None
+    for i in range(tries):
+        try:
+            req = urllib.request.Request(url, data=body, headers=h, method="POST" if body else "GET")
+            with urllib.request.urlopen(req, timeout=60) as r:
+                return json.loads(r.read().decode("utf-8"))
+        except urllib.error.HTTPError as e:
+            last = f"HTTP {e.code}: {e.read()[:300]!r}"
+            if e.code in (400, 401, 403, 404):
+                break
+        except Exception as e:  # xarxa, temps d'espera, JSON
+            last = repr(e)
+        time.sleep(3 * (i + 1))
+    raise RuntimeError(last)
+
+
+def cpv_list(v):
+    if not v:
+        return []
+    if isinstance(v, dict):
+        v = list(v.values())
+    if isinstance(v, (list, tuple)):
+        out = []
+        for x in v:
+            out += cpv_list(x)
+        return out
+    return re.findall(r"\d{8}", str(v))
+
+
+def relevant(title, cpvs, extra=""):
+    t = norm(title + " " + extra)
+    if any(e in t for e in EXC):
+        return False
+    if any(c.startswith(p) for c in cpvs for p in CPV):
+        return True
+    return any(hit(k, t) for k in KW)
+
+
+def hit(k, t):
+    """Coincidència d'una paraula clau: les curtes (PCI, BIE, EPI...) han de ser paraula sencera."""
+    if len(k) <= 4:
+        return re.search(r"(^|[^a-z0-9])" + re.escape(k) + r"([^a-z0-9]|$)", t) is not None
+    return re.search(r"(^|[^a-z0-9])" + re.escape(k), t) is not None
+
+
+def tematiques(text):
+    t = norm(text)
+    out = [name for name, ks in TEM.items() if any(hit(k, t) for k in ks)]
+    return out or ["Manteniment i inspecció (RIPCI)"] if "manten" in t else out
+
+
+def destinataris(text, tip, tipus_contracte=""):
+    t = norm(text + " " + tipus_contracte)
+    d = set()
+    if tip == "Subvenció o ajut":
+        if any(k in t for k in ["ajuntament", "ens local", "entidades locales", "municipi", "ayuntamiento"]):
+            d.add("Ens locals (oportunitat indirecta)")
+        d.add("Qualsevol empresa o pime")
+        return sorted(d)
+    if any(k in t for k in ["manten", "revisi", "conservaci", "instal", "obra", "reparaci"]):
+        d.add("Instal·ladores i mantenidores")
+    if any(k in t for k in ["subministr", "suministr", "adquisici", "recanvi", "recambio", "vehicle", "vehiculo", "remolc"]):
+        d.add("Fabricants i distribuïdors")
+    if any(k in t for k in ["redacci", "projecte", "proyecto", "direcci", "consultor", "estudi", "assistencia tecnica", "assistència tècnica", "enginyer", "ingenier"]):
+        d.add("Enginyeries i consultories")
+    if any(k in t for k in ["formaci", "curs", "capacitaci"]):
+        d.add("Centres formatius")
+    if any(k in t for k in ["inspecci", "control"]):
+        d.add("Organismes de control")
+    return sorted(d) or ["Qualsevol empresa o pime"]
+
+
+def ambit_catala(org):
+    o = norm(org)
+    if "diputacio" in o:
+        return "Provincial (Diputació)"
+    if any(k in o for k in ["ajuntament", "consell comarcal", "mancomunitat", "consorci", "entitat municipal", "area metropolitana", "patronat municipal", "institut municipal"]):
+        return "Local"
+    return "Catalunya"
+
+
+def iso_date(v):
+    if not v:
+        return None
+    s = str(v)
+    m = re.search(r"(\d{4})-(\d{2})-(\d{2})", s)
+    if m:
+        return m.group(0)
+    m = re.search(r"(\d{2})/(\d{2})/(\d{4})", s)
+    if m:
+        return f"{m.group(3)}-{m.group(2)}-{m.group(1)}"
+    m = re.search(r"(\d{4})(\d{2})(\d{2})", s)
+    if m:
+        return f"{m.group(1)}-{m.group(2)}-{m.group(3)}"
+    return None
+
+
+def money(v):
+    if v in (None, ""):
+        return None
+    if isinstance(v, (int, float)):
+        return float(v)
+    s = str(v).strip().replace("€", "").replace(" ", "")
+    if re.search(r",\d{1,2}$", s):
+        s = s.replace(".", "").replace(",", ".")
+    try:
+        return float(re.sub(r"[^\d.]", "", s))
+    except ValueError:
+        return None
+
+
+def first_text(v, langs=("cat", "spa", "eng", "fra", "por")):
+    """Treu un text d'un camp del TED, que pot ser cadena, llista o diccionari per idioma."""
+    if v is None:
+        return ""
+    if isinstance(v, str):
+        return v
+    if isinstance(v, list):
+        return first_text(v[0]) if v else ""
+    if isinstance(v, dict):
+        for l in langs:
+            if l in v:
+                return first_text(v[l])
+        for x in v.values():
+            return first_text(x)
+    return str(v)
+
+
+# ---------------------------------------------------------------- CIDO
+CIDO = "https://api.diba.cat/dadesobertes/cido/v1/"
+
+
+def attrs_list(js):
+    return [dict(d.get("attributes", {}), _id=d.get("id")) for d in js.get("data", [])]
+
+
+def cido_contractes():
+    rows, offset = [], 0
+    while True:
+        url = CIDO + "contractacions?" + urllib.parse.urlencode({"filter[idEstat]": "2,3", "page[limit]": 2000, "page[offset]": offset})
+        js = http(url)
+        batch = attrs_list(js)
+        rows += batch
+        if len(batch) < 2000 or offset > 20000:
+            break
+        offset += 2000
+    diag["fonts"]["CIDO contractació"] = {"rebuts": len(rows), "mostra": rows[:2]}
+    out = []
+    for r in rows:
+        tit = r.get("titol") or ""
+        cpvs = cpv_list(r.get("cpv"))
+        if not relevant(tit, cpvs):
+            continue
+        org = r.get("institucioDesenvolupat") or ""
+        tanca = iso_date(r.get("dataFinalitzacio"))
+        hora = (r.get("horaFinalitzacio") or "")[:5]
+        tc = r.get("tipusContracte") or ""
+        out.append({
+            "id": f"cido-c-{r.get('_id') or r.get('id')}",
+            "tip": "Licitació pública",
+            "tit": tit.strip(),
+            "org": org,
+            "amb": ambit_catala(org),
+            "tem": tematiques(tit),
+            "dest": destinataris(tit, "Licitació pública", tc),
+            "imp": money(r.get("importIvaExclos")),
+            "pub": iso_date(r.get("dataInici")) or iso_date(r.get("dataPublicacio")),
+            "tanca": tanca + ("T" + hora if re.match(r"\d\d:\d\d", hora) else "") if tanca else None,
+            "font": "CIDO",
+            "cpv": cpvs,
+            "url": r.get("urlCido") or r.get("urlWeb") or "https://cido.diba.cat/contractacio",
+            "exp": r.get("expedient") or "",
+            "tc": tc,
+            "proc": r.get("procediment") or r.get("procedimento") or "",
+            "estatFont": r.get("estat") or "",
+        })
+    return out
+
+
+def cido_subvencions():
+    rows, offset = [], 0
+    while True:
+        url = CIDO + "subvencions?" + urllib.parse.urlencode({"filter[idEstat]": "2,3", "page[limit]": 2000, "page[offset]": offset})
+        js = http(url)
+        batch = attrs_list(js)
+        rows += batch
+        if len(batch) < 2000 or offset > 20000:
+            break
+        offset += 2000
+    diag["fonts"]["CIDO subvencions"] = {"rebuts": len(rows), "mostra": rows[:2]}
+    out = []
+    for r in rows:
+        tit = r.get("titol") or ""
+        extra = json.dumps(r.get("materies") or r.get("materia") or "", ensure_ascii=False)
+        if not relevant(tit, [], extra):
+            continue
+        org = r.get("institucioDesenvolupat") or r.get("institucio") or ""
+        tanca = iso_date(r.get("dataFinalitzacio"))
+        out.append({
+            "id": f"cido-s-{r.get('_id') or r.get('id')}",
+            "tip": "Subvenció o ajut",
+            "tit": tit.strip(),
+            "org": org,
+            "amb": ambit_catala(org),
+            "tem": tematiques(tit),
+            "dest": destinataris(tit + " " + extra, "Subvenció o ajut"),
+            "imp": money(r.get("import") or r.get("importTotal")),
+            "pub": iso_date(r.get("dataInici")) or iso_date(r.get("dataPublicacio")),
+            "tanca": tanca,
+            "font": "CIDO",
+            "cpv": [],
+            "url": r.get("urlCido") or r.get("urlWeb") or "https://cido.diba.cat/subvencions",
+            "exp": r.get("identificador") or "",
+            "estatFont": r.get("estat") or "",
+        })
+    return out
+
+
+# ---------------------------------------------------------------- TED
+TED = "https://api.ted.europa.eu/v3/notices/search"
+TED_FIELDS = ["publication-number", "publication-date", "notice-title", "buyer-name", "buyer-country",
+              "classification-cpv", "deadline-receipt-tender-date-lot", "place-of-performance",
+              "estimated-value-lot", "notice-type", "links"]
+
+
+def ted():
+    cfg = CFG["ted"]
+    desde = (TODAY - timedelta(days=cfg["dies_enrere"])).strftime("%Y%m%d")
+    cpvq = " ".join(c if len(c) == 8 else c + "*" for c in CPV)
+    paisos = " ".join(cfg["paisos"])
+    query = f"classification-cpv IN ({cpvq}) AND buyer-country IN ({paisos}) AND publication-date>={desde}"
+    rows, page = [], 1
+    while page <= 10:
+        js = http(TED, {"query": query, "fields": TED_FIELDS, "limit": 100, "page": page,
+                        "scope": "ACTIVE", "paginationMode": "PAGE_NUMBER", "onlyLatestVersions": True})
+        batch = js.get("notices") or js.get("results") or []
+        rows += batch
+        if len(batch) < 100:
+            break
+        page += 1
+    diag["fonts"]["TED"] = {"consulta": query, "rebuts": len(rows), "mostra": rows[:2]}
+    out = []
+    for r in rows:
+        nt = first_text(r.get("notice-type"))
+        if nt and not re.match(r"(cn|pin-cfc|pin-tran|qu-sy|subco)", nt):
+            continue  # descarta anuncis d'adjudicació i similars
+        dl = r.get("deadline-receipt-tender-date-lot")
+        dls = sorted(d for d in (iso_date(x) for x in (dl if isinstance(dl, list) else [dl])) if d)
+        tanca = dls[-1] if dls else None
+        tit = first_text(r.get("notice-title"))
+        pais = first_text(r.get("buyer-country"))
+        place = json.dumps(r.get("place-of-performance") or "")
+        if pais == "ESP":
+            amb = "Catalunya" if "ES51" in place else "Estat"
+        else:
+            amb = "Unió Europea"
+        pn = r.get("publication-number") or ""
+        links = r.get("links") or {}
+        url = f"https://ted.europa.eu/ca/notice/-/detail/{pn}" if pn else "https://ted.europa.eu"
+        if isinstance(links, dict) and isinstance(links.get("html"), dict):
+            url = links["html"].get("CAT") or links["html"].get("SPA") or links["html"].get("ENG") or url
+        val = r.get("estimated-value-lot")
+        vals = [money(x) for x in (val if isinstance(val, list) else [val])]
+        vals = [v for v in vals if v]
+        temes = tematiques(tit) + ([] if pais == "ESP" else ["Internacionalització"])
+        out.append({
+            "id": f"ted-{pn}",
+            "tip": "Licitació pública",
+            "tit": tit.strip() or "(sense títol)",
+            "org": first_text(r.get("buyer-name")),
+            "amb": amb,
+            "pais": pais,
+            "tem": sorted(set(temes)),
+            "dest": destinataris(tit, "Licitació pública"),
+            "imp": sum(vals) if vals else None,
+            "pub": iso_date(r.get("publication-date")),
+            "tanca": tanca,
+            "font": "TED",
+            "cpv": sorted(set(cpv_list(r.get("classification-cpv")))),
+            "url": url,
+            "exp": pn,
+        })
+    return out
+
+
+# ---------------------------------------------------------------- BDNS
+BDNS = "https://www.infosubvenciones.es/bdnstrans/api/"
+
+
+def bdns():
+    vistos, out, mostres = set(), [], []
+    desde = (TODAY - timedelta(days=120)).strftime("%d/%m/%Y")
+    for q in CFG["bdns"]["cerques"]:
+        url = BDNS + "convocatorias/busqueda?" + urllib.parse.urlencode({
+            "vpd": "GE", "descripcion": q, "descripcionTipoBusqueda": 1, "fechaDesde": desde,
+            "page": 0, "pageSize": 50, "order": "fechaRecepcion", "direccion": "desc"})
+        js = http(url)
+        rows = js.get("content") or js.get("convocatorias") or []
+        mostres += rows[:1]
+        for r in rows:
+            num = str(r.get("numeroConvocatoria") or r.get("codigoBDNS") or r.get("id") or "")
+            if not num or num in vistos:
+                continue
+            vistos.add(num)
+            tit = r.get("descripcion") or r.get("titulo") or ""
+            if not relevant(tit, []):
+                continue
+            tanca, imp, org = None, None, " · ".join(x for x in [r.get("nivel1"), r.get("nivel2"), r.get("nivel3")] if x)
+            try:
+                d = http(BDNS + "convocatorias?" + urllib.parse.urlencode({"vpd": "GE", "numConv": num}))
+                tanca = iso_date(d.get("fechaFinSolicitud"))
+                imp = money(d.get("presupuestoTotal"))
+                if not mostres or len(mostres) < 3:
+                    mostres.append({"detall": d})
+            except Exception:
+                pass
+            nivel1 = norm(r.get("nivel1") or "")
+            amb = "Estat" if "estado" in nivel1 else ("Catalunya" if "catalu" in norm(org) else ("Local" if "local" in nivel1 else "Estat"))
+            out.append({
+                "id": f"bdns-{num}",
+                "tip": "Subvenció o ajut",
+                "tit": tit.strip(),
+                "org": org,
+                "amb": amb,
+                "tem": tematiques(tit),
+                "dest": destinataris(tit + " " + org, "Subvenció o ajut"),
+                "imp": imp,
+                "pub": iso_date(r.get("fechaRecepcion")),
+                "tanca": tanca,
+                "font": "BDNS",
+                "cpv": [],
+                "url": f"https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/{num}",
+                "exp": num,
+            })
+        time.sleep(1)
+    diag["fonts"]["BDNS"] = {"rebuts": len(vistos), "mostra": mostres[:3]}
+    return out
+
+
+# ---------------------------------------------------------------- execució
+def main():
+    previ = {}
+    if OUT.exists():
+        try:
+            previ = {i["id"]: i for i in json.loads(OUT.read_text(encoding="utf-8")).get("items", [])}
+        except Exception:
+            previ = {}
+    nous, estat = {}, {}
+    for nom, fn in [("CIDO contractació", cido_contractes), ("CIDO subvencions", cido_subvencions), ("TED", ted), ("BDNS", bdns)]:
+        try:
+            items = fn()
+            estat[nom] = {"ok": True, "n": len(items)}
+            for it in items:
+                it["vist"] = TODAY.isoformat()
+                it["primer"] = previ.get(it["id"], {}).get("primer") or TODAY.isoformat()
+                nous[it["id"]] = it
+        except Exception as e:
+            estat[nom] = {"ok": False, "n": 0, "error": str(e)[:400]}
+            diag["fonts"].setdefault(nom, {})["error"] = str(e)[:2000]
+            # si una font falla, es conserven les seves convocatòries anteriors
+            for k, it in previ.items():
+                if it.get("_font_nom") == nom:
+                    nous.setdefault(k, it)
+        for it in nous.values():
+            it.setdefault("_font_nom", nom)
+    # conserva 30 dies les convocatòries que ja no surten (per veure-les com a tancades)
+    limit = (TODAY - timedelta(days=30)).isoformat()
+    for k, it in previ.items():
+        if k not in nous and (it.get("tanca") or it.get("vist", "")) >= limit:
+            nous[k] = it
+    items = sorted(nous.values(), key=lambda x: (x.get("tanca") or "9999"))
+    OUT.write_text(json.dumps({"actualitzat": datetime.now(timezone.utc).isoformat(timespec="minutes"),
+                               "fonts": estat, "items": items}, ensure_ascii=False, indent=0), encoding="utf-8")
+    DIAG.write_text(json.dumps(diag, ensure_ascii=False, indent=1, default=str)[:400000], encoding="utf-8")
+    print(json.dumps(estat, ensure_ascii=False, indent=1))
+    print(f"Total: {len(items)} convocatòries")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

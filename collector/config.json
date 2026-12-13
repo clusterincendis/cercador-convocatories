@@ -1,0 +1,39 @@
+{
+  "_nota": "Criteris de selecció i classificació del cercador de convocatòries del CLÚSIC. Es poden editar directament a GitHub.",
+  "cpv_sector": ["50413200", "35111", "35110000", "3511", "31625", "44480000", "44482", "45343", "45312100", "71317100", "34144210", "35113400", "39522530"],
+  "paraules_clau": [
+    "incendi", "incendio", "contraincend", "contra incend", "anti-incend", "antiincend",
+    "pci", "extinci", "extintor", "ruixador", "rociador", "sprinkler",
+    "bie", "boca d'incendi", "boca de incendio", "hidrant", "hidrante",
+    "ignífug", "ignifug", "sectoritzac", "sectorizac", "compartimentac",
+    "control de fum", "control de humo", "evacuació de fum", "evacuación de humo",
+    "bombers", "bomberos", "autoprotecció", "autoprotección", "pla d'emergència", "plan de emergencia",
+    "fire", "franja de protecció", "franjas de protección", "franges perimetrals"
+  ],
+  "exclusions": ["assegurança", "seguro de", "atenció telefònica", "asistencia telefónica", "trucades derivades del 112", "vestuari d'oficina"],
+  "tematiques": {
+    "Detecció i alarma": ["detecci", "alarma", "central d'incendi", "detector"],
+    "Extinció automàtica": ["extinció automàtica", "extinción automática", "ruixador", "rociador", "sprinkler", "autoextinci", "gas extint", "agua nebulizada", "aigua nebulitzada"],
+    "Extintors, BIE i hidrants": ["extintor", "bie", "boca d'incendi", "boca de incendio", "hidrant", "hidrante", "columna seca"],
+    "Protecció passiva": ["passiva", "pasiva", "ignífug", "ignifug", "sectoritzac", "sectorizac", "compartiment", "porta tallafoc", "puerta cortafuego", "segellat", "sellado"],
+    "Control de fums i calor": ["fum", "humo", "smoke", "sobrepressi", "sobrepresi"],
+    "Senyalització i enllumenat d'emergència": ["senyalitzac", "señalizac", "enllumenat d'emergència", "alumbrado de emergencia", "evacuaci"],
+    "Manteniment i inspecció (RIPCI)": ["manteniment", "mantenimiento", "revisió", "revisión", "inspecci", "conservaci"],
+    "Enginyeria i projectes PCI": ["redacció", "redacción", "projecte", "proyecto", "direcció d'obra", "dirección de obra", "consultoria", "estudi", "estudio", "adequació", "adecuación"],
+    "Autoprotecció i emergències": ["autoprotecci", "pla d'emergència", "plan de emergencia", "simulacre", "simulacro", "emergènci", "emergenci"],
+    "Incendis forestals i interfície": ["forestal", "franja", "perimetral", "urbanitzac", "urbanizac", "gepif", "adf", "silvícol"],
+    "Noves energies (bateries, VE, FV)": ["bateri", "liti", "litio", "vehicle elèctric", "vehículo eléctrico", "recàrrega", "recarga", "fotovolt"],
+    "Digitalització i innovació": ["innovaci", "digitalitz", "digitaliz", "iot", "telegesti", "intel·ligència artificial", "inteligencia artificial"],
+    "Sostenibilitat i agents extintors": ["pfas", "escumogen", "espumógeno", "agent extintor", "agente extintor"],
+    "Formació i capacitació": ["formació", "formación", "curs", "curso", "capacitaci"],
+    "Equipament de bombers i EPI": ["bombers", "bomberos", "epi", "vehicle", "vehículo", "autobomba", "vestuari", "vestuario", "remolc"],
+    "Internacionalització": []
+  },
+  "ted": {
+    "paisos": ["ESP", "AND", "FRA", "PRT"],
+    "dies_enrere": 45
+  },
+  "bdns": {
+    "cerques": ["contra incendios", "prevención de incendios", "extinción de incendios", "protección contra incendios"]
+  }
+}
