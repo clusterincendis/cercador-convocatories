@@ -1,2 +1,32 @@
-# cercador-convocatories
-Cercador de licitacions, subvencions i projectes en seguretat contra incendis per als associats del CLÚSIC
+# Cercador de convocatòries del CLÚSIC
+
+Eina perquè els associats del Clúster de Seguretat Contra Incendis de Catalunya (CLÚSIC) trobin licitacions, subvencions i projectes del sector en un sol lloc.
+
+- **Cercador (prova pilot):** https://clusterincendis.github.io/cercador-convocatories/
+- **Dades:** `docs/data.json`, actualitzades automàticament de dilluns a divendres.
+
+## Com funciona
+
+1. Cada matí feiner, GitHub executa `collector/collect.py` (pestanya **Actions** › «Recollida diària de convocatòries»).
+2. El programa consulta les fonts oficials:
+   - **CIDO** (Diputació de Barcelona): licitacions i subvencions de les administracions catalanes.
+   - **TED** (Unió Europea): licitacions d'Espanya, Andorra, França i Portugal.
+   - **BDNS** (Base de Dades Nacional de Subvencions).
+3. Es queda només amb les convocatòries del sector, segons els codis CPV i les paraules clau de `collector/config.json`, i les classifica per temàtica, destinatari i àmbit.
+4. Desa el resultat a `docs/data.json`. La pàgina `docs/index.html` el llegeix i mostra el cercador amb filtres.
+
+No hi ha cap servidor ni cap base de dades: tot funciona amb els serveis gratuïts de GitHub.
+
+## Tasques habituals
+
+- **Afegir o treure paraules clau, codis CPV o temàtiques:** edita `collector/config.json` directament a GitHub (icona del llapis) i desa. S'aplica a la recollida següent.
+- **Executar la recollida a mà:** pestanya **Actions** › «Recollida diària de convocatòries» › **Run workflow**.
+- **Veure si alguna font ha fallat:** la taula «D'on surten les dades», al peu del cercador, mostra quantes convocatòries ha aportat cada font. El detall tècnic és a `docs/diagnostic.json`.
+
+## Integració a clusterincendis.com
+
+El cercador es pot posar en un mòdul de codi de Divi que llegeixi `https://clusterincendis.github.io/cercador-convocatories/data.json`. La web no fa cap petició al WordPress per mostrar les dades.
+
+## Avís
+
+La classificació és automàtica i orientativa. Les condicions vàlides de cada convocatòria són les de l'anunci oficial i els plecs.
