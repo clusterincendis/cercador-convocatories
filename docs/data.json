@@ -1,5 +1,5 @@
 {
-"actualitzat": "2026-12-13T15:58+00:00",
+"actualitzat": "2026-12-13T17:53+00:00",
 "fonts": {
 "CIDO contractació": {
 "ok": true,
@@ -16,6 +16,10 @@
 "BDNS": {
 "ok": true,
 "n": 0
+},
+"F&T (programes UE)": {
+"ok": true,
+"n": 8
 }
 },
 "items": [
@@ -325,7 +329,9 @@
 "tit": "Obres d'aclarides de plançoneda en regenerat de pi blanc post incendi a Camarasa i La Sentiu. Forest amb conveni 5ha",
 "org": "Forestal Catalana, SA",
 "amb": "Catalunya",
-"tem": [],
+"tem": [
+"Incendis forestals i interfície"
+],
 "dest": [
 "Qualsevol empresa o pime"
 ],
@@ -785,7 +791,9 @@
 "tit": "Obres d'establiment d'infraestructures de prevenció d'incendis i maneig ramader a les forests publica de Mas Pluja, El Pujol i Colldejou (CUP G-108/109/79). fase 1 actuacions en xarxa viària",
 "org": "Forestal Catalana, SA",
 "amb": "Catalunya",
-"tem": [],
+"tem": [
+"Incendis forestals i interfície"
+],
 "dest": [
 "Qualsevol empresa o pime"
 ],
@@ -1230,6 +1238,60 @@
 "_font_nom": "TED"
 },
 {
+"id": "ft-HORIZON-NATURE-2027-02-03",
+"tip": "Projecte col·laboratiu (R+D+i)",
+"tit": "Networking to scale up living labs for nature restoration solutions and to address bottlenecks to implementation",
+"org": "Comissió Europea · Transformative change towards a nature-positive economy and society · HORIZON-NATURE-2027-02-03",
+"amb": "Unió Europea",
+"tem": [
+"Digitalització i innovació"
+],
+"dest": [
+"Enginyeries i consultories",
+"Fabricants i distribuïdors",
+"Qualsevol empresa o pime"
+],
+"imp": 4000000.0,
+"pub": "2026-10-13",
+"tanca": "2027-01-14",
+"estat": "Oberta",
+"font": "F&T",
+"cpv": [],
+"url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NATURE-2027-02-03",
+"exp": "HORIZON-NATURE-2027-02-03",
+"tc": "Convocatòria europea",
+"vist": "2026-12-13",
+"primer": "2026-12-13",
+"_font_nom": "F&T (programes UE)"
+},
+{
+"id": "ft-HORIZON-NATURE-2027-02-02",
+"tip": "Projecte col·laboratiu (R+D+i)",
+"tit": "Living labs co-creating solutions for the restoration of ecosystems addressing implementation bottlenecks and improving resilience to risks",
+"org": "Comissió Europea · Transformative change towards a nature-positive economy and society · HORIZON-NATURE-2027-02-02",
+"amb": "Unió Europea",
+"tem": [
+"Digitalització i innovació"
+],
+"dest": [
+"Enginyeries i consultories",
+"Fabricants i distribuïdors",
+"Qualsevol empresa o pime"
+],
+"imp": 60000000.0,
+"pub": "2026-10-13",
+"tanca": "2027-01-14",
+"estat": "Oberta",
+"font": "F&T",
+"cpv": [],
+"url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NATURE-2027-02-02",
+"exp": "HORIZON-NATURE-2027-02-02",
+"tc": "Convocatòria europea",
+"vist": "2026-12-13",
+"primer": "2026-12-13",
+"_font_nom": "F&T (programes UE)"
+},
+{
 "id": "ted-851297-2026",
 "tip": "Licitació pública",
 "tit": "Vérification préventive et maintenance corrective des Systèmes de Sécurité Incendie (SSI)",
@@ -1364,6 +1426,62 @@
 "_font_nom": "TED"
 },
 {
+"id": "ft-HORIZON-CL5-2027-03-D5-06",
+"tip": "Projecte col·laboratiu (R+D+i)",
+"tit": "Fire prevention and mitigation for EVs in confined areas (2ZERO Partnership)",
+"org": "Comissió Europea · MOBILITY · HORIZON-CL5-2027-03-D5-06",
+"amb": "Unió Europea",
+"tem": [
+"Digitalització i innovació",
+"Noves energies (bateries, VE, FV)"
+],
+"dest": [
+"Enginyeries i consultories",
+"Fabricants i distribuïdors",
+"Qualsevol empresa o pime"
+],
+"imp": 8000000.0,
+"pub": "2026-12-15",
+"tanca": "2027-04-14",
+"estat": "Propera",
+"font": "F&T",
+"cpv": [],
+"url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-03-D5-06",
+"exp": "HORIZON-CL5-2027-03-D5-06",
+"tc": "Convocatòria europea (encara no oberta)",
+"vist": "2026-12-13",
+"primer": "2026-12-13",
+"_font_nom": "F&T (programes UE)"
+},
+{
+"id": "ft-HORIZON-CL6-2025-01-CIRCBIO-15",
+"tip": "Projecte col·laboratiu (R+D+i)",
+"tit": "European partnership: Forests and Forestry for a Sustainable Future",
+"org": "Comissió Europea · ForestPathways – Building Knowledge and Solutions for Resilient Forests and Sustainable Forest-Based Futures · HORIZON-CL6-2025-01-CIRCBIO-15",
+"amb": "Unió Europea",
+"tem": [
+"Digitalització i innovació",
+"Incendis forestals i interfície"
+],
+"dest": [
+"Enginyeries i consultories",
+"Fabricants i distribuïdors",
+"Qualsevol empresa o pime"
+],
+"imp": null,
+"pub": "2026-09-15",
+"tanca": "2027-06-02",
+"estat": "Oberta",
+"font": "F&T",
+"cpv": [],
+"url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48213468",
+"exp": "HORIZON-CL6-2025-01-CIRCBIO-15",
+"tc": "Convocatòria europea",
+"vist": "2026-12-13",
+"primer": "2026-12-13",
+"_font_nom": "F&T (programes UE)"
+},
+{
 "id": "cido-s-22222274",
 "tip": "Subvenció o ajut",
 "tit": "Subvencions per a actuacions en matèria forestal i de prevenció d'incendis forestals, any 2027-2028",
@@ -1386,6 +1504,119 @@
 "vist": "2026-12-13",
 "primer": "2026-12-13",
 "_font_nom": "CIDO subvencions"
+},
+{
+"id": "ft-HORIZON-CL3-2027-01-DRS-01",
+"tip": "Projecte col·laboratiu (R+D+i)",
+"tit": "Open Topic on advanced protective gear optimized for CBRN-E (Chemical, Biological, Radiological, Nuclear, Explosives) environments and new generation of smart protective equipment for disaster responders",
+"org": "Comissió Europea · Civil Security for Society 2027 · HORIZON-CL3-2027-01-DRS-01",
+"amb": "Unió Europea",
+"tem": [
+"Autoprotecció i emergències",
+"Digitalització i innovació",
+"Equipament de bombers i EPI"
+],
+"dest": [
+"Enginyeries i consultories",
+"Fabricants i distribuïdors",
+"Qualsevol empresa o pime"
+],
+"imp": 7670000.0,
+"pub": "2027-05-05",
+"tanca": "2027-11-04",
+"estat": "Propera",
+"font": "F&T",
+"cpv": [],
+"url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL3-2027-01-DRS-01",
+"exp": "HORIZON-CL3-2027-01-DRS-01",
+"tc": "Convocatòria europea (encara no oberta)",
+"vist": "2026-12-13",
+"primer": "2026-12-13",
+"_font_nom": "F&T (programes UE)"
+},
+{
+"id": "ft-HORIZON-CL3-2027-01-DRS-04",
+"tip": "Projecte col·laboratiu (R+D+i)",
+"tit": "Enhancing preparedness for large-scale cross-border disasters",
+"org": "Comissió Europea · Civil Security for Society 2027 · HORIZON-CL3-2027-01-DRS-04",
+"amb": "Unió Europea",
+"tem": [
+"Autoprotecció i emergències",
+"Digitalització i innovació"
+],
+"dest": [
+"Enginyeries i consultories",
+"Fabricants i distribuïdors",
+"Qualsevol empresa o pime"
+],
+"imp": 8000000.0,
+"pub": "2027-05-05",
+"tanca": "2027-11-04",
+"estat": "Propera",
+"font": "F&T",
+"cpv": [],
+"url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL3-2027-01-DRS-04",
+"exp": "HORIZON-CL3-2027-01-DRS-04",
+"tc": "Convocatòria europea (encara no oberta)",
+"vist": "2026-12-13",
+"primer": "2026-12-13",
+"_font_nom": "F&T (programes UE)"
+},
+{
+"id": "ft-HORIZON-CL3-2027-01-DRS-02",
+"tip": "Projecte col·laboratiu (R+D+i)",
+"tit": "Societal resilience, engagement of the younger generations and digital innovation for disaster resilience",
+"org": "Comissió Europea · Civil Security for Society 2027 · HORIZON-CL3-2027-01-DRS-02",
+"amb": "Unió Europea",
+"tem": [
+"Autoprotecció i emergències",
+"Digitalització i innovació"
+],
+"dest": [
+"Enginyeries i consultories",
+"Fabricants i distribuïdors",
+"Qualsevol empresa o pime"
+],
+"imp": 6000000.0,
+"pub": "2027-05-05",
+"tanca": "2027-11-04",
+"estat": "Propera",
+"font": "F&T",
+"cpv": [],
+"url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL3-2027-01-DRS-02",
+"exp": "HORIZON-CL3-2027-01-DRS-02",
+"tc": "Convocatòria europea (encara no oberta)",
+"vist": "2026-12-13",
+"primer": "2026-12-13",
+"_font_nom": "F&T (programes UE)"
+},
+{
+"id": "ft-HORIZON-CL3-2027-01-DRS-03",
+"tip": "Projecte col·laboratiu (R+D+i)",
+"tit": "Enhancing decision support system for disaster crises: leveraging emerging technologies for improved civil preparedness and crisis management",
+"org": "Comissió Europea · Civil Security for Society 2027 · HORIZON-CL3-2027-01-DRS-03",
+"amb": "Unió Europea",
+"tem": [
+"Autoprotecció i emergències",
+"Digitalització i innovació"
+],
+"dest": [
+"Enginyeries i consultories",
+"Fabricants i distribuïdors",
+"Qualsevol empresa o pime"
+],
+"imp": 9000000.0,
+"pub": "2027-05-05",
+"tanca": "2027-11-04",
+"estat": "Propera",
+"font": "F&T",
+"cpv": [],
+"url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL3-2027-01-DRS-03",
+"exp": "HORIZON-CL3-2027-01-DRS-03",
+"tc": "Convocatòria europea (encara no oberta)",
+"vist": "2026-12-13",
+"primer": "2026-12-13",
+"_font_nom": "F&T (programes UE)"
 },
 {
 "id": "cido-c-18508959",

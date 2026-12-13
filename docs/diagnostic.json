@@ -1,5 +1,5 @@
 {
- "execucio": "2026-12-13T15:57:43+00:00",
+ "execucio": "2026-12-13T17:52:42+00:00",
  "fonts": {
   "CIDO contractació": {
    "rebuts": 1388,
@@ -620,6 +620,55 @@
       "anuncios": [],
       "advertencia": "La reutilización de los datos del Sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas está sujeta a una serie de restricciones y consideraciones legales. Consulte el aviso legal en https://www.infosubvenciones.es/bdnstrans/GE/es/avisolegal.Además, el usuario debe ser consciente que la información presentada es de naturaleza dinámica, y que los datos pueden ser sometidos a correcciones, inserciones, modificaciones y eliminaciones en momentos posteriores a su extracción. Accesos al API del sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas. La Administración Presupuestaria, para salvaguardar la protección del acceso libre e irrestricto de los ciudadanos a este Portal y a su información podrá adoptar medidas restrictivas de acceso al API ante situaciones de manifiesto abuso del servicio, riesgos de seguridad, o uso fraudulento de la información descargada, de acuerdo con las buenas prácticas de gestión de datos abiertos (https://datos.gob.es/es/blog/limitaciones-la-consulta-de-una-api) establecidas por el Ministerio para la Transformación Digital y de la Función Pública."
      }
+    }
+   ]
+  },
+  "F&T (programes UE)": {
+   "rebuts": 14,
+   "mostra": [
+    {
+     "identifier": [
+      "HORIZON-CL5-2027-03-D5-06"
+     ],
+     "title": [
+      "Fire prevention and mitigation for EVs in confined areas (2ZERO Partnership)"
+     ],
+     "deadlineDate": [
+      "2027-04-14T00:00:00.000+0000"
+     ],
+     "startDate": [
+      "2026-12-15T00:00:00.000+0000"
+     ],
+     "status": [
+      "31094501"
+     ],
+     "type": [
+      "1"
+     ],
+     "callTitle": [
+      "MOBILITY"
+     ]
+    },
+    {
+     "identifier": [
+      "HORIZON-CL4-2024-HUMAN-01-61"
+     ],
+     "title": [
+      "Facilitate the engagement in global ICT standardisation development (CSA)"
+     ],
+     "deadlineDate": [
+      "2024-03-19T17:00:00.000+0000"
+     ],
+     "startDate": [
+      "2023-11-15T00:00:00.000+0000"
+     ],
+     "status": [
+      "31094501"
+     ],
+     "type": [
+      "1"
+     ],
+     "callTitle": null
     }
    ]
   }
