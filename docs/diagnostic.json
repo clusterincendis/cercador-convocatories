@@ -1,1 +1,657 @@
-{}
+{
+ "execucio": "2026-12-13T15:54:39+00:00",
+ "fonts": {
+  "CIDO contractació": {
+   "rebuts": 1388,
+   "mostra": [
+    {
+     "institucioDesenvolupat": "Diputació de Barcelona - Servei de Teixit Productiu",
+     "latitud": 41.395588,
+     "longitud": 2.1575982,
+     "urlGoogleMaps": "http://maps.google.es/?q=41.395588%202.1575982",
+     "titol": "Selecció d'activitats per formar part del Recull d'activitats de suport al teixit empresarial",
+     "identificador": "20201130L109",
+     "expedient": "2020/17265",
+     "dataInici": null,
+     "dataFinalitzacio": null,
+     "horaFinalitzacio": null,
+     "observacionsTermini": "El període de recepció de les noves propostes és de l'1 de maig al 30 de juny, de cada any, ambdós inclosos",
+     "idTipusContracte": 8,
+     "tipusContracte": "Serveis",
+     "idProcediment": 7,
+     "procediment": "Contracte menor",
+     "simplificat": false,
+     "simplificatAbreujat": false,
+     "importIvaExclos": 0.0,
+     "importIvaInclos": 0.0,
+     "observacionsImport": null,
+     "durada": null,
+     "prorroga": false,
+     "observacionsProrroga": null,
+     "reservaSocial": false,
+     "cet": false,
+     "clausulesAmbientals": false,
+     "cpv": null,
+     "observacions": "La present normativa té per objecte regular les condicions de selecció d'activitats per formar part del \"Recull d'activitats de suport al teixit empresarial\". El procés de contractació de l'activitat es portarà a terme pels ens locals de la província de Barcelona.",
+     "urlWeb": "https://www.diba.cat/es/web/economieslocals/recull-d-activitats-empresarials",
+     "accesTramit": null,
+     "idEstat": 2,
+     "estat": "Pendent de termini",
+     "urlCido": "https://cido.diba.cat/contractacio/11372306",
+     "urlSubscripcio": "https://cido.diba.cat/seguir-entrada/CONTRACTACIO/20201130L109",
+     "maxDataPublicacioDocument": "2020-11-30",
+     "_id": "11372306"
+    },
+    {
+     "institucioDesenvolupat": "Diputació de Barcelona - Servei del Mercat de Treball",
+     "latitud": 41.395588,
+     "longitud": 2.1575982,
+     "urlGoogleMaps": "http://maps.google.es/?q=41.395588%202.1575982",
+     "titol": "Selecció d'activitats per formar part del Recull d'activitats per als Serveis Locals d'Ocupació: Persones i Empreses",
+     "identificador": "20200825L46",
+     "expedient": "2020/12959",
+     "dataInici": null,
+     "dataFinalitzacio": null,
+     "horaFinalitzacio": null,
+     "observacionsTermini": "Les empreses consultores interessades en presentar activitats per formar part de la borsa del Recull hauran de presentar noves propostes o modificacions d'activitats ja seeccionades, durant el període de l'1 de maig al 30 de juny, ambdós inclosos, de cada any",
+     "idTipusContracte": 8,
+     "tipusContracte": "Serveis",
+     "idProcediment": 7,
+     "procediment": "Contracte menor",
+     "simplificat": false,
+     "simplificatAbreujat": false,
+     "importIvaExclos": 0.0,
+     "importIvaInclos": 0.0,
+     "observacionsImport": null,
+     "durada": null,
+     "prorroga": false,
+     "observacionsProrroga": null,
+     "reservaSocial": false,
+     "cet": false,
+     "clausulesAmbientals": false,
+     "cpv": null,
+     "observacions": "La present normativa té per objecte regular les condicions de selecció d'activitats per formar part del Recull. El procés de contractació de l'activitat es portarà a terme pels ens locals de la província de Barcelona.",
+     "urlWeb": "https://www.diba.cat/es/web/economieslocals/recull-d-activitats-per-als-serveis-locals-d-ocupacio-slo-persones-i-empreses",
+     "accesTramit": null,
+     "idEstat": 2,
+     "estat": "Pendent de termini",
+     "urlCido": "https://cido.diba.cat/contractacio/11452618",
+     "urlSubscripcio": "https://cido.diba.cat/seguir-entrada/CONTRACTACIO/20200825L46",
+     "maxDataPublicacioDocument": "2020-08-25",
+     "_id": "11452618"
+    }
+   ]
+  },
+  "CIDO subvencions": {
+   "rebuts": 1334,
+   "mostra": [
+    {
+     "institucioDesenvolupat": "Ajuntament de Torroella de Montgrí",
+     "latitud": 42.0411682,
+     "longitud": 3.1262314,
+     "urlGoogleMaps": "http://maps.google.es/?q=42.0411682%203.1262314",
+     "titol": "Ajuts per al foment d'activitats econòmiques i de rehabilitació d'edificis situats en llocs d'interès Històric-Patrimonial",
+     "identificador": "20020129S6",
+     "expedient": null,
+     "dataInici": null,
+     "dataFinalitzacio": "2900-01-01",
+     "horaFinalitzacio": null,
+     "observacionsTermini": "Les sol·licituds es formularan en el mateix moment de la sol·licitud de la corresponent llicència",
+     "idTipusSubvencio": 23,
+     "tipusSubvencio": "Ajut",
+     "observacions": null,
+     "urlWeb": null,
+     "accesTramit": null,
+     "idEstat": 3,
+     "estat": "Termini obert",
+     "urlCido": "https://cido.diba.cat/subvencions/579",
+     "urlSubscripcio": "https://cido.diba.cat/seguir-entrada/SUBVENCIO/20020129S6",
+     "maxDataPublicacioDocument": "2002-01-29",
+     "_id": "579"
+    },
+    {
+     "institucioDesenvolupat": "Ajuntament de Palau-saverdera",
+     "latitud": 42.3074896,
+     "longitud": 3.1468756,
+     "urlGoogleMaps": "http://maps.google.es/?q=42.3074896%203.1468756",
+     "titol": "Subvencions per a la rehabilitació de façanes",
+     "identificador": "20020122S4",
+     "expedient": null,
+     "dataInici": null,
+     "dataFinalitzacio": "2900-01-01",
+     "horaFinalitzacio": null,
+     "observacionsTermini": "La sol·licitud d'ajut es farà en sol·licitar la llicència corresponent",
+     "idTipusSubvencio": 21,
+     "tipusSubvencio": "Subvenció",
+     "observacions": null,
+     "urlWeb": null,
+     "accesTramit": null,
+     "idEstat": 3,
+     "estat": "Termini obert",
+     "urlCido": "https://cido.diba.cat/subvencions/621",
+     "urlSubscripcio": "https://cido.diba.cat/seguir-entrada/SUBVENCIO/20020122S4",
+     "maxDataPublicacioDocument": "2002-01-31",
+     "_id": "621"
+    }
+   ]
+  },
+  "TED": {
+   "consulta": "classification-cpv IN (50413200 35111* 35110000 3511* 31625* 44480000 44482* 45343* 45312100 71317100 34144210 35113400 39522530) AND buyer-country IN (ESP AND FRA PRT) AND publication-date>=20261029",
+   "rebuts": 298,
+   "mostra": [
+    {
+     "place-of-performance": [
+      "ES213",
+      "ESP",
+      "ES213",
+      "ES213",
+      "ES213",
+      "ES213",
+      "ES213",
+      "ES213",
+      "ES213",
+      "ES213",
+      "ES213",
+      "ES213",
+      "ES213",
+      "ES213",
+      "ES213",
+      "ES213",
+      "ES213",
+      "ES213",
+      "ESP",
+      "ESP",
+      "ESP",
+      "ESP",
+      "ESP",
+      "ESP",
+      "ESP",
+      "ESP",
+      "ESP",
+      "ESP",
+      "ESP",
+      "ESP",
+      "ESP",
+      "ESP",
+      "ESP",
+      "ESP"
+     ],
+     "notice-type": "can-standard",
+     "publication-number": "750558-2026",
+     "classification-cpv": [
+      "33100000",
+      "33190000",
+      "33192160",
+      "33140000",
+      "35113400",
+      "38431100",
+      "33100000",
+      "33100000",
+      "33100000",
+      "33100000",
+      "33100000",
+      "33100000",
+      "33100000",
+      "33100000",
+      "33100000",
+      "33100000",
+      "33100000",
+      "33100000",
+      "33100000",
+      "33100000",
+      "33100000",
+      "33100000",
+      "33190000",
+      "33190000",
+      "33190000",
+      "33190000",
+      "33140000",
+      "33190000",
+      "38431100",
+      "33190000",
+      "33190000",
+      "33190000",
+      "35113400",
+      "33190000",
+      "33190000",
+      "33190000",
+      "33192160",
+      "33190000",
+      "33190000",
+      "33190000",
+      "33190000",
+      "33190000"
+     ],
+     "publication-date": "2026-10-29+01:00",
+     "buyer-name": {
+      "spa": [
+       "OSAKIDETZA - Servicio Vasco de Salud - Unidad Territorial Emergencias (Impulsora)"
+      ]
+     },
+     "links": {
+      "xml": {
+       "MUL": "https://ted.europa.eu/en/notice/750558-2026/xml"
+      },
+      "pdf": {
+       "BUL": "https://ted.europa.eu/bg/notice/750558-2026/pdf",
+       "SPA": "https://ted.europa.eu/es/notice/750558-2026/pdf",
+       "CES": "https://ted.europa.eu/cs/notice/750558-2026/pdf",
+       "DAN": "https://ted.europa.eu/da/notice/750558-2026/pdf",
+       "DEU": "https://ted.europa.eu/de/notice/750558-2026/pdf",
+       "EST": "https://ted.europa.eu/et/notice/750558-2026/pdf",
+       "ELL": "https://ted.europa.eu/el/notice/750558-2026/pdf",
+       "ENG": "https://ted.europa.eu/en/notice/750558-2026/pdf",
+       "FRA": "https://ted.europa.eu/fr/notice/750558-2026/pdf",
+       "GLE": "https://ted.europa.eu/ga/notice/750558-2026/pdf",
+       "HRV": "https://ted.europa.eu/hr/notice/750558-2026/pdf",
+       "ITA": "https://ted.europa.eu/it/notice/750558-2026/pdf",
+       "LAV": "https://ted.europa.eu/lv/notice/750558-2026/pdf",
+       "LIT": "https://ted.europa.eu/lt/notice/750558-2026/pdf",
+       "HUN": "https://ted.europa.eu/hu/notice/750558-2026/pdf",
+       "MLT": "https://ted.europa.eu/mt/notice/750558-2026/pdf",
+       "NLD": "https://ted.europa.eu/nl/notice/750558-2026/pdf",
+       "POL": "https://ted.europa.eu/pl/notice/750558-2026/pdf",
+       "POR": "https://ted.europa.eu/pt/notice/750558-2026/pdf",
+       "RON": "https://ted.europa.eu/ro/notice/750558-2026/pdf",
+       "SLK": "https://ted.europa.eu/sk/notice/750558-2026/pdf",
+       "SLV": "https://ted.europa.eu/sl/notice/750558-2026/pdf",
+       "FIN": "https://ted.europa.eu/fi/notice/750558-2026/pdf",
+       "SWE": "https://ted.europa.eu/sv/notice/750558-2026/pdf"
+      },
+      "pdfs": {
+       "SPA": "https://ted.europa.eu/es/notice/750558-2026/pdfs"
+      },
+      "html": {
+       "BUL": "https://ted.europa.eu/bg/notice/-/detail/750558-2026",
+       "SPA": "https://ted.europa.eu/es/notice/-/detail/750558-2026",
+       "CES": "https://ted.europa.eu/cs/notice/-/detail/750558-2026",
+       "DAN": "https://ted.europa.eu/da/notice/-/detail/750558-2026",
+       "DEU": "https://ted.europa.eu/de/notice/-/detail/750558-2026",
+       "EST": "https://ted.europa.eu/et/notice/-/detail/750558-2026",
+       "ELL": "https://ted.europa.eu/el/notice/-/detail/750558-2026",
+       "ENG": "https://ted.europa.eu/en/notice/-/detail/750558-2026",
+       "FRA": "https://ted.europa.eu/fr/notice/-/detail/750558-2026",
+       "GLE": "https://ted.europa.eu/ga/notice/-/detail/750558-2026",
+       "HRV": "https://ted.europa.eu/hr/notice/-/detail/750558-2026",
+       "ITA": "https://ted.europa.eu/it/notice/-/detail/750558-2026",
+       "LAV": "https://ted.europa.eu/lv/notice/-/detail/750558-2026",
+       "LIT": "https://ted.europa.eu/lt/notice/-/detail/750558-2026",
+       "HUN": "https://ted.europa.eu/hu/notice/-/detail/750558-2026",
+       "MLT": "https://ted.europa.eu/mt/notice/-/detail/750558-2026",
+       "NLD": "https://ted.europa.eu/nl/notice/-/detail/750558-2026",
+       "POL": "https://ted.europa.eu/pl/notice/-/detail/750558-2026",
+       "POR": "https://ted.europa.eu/pt/notice/-/detail/750558-2026",
+       "RON": "https://ted.europa.eu/ro/notice/-/detail/750558-2026",
+       "SLK": "https://ted.europa.eu/sk/notice/-/detail/750558-2026",
+       "SLV": "https://ted.europa.eu/sl/notice/-/detail/750558-2026",
+       "FIN": "https://ted.europa.eu/fi/notice/-/detail/750558-2026",
+       "SWE": "https://ted.europa.eu/sv/notice/-/detail/750558-2026"
+      },
+      "htmlDirect": {
+       "BUL": "https://ted.europa.eu/bg/notice/750558-2026/html",
+       "SPA": "https://ted.europa.eu/es/notice/750558-2026/html",
+       "CES": "https://ted.europa.eu/cs/notice/750558-2026/html",
+       "DAN": "https://ted.europa.eu/da/notice/750558-2026/html",
+       "DEU": "https://ted.europa.eu/de/notice/750558-2026/html",
+       "EST": "https://ted.europa.eu/et/notice/750558-2026/html",
+       "ELL": "https://ted.europa.eu/el/notice/750558-2026/html",
+       "ENG": "https://ted.europa.eu/en/notice/750558-2026/html",
+       "FRA": "https://ted.europa.eu/fr/notice/750558-2026/html",
+       "GLE": "https://ted.europa.eu/ga/notice/750558-2026/html",
+       "HRV": "https://ted.europa.eu/hr/notice/750558-2026/html",
+       "ITA": "https://ted.europa.eu/it/notice/750558-2026/html",
+       "LAV": "https://ted.europa.eu/lv/notice/750558-2026/html",
+       "LIT": "https://ted.europa.eu/lt/notice/750558-2026/html",
+       "HUN": "https://ted.europa.eu/hu/notice/750558-2026/html",
+       "MLT": "https://ted.europa.eu/mt/notice/750558-2026/html",
+       "NLD": "https://ted.europa.eu/nl/notice/750558-2026/html",
+       "POL": "https://ted.europa.eu/pl/notice/750558-2026/html",
+       "POR": "https://ted.europa.eu/pt/notice/750558-2026/html",
+       "RON": "https://ted.europa.eu/ro/notice/750558-2026/html",
+       "SLK": "https://ted.europa.eu/sk/notice/750558-2026/html",
+       "SLV": "https://ted.europa.eu/sl/notice/750558-2026/html",
+       "FIN": "https://ted.europa.eu/fi/notice/750558-2026/html",
+       "SWE": "https://ted.europa.eu/sv/notice/750558-2026/html"
+      }
+     },
+     "notice-title": {
+      "hun": "Spanyolország – Orvosi felszerelések – Suministro de material de inmovilización, traslado y seguridad para transporte sanitario de Emergentziak Osakidetza",
+      "lav": "Spānija – Medicīniskās ierīces – Suministro de material de inmovilización, traslado y seguridad para transporte sanitario de Emergentziak Osakidetza",
+      "swe": "Spanien – Medicinsk utrustning – Suministro de material de inmovilización, traslado y seguridad para transporte sanitario de Emergentziak Osakidetza",
+      "gle": "An Spáinn – Medical equipments – Suministro de material de inmovilización, traslado y seguridad para transporte sanitario de Emergentziak Osakidetza",
+      "ell": "Ισπανία – Ιατρικές συσκευές – Suministro de material de inmovilización, traslado y seguridad para transporte sanitario de Emergentziak Osakidetza",
+      "spa": "España – Equipamiento médico – Suministro de material de inmovilización, traslado y seguridad para transporte sanitario de Emergentziak Osakidetza",
+      "est": "Hispaania – Meditsiiniseadmed – Suministro de material de inmovilización, traslado y seguridad para transporte sanitario de Emergentziak Osakidetza",
+      "nld": "Spanje – Medische apparatuur – Suministro de material de inmovilización, traslado y seguridad para transporte sanitario de Emergentziak Osakidetza",
+      "fin": "Espanja – Lääketieteelliset laitteet – Suministro de material de inmovilización, traslado y seguridad para transporte sanitario de Emergentziak Osakidetza",
+      "pol": "Hiszpania – Urządzenia medyczne – Suministro de material de inmovilización, traslado y seguridad para transporte sanitario de Emergentziak Osakidetza",
+      "hrv": "Španjolska – Medicinske naprave – Suministro de material de inmovilización, traslado y seguridad para transporte sanitario de Emergentziak Osakidetza",
+      "ces": "Španělsko – Zdravotnické přístroje – Suministro de material de inmovilización, traslado y seguridad para transporte sanitario de Emergentziak Osakidetza",
+      "dan": "Spanien – Medicinsk udstyr – Suministro de material de inmovilización, traslado y seguridad para transporte sanitario de Emergentziak Osakidetza",
+      "ron": "Spania – Echipamente medicale – Suministro de material de inmovilización, traslado y seguridad para transporte sanitario de Emergentziak Osakidetza",
+      "por": "Espanha – Equipamento médico – Suministro de material de inmovilización, traslado y seguridad para transporte sanitario de Emergentziak Osakidetza",
+      "slk": "Španielsko – Zdravotnícke vybavenie – Suministro de material de inmovilización, traslado y seguridad para transporte sanitario de Emergentziak Osakidetza",
+      "fra": "Espagne – Équipements médicaux – Suministro de material de inmovilización, traslado y seguridad para transporte sanitario de Emergentziak Osakidetza",
+      "mlt": "Spanja – Tagħmir mediku – Suministro de material de inmovilización, traslado y seguridad para transporte sanitario de Emergentziak Osakidetza",
+      "deu": "Spanien – Medizinische Geräte – Suministro de material de inmovilización, traslado y seguridad para transporte sanitario de Emergentziak Osakidetza",
+      "lit": "Ispanija – Medicinos įranga – Suministro de material de inmovilización, traslado y seguridad para transporte sanitario de Emergentziak Osakidetza",
+      "ita": "Spagna – Apparecchiature mediche – Suministro de material de inmovilización, traslado y seguridad para transporte sanitario de Emergentziak Osakidetza",
+      "bul": "Иcпaния – Медицинско оборудване – Suministro de material de inmovilización, traslado y seguridad para transporte sanitario de Emergentziak Osakidetza",
+      "slv": "Španija – Medicinska oprema – Suministro de material de inmovilización, traslado y seguridad para transporte sanitario de Emergentziak Osakidetza",
+      "eng": "Spain – Medical equipments – Suministro de material de inmovilización, traslado y seguridad para transporte sanitario de Emergentziak Osakidetza"
+     },
+     "buyer-country": [
+      "ESP"
+     ]
+    },
+    {
+     "place-of-performance": [
+      "ES300",
+      "ESP",
+      "ES300",
+      "ESP"
+     ],
+     "notice-type": "can-standard",
+     "publication-number": "750910-2026",
+     "classification-cpv": [
+      "45210000",
+      "35111400",
+      "48952000",
+      "51313000",
+      "45210000",
+      "35111400",
+      "48952000",
+      "51313000"
+     ],
+     "publication-date": "2026-10-29+01:00",
+     "buyer-name": {
+      "spa": [
+       "Empresa Municipal de Transportes de Madrid, S.A."
+      ]
+     },
+     "links": {
+      "xml": {
+       "MUL": "https://ted.europa.eu/en/notice/750910-2026/xml"
+      },
+      "pdf": {
+       "BUL": "https://ted.europa.eu/bg/notice/750910-2026/pdf",
+       "SPA": "https://ted.europa.eu/es/notice/750910-2026/pdf",
+       "CES": "https://ted.europa.eu/cs/notice/750910-2026/pdf",
+       "DAN": "https://ted.europa.eu/da/notice/750910-2026/pdf",
+       "DEU": "https://ted.europa.eu/de/notice/750910-2026/pdf",
+       "EST": "https://ted.europa.eu/et/notice/750910-2026/pdf",
+       "ELL": "https://ted.europa.eu/el/notice/750910-2026/pdf",
+       "ENG": "https://ted.europa.eu/en/notice/750910-2026/pdf",
+       "FRA": "https://ted.europa.eu/fr/notice/750910-2026/pdf",
+       "GLE": "https://ted.europa.eu/ga/notice/750910-2026/pdf",
+       "HRV": "https://ted.europa.eu/hr/notice/750910-2026/pdf",
+       "ITA": "https://ted.europa.eu/it/notice/750910-2026/pdf",
+       "LAV": "https://ted.europa.eu/lv/notice/750910-2026/pdf",
+       "LIT": "https://ted.europa.eu/lt/notice/750910-2026/pdf",
+       "HUN": "https://ted.europa.eu/hu/notice/750910-2026/pdf",
+       "MLT": "https://ted.europa.eu/mt/notice/750910-2026/pdf",
+       "NLD": "https://ted.europa.eu/nl/notice/750910-2026/pdf",
+       "POL": "https://ted.europa.eu/pl/notice/750910-2026/pdf",
+       "POR": "https://ted.europa.eu/pt/notice/750910-2026/pdf",
+       "RON": "https://ted.europa.eu/ro/notice/750910-2026/pdf",
+       "SLK": "https://ted.europa.eu/sk/notice/750910-2026/pdf",
+       "SLV": "https://ted.europa.eu/sl/notice/750910-2026/pdf",
+       "FIN": "https://ted.europa.eu/fi/notice/750910-2026/pdf",
+       "SWE": "https://ted.europa.eu/sv/notice/750910-2026/pdf"
+      },
+      "pdfs": {
+       "SPA": "https://ted.europa.eu/es/notice/750910-2026/pdfs"
+      },
+      "html": {
+       "BUL": "https://ted.europa.eu/bg/notice/-/detail/750910-2026",
+       "SPA": "https://ted.europa.eu/es/notice/-/detail/750910-2026",
+       "CES": "https://ted.europa.eu/cs/notice/-/detail/750910-2026",
+       "DAN": "https://ted.europa.eu/da/notice/-/detail/750910-2026",
+       "DEU": "https://ted.europa.eu/de/notice/-/detail/750910-2026",
+       "EST": "https://ted.europa.eu/et/notice/-/detail/750910-2026",
+       "ELL": "https://ted.europa.eu/el/notice/-/detail/750910-2026",
+       "ENG": "https://ted.europa.eu/en/notice/-/detail/750910-2026",
+       "FRA": "https://ted.europa.eu/fr/notice/-/detail/750910-2026",
+       "GLE": "https://ted.europa.eu/ga/notice/-/detail/750910-2026",
+       "HRV": "https://ted.europa.eu/hr/notice/-/detail/750910-2026",
+       "ITA": "https://ted.europa.eu/it/notice/-/detail/750910-2026",
+       "LAV": "https://ted.europa.eu/lv/notice/-/detail/750910-2026",
+       "LIT": "https://ted.europa.eu/lt/notice/-/detail/750910-2026",
+       "HUN": "https://ted.europa.eu/hu/notice/-/detail/750910-2026",
+       "MLT": "https://ted.europa.eu/mt/notice/-/detail/750910-2026",
+       "NLD": "https://ted.europa.eu/nl/notice/-/detail/750910-2026",
+       "POL": "https://ted.europa.eu/pl/notice/-/detail/750910-2026",
+       "POR": "https://ted.europa.eu/pt/notice/-/detail/750910-2026",
+       "RON": "https://ted.europa.eu/ro/notice/-/detail/750910-2026",
+       "SLK": "https://ted.europa.eu/sk/notice/-/detail/750910-2026",
+       "SLV": "https://ted.europa.eu/sl/notice/-/detail/750910-2026",
+       "FIN": "https://ted.europa.eu/fi/notice/-/detail/750910-2026",
+       "SWE": "https://ted.europa.eu/sv/notice/-/detail/750910-2026"
+      },
+      "htmlDirect": {
+       "BUL": "https://ted.europa.eu/bg/notice/750910-2026/html",
+       "SPA": "https://ted.europa.eu/es/notice/750910-2026/html",
+       "CES": "https://ted.europa.eu/cs/notice/750910-2026/html",
+       "DAN": "https://ted.europa.eu/da/notice/750910-2026/html",
+       "DEU": "https://ted.europa.eu/de/notice/750910-2026/html",
+       "EST": "https://ted.europa.eu/et/notice/750910-2026/html",
+       "ELL": "https://ted.europa.eu/el/notice/750910-2026/html",
+       "ENG": "https://ted.europa.eu/en/notice/750910-2026/html",
+       "FRA": "https://ted.europa.eu/fr/notice/750910-2026/html",
+       "GLE": "https://ted.europa.eu/ga/notice/750910-2026/html",
+       "HRV": "https://ted.europa.eu/hr/notice/750910-2026/html",
+       "ITA": "https://ted.europa.eu/it/notice/750910-2026/html",
+       "LAV": "https://ted.europa.eu/lv/notice/750910-2026/html",
+       "LIT": "https://ted.europa.eu/lt/notice/750910-2026/html",
+       "HUN": "https://ted.europa.eu/hu/notice/750910-2026/html",
+       "MLT": "https://ted.europa.eu/mt/notice/750910-2026/html",
+       "NLD": "https://ted.europa.eu/nl/notice/750910-2026/html",
+       "POL": "https://ted.europa.eu/pl/notice/750910-2026/html",
+       "POR": "https://ted.europa.eu/pt/notice/750910-2026/html",
+       "RON": "https://ted.europa.eu/ro/notice/750910-2026/html",
+       "SLK": "https://ted.europa.eu/sk/notice/750910-2026/html",
+       "SLV": "https://ted.europa.eu/sl/notice/750910-2026/html",
+       "FIN": "https://ted.europa.eu/fi/notice/750910-2026/html",
+       "SWE": "https://ted.europa.eu/sv/notice/750910-2026/html"
+      }
+     },
+     "notice-title": {
+      "hun": "Spanyolország – Magasépítési munka – Obras de instalación de un sistema de megafonía de emergencia general para los centros de operaciones de Carabanchel, Sanchinarro y Entrevías de la Empresa Municipal de Transportes de Madrid, S.A.",
+      "lav": "Spānija – Ēku celtniecības darbi – Obras de instalación de un sistema de megafonía de emergencia general para los centros de operaciones de Carabanchel, Sanchinarro y Entrevías de la Empresa Municipal de Transportes de Madrid, S.A.",
+      "swe": "Spanien – Byggnadsanläggning – Obras de instalación de un sistema de megafonía de emergencia general para los centros de operaciones de Carabanchel, Sanchinarro y Entrevías de la Empresa Municipal de Transportes de Madrid, S.A.",
+      "gle": "An Spáinn – Building construction work – Obras de instalación de un sistema de megafonía de emergencia general para los centros de operaciones de Carabanchel, Sanchinarro y Entrevías de la Empresa Municipal de Transportes de Madrid, S.A.",
+      "ell": "Ισπανία – Εργασίες κατασκευής κτιρίων – Obras de instalación de un sistema de megafonía de emergencia general para los centros de operaciones de Carabanchel, Sanchinarro y Entrevías de la Empresa Municipal de Transportes de Madrid, S.A.",
+      "spa": "España – Trabajos de construcción de inmuebles – Obras de instalación de un sistema de megafonía de emergencia general para los centros de operaciones de Carabanchel, Sanchinarro y Entrevías de la Empresa Municipal de Transportes de Madrid, S.A.",
+      "est": "Hispaania – Hoonete ehitustööd – Obras de instalación de un sistema de megafonía de emergencia general para los centros de operaciones de Carabanchel, Sanchinarro y Entrevías de la Empresa Municipal de Transportes de Madrid, S.A.",
+      "nld": "Spanje – Bouwen van gebouwen – Obras de instalación de un sistema de megafonía de emergencia general para los centros de operaciones de Carabanchel, Sanchinarro y Entrevías de la Empresa Municipal de Transportes de Madrid, S.A.",
+      "fin": "Espanja – Talonrakentaminen – Obras de instalación de un sistema de megafonía de emergencia general para los centros de operaciones de Carabanchel, Sanchinarro y Entrevías de la Empresa Municipal de Transportes de Madrid, S.A.",
+      "pol": "Hiszpania – Roboty budowlane w zakresie budynków – Obras de instalación de un sistema de megafonía de emergencia general para los centros de operaciones de Carabanchel, Sanchinarro y Entrevías de la Empresa Municipal de Transportes de Madrid, S.A.",
+      "hrv": "Španjolska – Radovi na podizanju zgrada – Obras de instalación de un sistema de megafonía de emergencia general para los centros de operaciones de Carabanchel, Sanchinarro y Entrevías de la Empresa Municipal de Transportes de Madrid, S.A.",
+      "ces": "Španělsko – Bytová výstavba – Obras de instalación de un sistema de megafonía de emergencia general para los centros de operaciones de Carabanchel, Sanchinarro y Entrevías de la Empresa Municipal de Transportes de Madrid, S.A.",
+      "dan": "Spanien – Byggearbejde – Obras de instalación de un sistema de megafonía de emergencia general para los centros de operaciones de Carabanchel, Sanchinarro y Entrevías de la Empresa Municipal de Transportes de Madrid, S.A.",
+      "ron": "Spania – Lucrări de construcţii de clădiri – Obras de instalación de un sistema de megafonía de emergencia general para los centros de operaciones de Carabanchel, Sanchinarro y Entrevías de la Empresa Municipal de Transportes de Madrid, S.A.",
+      "por": "Espanha – Construção de edifícios – Obras de instalación de un sistema de megafonía de emergencia general para los centros de operaciones de Carabanchel, Sanchinarro y Entrevías de la Empresa Municipal de Transportes de Madrid, S.A.",
+      "slk": "Španielsko – Stavebné práce na stavbe budov – Obras de instalación de un sistema de megafonía de emergencia general para los centros de operaciones de Carabanchel, Sanchinarro y Entrevías de la Empresa Municipal de Transportes de Madrid, S.A.",
+      "fra": "Espagne – Travaux de construction de bâtiments – Obras de instalación de un sistema de megafonía de emergencia general para los centros de operaciones de Carabanchel, Sanchinarro y Entrevías de la Empresa Municipal de Transportes de Madrid, S.A.",
+      "mlt": "Spanja – Xogħol tal-kostruzzjoni tal-bini – Obras de instalación de un sistema de megafonía de emergencia general para los centros de operaciones de Carabanchel, Sanchinarro y Entrevías de la Empresa Municipal de Transportes de Madrid, S.A.",
+      "deu": "Spanien – Bauleistungen im Hochbau – Obras de instalación de un sistema de megafonía de emergencia general para los centros de operaciones de Carabanchel, Sanchinarro y Entrevías de la Empresa Municipal de Transportes de Madrid, S.A.",
+      "lit": "Ispanija – Pastatų statybos darbai – Obras de instalación de un sistema de megafonía de emergencia general para los centros de operaciones de Carabanchel, Sanchinarro y Entrevías de la Empresa Municipal de Transportes de Madrid, S.A.",
+      "ita": "Spagna – Lavori generali di costruzione di edifici – Obras de instalación de un sistema de megafonía de emergencia general para los centros de operaciones de Carabanchel, Sanchinarro y Entrevías de la Empresa Municipal de Transportes de Madrid, S.A.",
+      "bul": "Иcпaния – Строителни и монтажни работи по общо изграждане на сгради – Obras de instalación de un sistema de megafonía de emergencia general para los centros de operaciones de Carabanchel, Sanchinarro y Entrevías de la Empresa Municipal de Transportes de Madrid, S.A.",
+      "slv": "Španija – Gradbena dela na stavbah – Obras de instalación de un sistema de megafonía de emergencia general para los centros de operaciones de Carabanchel, Sanchinarro y Entrevías de la Empresa Municipal de Transportes de Madrid, S.A.",
+      "eng": "Spain – Building construction work – Obras de instalación de un sistema de megafonía de emergencia general para los centros de operaciones de Carabanchel, Sanchinarro y Entrevías de la Empresa Municipal de Transportes de Madrid, S.A."
+     },
+     "buyer-country": [
+      "ESP"
+     ]
+    }
+   ]
+  },
+  "BDNS": {
+   "rebuts": 29,
+   "mostra": [
+    {
+     "id": 1137779,
+     "mrr": false,
+     "numeroConvocatoria": "936218",
+     "descripcion": "CONVENIO CON AGRUPACIÓN DE DEFENSA FORESTAL PARA ADQUISICIÓN DE REMOLQUE Y MANTENIMIENTO DEL VEHÍCULO CONTRA INCENDIOS",
+     "descripcionLeng": null,
+     "fechaRecepcion": "2026-10-19",
+     "nivel1": "LOCAL",
+     "nivel2": "BALSARENY",
+     "nivel3": "AYUNTAMIENTO DE BALSARENY",
+     "codigoInvente": null
+    },
+    {
+     "detall": {
+      "id": 1137779,
+      "organo": {
+       "nivel1": "LOCAL",
+       "nivel2": "BALSARENY",
+       "nivel3": "AYUNTAMIENTO DE BALSARENY"
+      },
+      "sedeElectronica": null,
+      "codigoBDNS": "936218",
+      "fechaRecepcion": "2026-10-19",
+      "instrumentos": [
+       {
+        "descripcion": "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN "
+       }
+      ],
+      "tipoConvocatoria": "Concesión directa - instrumental",
+      "presupuestoTotal": 2000,
+      "mrr": false,
+      "descripcion": "CONVENIO CON AGRUPACIÓN DE DEFENSA FORESTAL PARA ADQUISICIÓN DE REMOLQUE Y MANTENIMIENTO DEL VEHÍCULO CONTRA INCENDIOS",
+      "descripcionLeng": null,
+      "tiposBeneficiarios": [
+       {
+        "descripcion": "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+       },
+       {
+        "descripcion": "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+       },
+       {
+        "descripcion": "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+       }
+      ],
+      "sectores": [
+       {
+        "descripcion": "Otras actividades asociativas",
+        "codigo": "94.9"
+       }
+      ],
+      "regiones": [
+       {
+        "descripcion": "ES511 - Barcelona"
+       }
+      ],
+      "descripcionFinalidad": "Otras Prestaciones económicas",
+      "descripcionBasesReguladoras": "ORDENANÇA GENERAL DE SUBVENCIONS",
+      "urlBasesReguladoras": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2014&02/022014002667.pdf&1",
+      "sePublicaDiarioOficial": false,
+      "abierto": false,
+      "fechaInicioSolicitud": "2026-01-01",
+      "fechaFinSolicitud": "2026-12-31",
+      "textInicio": null,
+      "textFin": null,
+      "ayudaEstado": null,
+      "urlAyudaEstado": null,
+      "fondos": [],
+      "reglamento": null,
+      "objetivos": [],
+      "sectoresProductos": [],
+      "documentos": [
+       {
+        "id": 1539595,
+        "descripcion": "Texto en castellano de la convocatoria",
+        "nombreFic": "Convenio_ADF.pdf",
+        "long": 226155,
+        "datMod": "2026-10-19",
+        "datPublicacion": "2026-10-19"
+       }
+      ],
+      "anuncios": [],
+      "advertencia": "La reutilización de los datos del Sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas está sujeta a una serie de restricciones y consideraciones legales. Consulte el aviso legal en https://www.infosubvenciones.es/bdnstrans/GE/es/avisolegal.Además, el usuario debe ser consciente que la información presentada es de naturaleza dinámica, y que los datos pueden ser sometidos a correcciones, inserciones, modificaciones y eliminaciones en momentos posteriores a su extracción. Accesos al API del sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas. La Administración Presupuestaria, para salvaguardar la protección del acceso libre e irrestricto de los ciudadanos a este Portal y a su información podrá adoptar medidas restrictivas de acceso al API ante situaciones de manifiesto abuso del servicio, riesgos de seguridad, o uso fraudulento de la información descargada, de acuerdo con las buenas prácticas de gestión de datos abiertos (https://datos.gob.es/es/blog/limitaciones-la-consulta-de-una-api) establecidas por el Ministerio para la Transformación Digital y de la Función Pública."
+     }
+    },
+    {
+     "detall": {
+      "id": 1129966,
+      "organo": {
+       "nivel1": "AUTONOMICA",
+       "nivel2": "CASTILLA-LA MANCHA",
+       "nivel3": "VICECONSEJERÍA DE MEDIO AMBIENTE"
+      },
+      "sedeElectronica": "www.jccm.es",
+      "codigoBDNS": "928405",
+      "fechaRecepcion": "2026-09-09",
+      "instrumentos": [
+       {
+        "descripcion": "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN "
+       }
+      ],
+      "tipoConvocatoria": "Concurrencia competitiva - canónica",
+      "presupuestoTotal": 360000,
+      "mrr": false,
+      "descripcion": "Resolución de la Viceconsejería de Medio Ambiente, por la que se realiza la convocatoria para el año 2026 de las ayudas para el mantenimiento de la Red de Áreas de Defensa (RAD) contra incendios                \nforestales mediante pastoreo controlado en C",
+      "descripcionLeng": null,
+      "tiposBeneficiarios": [
+       {
+        "descripcion": "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+       }
+      ],
+      "sectores": [
+       {
+        "descripcion": "Silvicultura y explotación forestal",
+        "codigo": "02"
+       }
+      ],
+      "regiones": [
+       {
+        "descripcion": "ES42 - CASTILLA LA MANCHA"
+       }
+      ],
+      "descripcionFinalidad": "Agricultura, Pesca y Alimentación",
+      "descripcionBasesReguladoras": "Orden 145/2024, de 16 de agosto, de la Consejería de Desarrollo Sostenible,por la que se establecen  las Bases reguladoras para la concesión de ayudas para el mantenimiento de la RAD contra incendios forestales mediante pastoreo controlado en CLM",
+      "urlBasesReguladoras": "https://docm.jccm.es/docm/descargarArchivo.do?ruta=2024/09/06/pdf/2024_7009.pdf&tipo=rutaDocm",
+      "sePublicaDiarioOficial": true,
+      "abierto": false,
+      "fechaInicioSolicitud": "2026-09-15",
+      "fechaFinSolicitud": "2026-10-14",
+      "textInicio": "Desde el día siguiente al de la publicación de resolución en DOCM",
+      "textFin": "un mes a contar desde el día siguiente al de la publicación en el DOCM",
+      "ayudaEstado": "SA.116000",
+      "urlAyudaEstado": "https://competition-cases.ec.europa.eu/cases/SA.116000",
+      "fondos": [
+       {
+        "descripcion": "FEADER - FONDO EUROPEO AGRÍCOLA DE DESARROLLO RURAL "
+       }
+      ],
+      "reglamento": {
+       "descripcion": "PRODUCCIÓN AGRÍCOLA PRIMARIA - REG (UE) 2022/2472, de 14 DE DICIEMBRE, de exención de notificación (vigente desde 01-01-2023)",
+       "orden": null
+      },
+      "objetivos": [
+       {
+        "descripcion": "ART. 43 AYUDAS DESTINADAS A LA PREVENCIÓN Y REPARACIÓN DE DAÑOS EN LOS BOSQUES"
+       }
+      ],
+      "sectoresProductos": [],
+      "documentos": [
+       {
+        "id": 1521433,
+        "descripcion": "Texto en castellano de la convocatoria",
+        "nombreFic": "01.CONVOCATORIA 2026_AYUDAS PASTOREO PREVENTIVO 6881.2_142507.PDF",
+        "long": 550559,
+        "datMod": "2026-09-15",
+        "datPublicacion": "2026-09-15"
+       }
+      ],
+      "anuncios": [],
+      "advertencia": "La reutilización de los datos del Sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas está sujeta a una serie de restricciones y consideraciones legales. Consulte el aviso legal en https://www.infosubvenciones.es/bdnstrans/GE/es/avisolegal.Además, el usuario debe ser consciente que la información presentada es de naturaleza dinámica, y que los datos pueden ser sometidos a correcciones, inserciones, modificaciones y eliminaciones en momentos posteriores a su extracción. Accesos al API del sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas. La Administración Presupuestaria, para salvaguardar la protección del acceso libre e irrestricto de los ciudadanos a este Portal y a su información podrá adoptar medidas restrictivas de acceso al API ante situaciones de manifiesto abuso del servicio, riesgos de seguridad, o uso fraudulento de la información descargada, de acuerdo con las buenas prácticas de gestión de datos abiertos (https://datos.gob.es/es/blog/limitaciones-la-consulta-de-una-api) establecidas por el Ministerio para la Transformación Digital y de la Función Pública."
+     }
+    }
+   ]
+  }
+ }
+}
