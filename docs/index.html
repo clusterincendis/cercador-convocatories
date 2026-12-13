@@ -240,10 +240,10 @@ const SRC=[
  ['CIDO','Cercador d\'Informació i Documentació Oficials (Diputació de Barcelona)','https://cido.diba.cat','Local, comarcal i Catalunya','Licitacions i subvencions de les administracions catalanes, que el CIDO recull de la PSCP i dels perfils de contractant','Automàtica, cada dia'],
  ['TED','Tenders Electronic Daily (Unió Europea)','https://ted.europa.eu','Espanya, Andorra, França, Portugal','Licitacions per sobre dels llindars europeus','Automàtica, cada dia'],
  ['BDNS','Base de Dades Nacional de Subvencions','https://www.infosubvenciones.es','Estat, Catalunya i local','Convocatòries de subvencions de totes les administracions','Automàtica, cada dia'],
- ['PLACSP','Plataforma de Contratación del Sector Público','https://contrataciondelestado.es','Estat','Licitacions estatals (les grans també surten al TED)','Pendent'],
- ['F&T','Funding & Tenders Portal (Comissió Europea)','https://ec.europa.eu/info/funding-tenders/opportunities/portal','Unió Europea','Horizon Europe, LIFE i altres programes','Revisió manual'],
- ['ACCIÓ','Agència per la Competitivitat de l\'Empresa','https://www.accio.gencat.cat','Catalunya','Ajuts a la innovació, la digitalització i la internacionalització','Revisió manual'],
- ['CDTI','Centro para el Desarrollo Tecnológico y la Innovación','https://www.cdti.es','Estat','Finançament d\'R+D+i empresarial','Revisió manual']
+ ['PLACSP','Plataforma de Contratación del Sector Público','https://contrataciondelestado.es','Estat','Licitacions estatals per sota dels llindars europeus (les grans ja surten al TED)','No connectada encara'],
+ ['F&T','Funding & Tenders Portal (Comissió Europea)','https://ec.europa.eu/info/funding-tenders/opportunities/portal','Unió Europea','Horizon Europe, LIFE i altres programes: convocatòries relacionades amb incendis, obertes o properes','Automàtica, cada dia'],
+ ['ACCIÓ','Agència per la Competitivitat de l\'Empresa','https://www.accio.gencat.cat','Catalunya','Ajuts generals a la innovació, la digitalització i la internacionalització (no específics del sector)','No connectada: consulta-la directament'],
+ ['CDTI','Centro para el Desarrollo Tecnológico y la Innovación','https://www.cdti.es','Estat','Finançament d\'R+D+i empresarial (no específic del sector)','No connectada: consulta-la directament']
 ];
 const T0=new Date();T0.setHours(0,0,0,0);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -265,7 +265,7 @@ function prep(raw){
  D=raw.map(r=>{const t=pd(r.tanca);const x={id:r.id,tip:Math.max(0,TIP.indexOf(r.tip)),tit:r.tit||'',org:r.org||'',amb:Math.max(0,AMB.indexOf(r.amb)),
   tem:(r.tem||[]).map(z=>TEM.indexOf(z)).filter(i=>i>=0),dest:(r.dest||[]).map(z=>DEST.indexOf(z)).filter(i=>i>=0),
   imp:typeof r.imp==='number'&&r.imp>0?r.imp:null,pub:pd(r.pub),tancaD:t,tanca:t?days(t):null,font:r.font,cpv:r.cpv||[],url:r.url,exp:r.exp||'',tc:r.tc||'',proc:r.proc||'',nou:r.primer&&days(pd(r.primer))>=-3};
-  x.est=x.tanca!=null&&x.tanca<0?2:0;
+  x.est=x.tanca!=null&&x.tanca<0?2:(r.estat==='Propera'?1:0);
   x.hay=norm([x.tit,x.org,x.font,x.exp,TIP[x.tip],AMB[x.amb],x.tem.map(i=>TEM[i]).join(' '),x.cpv.join(' '),x.cpv.map(c=>CPV[c]||'').join(' ')].join(' '));return x});
  GROUPS=[
   {k:'tip',l:'Tipologia',o:TIP,get:x=>[x.tip]},
@@ -305,7 +305,7 @@ function renderList(){
  $('chips').innerHTML=chipList().map(([k,v,l])=>`<span class="chip">${esc(l)}<button type="button" data-k="${k}" data-v="${v}" aria-label="Treure ${esc(l)}">×</button></span>`).join('');
  $('tSaved').textContent='Desades ('+saved.size+')';
  if(!r.length){$('list').innerHTML=`<div class="empty"><h3>${S.view==='saved'?'Encara no has desat cap convocatòria':'Cap convocatòria coincideix amb aquests filtres'}</h3><p>${S.view==='saved'?'Fes servir el botó «Desar» de cada fitxa per tenir-les a mà.':'Prova de treure algun filtre o d\'incloure les convocatòries tancades a «Estat».'}</p></div>`;return r}
- $('list').innerHTML=r.map(x=>{const st=x.est===0?'<span class="pill g">Oberta</span>':'<span class="pill x">Tancada</span>';
+ $('list').innerHTML=r.map(x=>{const st=x.est===0?'<span class="pill g">Oberta</span>':x.est===1?'<span class="pill y">Propera</span>':'<span class="pill x">Tancada</span>';
   return `<article class="card${x.est===2?' closed':''}"><div class="ctop"><span class="pill">${esc(TIP[x.tip])}</span><span class="pill o">${esc(AMB[x.amb])}</span>${st}${x.nou?'<span class="pill i">Nova</span>':''}${x.dest.includes(6)?'<span class="pill y">Oportunitat indirecta</span>':''}</div>
   <h3><button type="button" data-open="${esc(x.id)}">${esc(x.tit)}</button></h3><p class="org">${esc(x.org)} · ${esc(x.font)}</p>
   <div class="meta"><div>Import (sense IVA)<b>${x.imp?eur(x.imp):'No publicat'}</b></div><div>Termini${deadline(x)}</div><div>Tipus<b>${esc(x.tc||TIP[x.tip])}</b></div></div>
