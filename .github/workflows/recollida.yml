@@ -30,3 +30,17 @@ jobs:
           git add docs/data.json docs/diagnostic.json
           git diff --cached --quiet || git commit -m "Dades actualitzades $(date -u +%Y-%m-%d)"
           git push
+      - name: Comprovar les fonts
+        run: |
+          python - <<'EOF'
+          import json, sys
+          d = json.load(open("docs/data.json", encoding="utf-8"))
+          mal = [k for k, v in d["fonts"].items() if not v.get("ok")]
+          if mal:
+              print("Fonts amb error:", ", ".join(mal))
+              sys.exit(1)
+          if d["fonts"].get("CIDO contractació", {}).get("n", 0) == 0:
+              print("El CIDO no ha aportat cap convocatòria")
+              sys.exit(1)
+          print("Totes les fonts han respost correctament")
+          EOF
