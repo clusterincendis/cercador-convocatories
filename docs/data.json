@@ -1,1 +1,1538 @@
-{"actualitzat": null, "fonts": {}, "items": []}
+{
+"actualitzat": "2026-12-13T15:58+00:00",
+"fonts": {
+"CIDO contractació": {
+"ok": true,
+"n": 19
+},
+"CIDO subvencions": {
+"ok": true,
+"n": 1
+},
+"TED": {
+"ok": true,
+"n": 31
+},
+"BDNS": {
+"ok": true,
+"n": 0
+}
+},
+"items": [
+{
+"id": "ted-785529-2026",
+"tip": "Licitació pública",
+"tit": "Servicio de mantenimiento de las equipaciones de detección y extinción automática de incendios de las líneas metropolitanas L-A y B-V de Ferrocarriles de la Generalitat de Cataluña (PO133/26)",
+"org": "Ferrocarrils de la Generalitat de Catalunya",
+"amb": "Catalunya",
+"pais": "ESP",
+"tem": [
+"Detecció i alarma",
+"Extinció automàtica",
+"Manteniment i inspecció (RIPCI)"
+],
+"dest": [
+"Instal·ladores i mantenidores"
+],
+"imp": null,
+"pub": "2026-11-11",
+"tanca": "2026-12-14",
+"font": "TED",
+"cpv": [
+"50413200"
+],
+"url": "https://ted.europa.eu/es/notice/-/detail/785529-2026",
+"exp": "785529-2026",
+"vist": "2026-12-13",
+"primer": "2026-12-13",
+"_font_nom": "TED"
+},
+{
+"id": "ted-789955-2026",
+"tip": "Licitació pública",
+"tit": "Servicio mantenimiento integral de CS Hoya de Parrado (HF y Lavandería), CS Sabinal, RMP Taliarte, Oficinas Centrales y Hogar Funcional de Teror.",
+"org": "Presidencia del Instituto de Atención Social y Sociosanitaria del Cabildo Insular de gran Canaria",
+"amb": "Estat",
+"pais": "ESP",
+"tem": [
+"Manteniment i inspecció (RIPCI)"
+],
+"dest": [
+"Instal·ladores i mantenidores"
+],
+"imp": null,
+"pub": "2026-11-13",
+"tanca": "2026-12-14",
+"font": "TED",
+"cpv": [
+"45261200",
+"45261220",
+"45261300",
+"45261400",
+"45261420",
+"45262500",
+"50413100",
+"50413200",
+"50510000",
+"50511100",
+"50511200",
+"50514200",
+"50531000",
+"50531100",
+"50531200",
+"50531300",
+"50532000",
+"50532100",
+"50532300",
+"50532400",
+"50700000",
+"50711000",
+"50730000"
+],
+"url": "https://ted.europa.eu/es/notice/-/detail/789955-2026",
+"exp": "789955-2026",
+"vist": "2026-12-13",
+"primer": "2026-12-13",
+"_font_nom": "TED"
+},
+{
+"id": "ted-795100-2026",
+"tip": "Licitació pública",
+"tit": "Servicio de revisión y mantenimiento de la red contra incendios de la dársenas Norte y Sur",
+"org": "Presidencia de la Autoridad Portuaria de Castellón",
+"amb": "Estat",
+"pais": "ESP",
+"tem": [
+"Manteniment i inspecció (RIPCI)"
+],
+"dest": [
+"Instal·ladores i mantenidores"
+],
+"imp": null,
+"pub": "2026-11-16",
+"tanca": "2026-12-14",
+"font": "TED",
+"cpv": [
+"50413200"
+],
+"url": "https://ted.europa.eu/es/notice/-/detail/795100-2026",
+"exp": "795100-2026",
+"vist": "2026-12-13",
+"primer": "2026-12-13",
+"_font_nom": "TED"
+},
+{
+"id": "ted-827871-2026",
+"tip": "Licitació pública",
+"tit": "Suministro para la adquisición de una autobomba rural pesada destinada al Servicio Provincial de Prevención y Extinción de Incendios de la Diputación Provincial de Soria, un equipo de excarcelación y cinco equipos de respiración autónoma, destinados a la renovación y mejora de los medios materiales del servicio.",
+"org": "Presidencia de la Diputación Provincial de Soria",
+"amb": "Estat",
+"pais": "ESP",
+"tem": [
+"Equipament de bombers i EPI"
+],
+"dest": [
+"Fabricants i distribuïdors"
+],
+"imp": 537190.0800000001,
+"pub": "2026-11-27",
+"tanca": "2026-12-14",
+"font": "TED",
+"cpv": [
+"34144212",
+"35111100",
+"35112000"
+],
+"url": "https://ted.europa.eu/es/notice/-/detail/827871-2026",
+"exp": "827871-2026",
+"vist": "2026-12-13",
+"primer": "2026-12-13",
+"_font_nom": "TED"
+},
+{
+"id": "cido-c-22482390",
+"tip": "Licitació pública",
+"tit": "Servei de manteniment dels equipaments de detecció i extinció automàtica d'incendis de les línies metropolitanes L-A i B-V (PO133/26)",
+"org": "Generalitat de Catalunya - Ferrocarrils de la Generalitat de Catalunya (FGC)",
+"amb": "Catalunya",
+"tem": [
+"Detecció i alarma",
+"Extinció automàtica",
+"Manteniment i inspecció (RIPCI)"
+],
+"dest": [
+"Instal·ladores i mantenidores"
+],
+"imp": 2239614.6,
+"pub": null,
+"tanca": "2026-12-14T12:00",
+"font": "CIDO",
+"cpv": [
+"50413200"
+],
+"url": "https://cido.diba.cat/contractacio/22482390",
+"exp": "CONTR/2026/0000000587",
+"tc": "Serveis",
+"proc": "Obert",
+"estatFont": "Termini obert",
+"vist": "2026-12-13",
+"primer": "2026-12-13",
+"_font_nom": "CIDO contractació"
+},
+{
+"id": "cido-c-22633283",
+"tip": "Licitació pública",
+"tit": "Obres de sectorització de la sala dels quadres elèctrics i altres petites feines derivades al CEM de la Mar Bella al districte de Sant Marti",
+"org": "Ajuntament de Barcelona - Institut Barcelona Esports",
+"amb": "Local",
+"tem": [
+"Protecció passiva"
+],
+"dest": [
+"Qualsevol empresa o pime"
+],
+"imp": 6380.93,
+"pub": null,
+"tanca": "2026-12-15T12:00",
+"font": "CIDO",
+"cpv": [
+"45212290"
+],
+"url": "https://cido.diba.cat/contractacio/22633283",
+"exp": "032_P2600263",
+"tc": "Obres",
+"proc": "Contracte menor",
+"estatFont": "Termini obert",
+"vist": "2026-12-13",
+"primer": "2026-12-13",
+"_font_nom": "CIDO contractació"
+},
+{
+"id": "ted-790469-2026",
+"tip": "Licitació pública",
+"tit": "Contrato administrativo de servicios de mantenimiento, reparación y revisión de los sistemas de seguridad y protección de los centros municipales y colegios públicos del Ayuntamiento de Arroyomolinos (Madrid)",
+"org": "Junta de Gobierno del Ayuntamiento de Arroyomolinos",
+"amb": "Estat",
+"pais": "ESP",
+"tem": [
+"Manteniment i inspecció (RIPCI)"
+],
+"dest": [
+"Instal·ladores i mantenidores"
+],
+"imp": 754202.52,
+"pub": "2026-11-13",
+"tanca": "2026-12-16",
+"font": "TED",
+"cpv": [
+"50413100",
+"50413200",
+"50610000"
+],
+"url": "https://ted.europa.eu/es/notice/-/detail/790469-2026",
+"exp": "790469-2026",
+"vist": "2026-12-13",
+"primer": "2026-12-13",
+"_font_nom": "TED"
+},
+{
+"id": "ted-806922-2026",
+"tip": "Licitació pública",
+"tit": "Aquisição de equipamentos de proteção individual (EPI) para incêndios florestais para bombeiros",
+"org": "Comunidade Intermunicipal Viseu Dão Lafões",
+"amb": "Unió Europea",
+"pais": "PRT",
+"tem": [
+"Equipament de bombers i EPI",
+"Internacionalització"
+],
+"dest": [
+"Qualsevol empresa o pime"
+],
+"imp": null,
+"pub": "2026-11-19",
+"tanca": "2026-12-16",
+"font": "TED",
+"cpv": [
+"35110000"
+],
+"url": "https://ted.europa.eu/es/notice/-/detail/806922-2026",
+"exp": "806922-2026",
+"vist": "2026-12-13",
+"primer": "2026-12-13",
+"_font_nom": "TED"
+},
+{
+"id": "cido-c-22571094",
+"tip": "Licitació pública",
+"tit": "Acord marc subjecte a regulació no harmonitzada per al subministrament de material de recanvi dels sistemes d'autoextinció d'incendis DAFO, pels Centres, Departaments i Tallers",
+"org": "Àrea Metropolitana de Barcelona (AMB) - Transports de Barcelona, SA",
+"amb": "Local",
+"tem": [
+"Extinció automàtica"
+],
+"dest": [
+"Fabricants i distribuïdors"
+],
+"imp": 0.0,
+"pub": null,
+"tanca": "2026-12-16T09:00",
+"font": "CIDO",
+"cpv": [
+"35110000"
+],
+"url": "https://cido.diba.cat/contractacio/22571094",
+"exp": "12000807",
+"tc": "Subministraments",
+"proc": "Obert",
+"estatFont": "Termini obert",
+"vist": "2026-12-13",
+"primer": "2026-12-13",
+"_font_nom": "CIDO contractació"
+},
+{
+"id": "cido-c-22578374",
+"tip": "Licitació pública",
+"tit": "Servei de redacció de projecte constructiu per a sectorització d'enllaços entre línies i operadors",
+"org": "Àrea Metropolitana de Barcelona (AMB) - Ferrocarril Metropolità de Barcelona, SA",
+"amb": "Local",
+"tem": [
+"Protecció passiva",
+"Enginyeria i projectes PCI"
+],
+"dest": [
+"Enginyeries i consultories"
+],
+"imp": 90000.0,
+"pub": null,
+"tanca": "2026-12-16T09:00",
+"font": "CIDO",
+"cpv": [
+"71240000"
+],
+"url": "https://cido.diba.cat/contractacio/22578374",
+"exp": "16154890",
+"tc": "Serveis",
+"proc": "Obert",
+"estatFont": "Termini obert",
+"vist": "2026-12-13",
+"primer": "2026-12-13",
+"_font_nom": "CIDO contractació"
+},
+{
+"id": "cido-c-22594996",
+"tip": "Licitació pública",
+"tit": "Obres d'aclarides de plançoneda en regenerat de pi blanc post incendi a Camarasa i La Sentiu. Forest amb conveni 5ha",
+"org": "Forestal Catalana, SA",
+"amb": "Catalunya",
+"tem": [],
+"dest": [
+"Qualsevol empresa o pime"
+],
+"imp": 19229.12,
+"pub": null,
+"tanca": "2026-12-16T14:00",
+"font": "CIDO",
+"cpv": [
+"45200000"
+],
+"url": "https://cido.diba.cat/contractacio/22594996",
+"exp": "BLP-0448/22",
+"tc": "Obres",
+"proc": "Obert simplificat abreujat",
+"estatFont": "Termini obert",
+"vist": "2026-12-13",
+"primer": "2026-12-13",
+"_font_nom": "CIDO contractació"
+},
+{
+"id": "cido-c-22595023",
+"tip": "Licitació pública",
+"tit": "Obres de millora de la xarxa viària per a la prevenció d'incendis de la Cerdanya. Barranc de Bellver. Fase 2: urbanització",
+"org": "Forestal Catalana, SA",
+"amb": "Catalunya",
+"tem": [
+"Incendis forestals i interfície"
+],
+"dest": [
+"Qualsevol empresa o pime"
+],
+"imp": 62809.92,
+"pub": null,
+"tanca": "2026-12-16T14:00",
+"font": "CIDO",
+"cpv": [
+"45200000"
+],
+"url": "https://cido.diba.cat/contractacio/22595023",
+"exp": "BLP-0426-22",
+"tc": "Obres",
+"proc": "Obert simplificat abreujat",
+"estatFont": "Termini obert",
+"vist": "2026-12-13",
+"primer": "2026-12-13",
+"_font_nom": "CIDO contractació"
+},
+{
+"id": "cido-c-22595086",
+"tip": "Licitació pública",
+"tit": "Servei de manteniment de les instal·lacions de seguretat d'intrusió i incendis i el servei d'acuda amb custòdia de claus a les diverses dependències",
+"org": "Generalitat de Catalunya - Agència Tributària de Catalunya",
+"amb": "Catalunya",
+"tem": [
+"Manteniment i inspecció (RIPCI)"
+],
+"dest": [
+"Instal·ladores i mantenidores"
+],
+"imp": 45760.0,
+"pub": null,
+"tanca": "2026-12-16T14:00",
+"font": "CIDO",
+"cpv": [
+"50610000"
+],
+"url": "https://cido.diba.cat/contractacio/22595086",
+"exp": "ATC-2027-3",
+"tc": "Serveis",
+"proc": "Obert Simplificat",
+"estatFont": "Termini obert",
+"vist": "2026-12-13",
+"primer": "2026-12-13",
+"_font_nom": "CIDO contractació"
+},
+{
+"id": "ted-809486-2026",
+"tip": "Licitació pública",
+"tit": "VFCI Areosa - Rio Tinto 2026",
+"org": "Associação Humanitária de Bombeiros Voluntários da Areosa - Rio Tinto",
+"amb": "Unió Europea",
+"pais": "PRT",
+"tem": [
+"Internacionalització"
+],
+"dest": [
+"Qualsevol empresa o pime"
+],
+"imp": null,
+"pub": "2026-11-20",
+"tanca": "2026-12-17",
+"font": "TED",
+"cpv": [
+"34144210"
+],
+"url": "https://ted.europa.eu/es/notice/-/detail/809486-2026",
+"exp": "809486-2026",
+"vist": "2026-12-13",
+"primer": "2026-12-13",
+"_font_nom": "TED"
+},
+{
+"id": "ted-809989-2026",
+"tip": "Licitació pública",
+"tit": "Suministro, instalación y puesta en marcha de sistemas de prevención, detección temprana y contención de incendios en zonas de recarga de vehículos eléctricos en los aparcamientos subterráneos de la SMAP, así como la impartición de formación específica en la materia al personal de la SMAP.",
+"org": "Consejo de Administración de la Societat Municipal d'Aparcaments i Projectes S.A.",
+"amb": "Estat",
+"pais": "ESP",
+"tem": [
+"Detecció i alarma",
+"Equipament de bombers i EPI",
+"Formació i capacitació",
+"Noves energies (bateries, VE, FV)"
+],
+"dest": [
+"Centres formatius",
+"Fabricants i distribuïdors",
+"Instal·ladores i mantenidores"
+],
+"imp": 215994.0,
+"pub": "2026-11-20",
+"tanca": "2026-12-21",
+"font": "TED",
+"cpv": [
+"30237240",
+"32320000",
+"35120000",
+"39525400",
+"44480000",
+"44482000",
+"80000000",
+"80550000"
+],
+"url": "https://ted.europa.eu/es/notice/-/detail/809989-2026",
+"exp": "809989-2026",
+"vist": "2026-12-13",
+"primer": "2026-12-13",
+"_font_nom": "TED"
+},
+{
+"id": "ted-848382-2026",
+"tip": "Licitació pública",
+"tit": "Regulación de la contractación del servicio de mantenimiento de las instalaciones de seguridad, contra incendios, comunicaciones y grupos de presión de los edificios adscritos a los diez Districtos y Gerencias sectoriales del Ayuntamiento de Barcelona",
+"org": "Ayuntamiento de Barcelona",
+"amb": "Catalunya",
+"pais": "ESP",
+"tem": [
+"Manteniment i inspecció (RIPCI)"
+],
+"dest": [
+"Instal·ladores i mantenidores"
+],
+"imp": null,
+"pub": "2026-12-07",
+"tanca": "2026-12-21",
+"font": "TED",
+"cpv": [
+"50413200",
+"50610000"
+],
+"url": "https://ted.europa.eu/es/notice/-/detail/848382-2026",
+"exp": "848382-2026",
+"vist": "2026-12-13",
+"primer": "2026-12-13",
+"_font_nom": "TED"
+},
+{
+"id": "ted-852853-2026",
+"tip": "Licitació pública",
+"tit": "REAPERTURA LOTE 1. Servicio de conservación y mantenimiento integral de las instalaciones de los mercados municipales de A Coruña",
+"org": "Junta de Gobierno del Ayuntamiento de A Coruña",
+"amb": "Estat",
+"pais": "ESP",
+"tem": [
+"Manteniment i inspecció (RIPCI)"
+],
+"dest": [
+"Instal·ladores i mantenidores"
+],
+"imp": null,
+"pub": "2026-12-08",
+"tanca": "2026-12-21",
+"font": "TED",
+"cpv": [
+"50000000",
+"50413200",
+"50510000",
+"50531000",
+"50531300",
+"50532000",
+"50532300",
+"50700000",
+"50711000",
+"50730000",
+"50760000",
+"50850000"
+],
+"url": "https://ted.europa.eu/es/notice/-/detail/852853-2026",
+"exp": "852853-2026",
+"vist": "2026-12-13",
+"primer": "2026-12-13",
+"_font_nom": "TED"
+},
+{
+"id": "cido-c-22618816",
+"tip": "Licitació pública",
+"tit": "Servei de manteniment de les instal·lacions de seguretat i contra incendis",
+"org": "Ajuntament de Barcelona",
+"amb": "Local",
+"tem": [
+"Manteniment i inspecció (RIPCI)"
+],
+"dest": [
+"Instal·ladores i mantenidores"
+],
+"imp": 3378734.94,
+"pub": null,
+"tanca": "2026-12-21T23:59",
+"font": "CIDO",
+"cpv": [
+"50610000"
+],
+"url": "https://cido.diba.cat/contractacio/22618816",
+"exp": "001_26004936",
+"tc": "Serveis",
+"proc": "Obert",
+"estatFont": "Termini obert",
+"vist": "2026-12-13",
+"primer": "2026-12-13",
+"_font_nom": "CIDO contractació"
+},
+{
+"id": "ted-811062-2026",
+"tip": "Licitació pública",
+"tit": "AQUISIÇÃO DE UM VEÍCULO FLORESTAL DE COMBATE A INCÊNDIOS (VFCI)",
+"org": "Associação Humanitária Bombeiros Voluntários de Paço de Sousa",
+"amb": "Unió Europea",
+"pais": "PRT",
+"tem": [
+"Internacionalització"
+],
+"dest": [
+"Qualsevol empresa o pime"
+],
+"imp": null,
+"pub": "2026-11-23",
+"tanca": "2026-12-22",
+"font": "TED",
+"cpv": [
+"34144210"
+],
+"url": "https://ted.europa.eu/es/notice/-/detail/811062-2026",
+"exp": "811062-2026",
+"vist": "2026-12-13",
+"primer": "2026-12-13",
+"_font_nom": "TED"
+},
+{
+"id": "ted-821616-2026",
+"tip": "Licitació pública",
+"tit": "2096/2026 \"Suministro y servicios de mantenimiento de las instalaciones de protección contraincendios dentro del ámbito de GIAHSA\"",
+"org": "Comisión Ejecutiva de Gestión Integral del Agua de Huelva",
+"amb": "Estat",
+"pais": "ESP",
+"tem": [
+"Manteniment i inspecció (RIPCI)"
+],
+"dest": [
+"Fabricants i distribuïdors",
+"Instal·ladores i mantenidores"
+],
+"imp": null,
+"pub": "2026-11-26",
+"tanca": "2026-12-24",
+"font": "TED",
+"cpv": [
+"31625100",
+"35111200",
+"45312100",
+"50413200"
+],
+"url": "https://ted.europa.eu/es/notice/-/detail/821616-2026",
+"exp": "821616-2026",
+"vist": "2026-12-13",
+"primer": "2026-12-13",
+"_font_nom": "TED"
+},
+{
+"id": "cido-c-22553958",
+"tip": "Licitació pública",
+"tit": "Subministrament d'un conjunt de 7 vehicles destinats a tasques de formació, suport logístic i manteniment del Servei de Protecció Civil, Extinció d'Incendis i Salvament de l'Ajuntament",
+"org": "Ajuntament de Barcelona",
+"amb": "Local",
+"tem": [
+"Manteniment i inspecció (RIPCI)",
+"Formació i capacitació",
+"Equipament de bombers i EPI"
+],
+"dest": [
+"Centres formatius",
+"Fabricants i distribuïdors",
+"Instal·ladores i mantenidores"
+],
+"imp": 413223.14,
+"pub": null,
+"tanca": "2026-12-24T13:00",
+"font": "CIDO",
+"cpv": [
+"34100000"
+],
+"url": "https://cido.diba.cat/contractacio/22553958",
+"exp": "001_26004189",
+"tc": "Subministraments",
+"proc": "Obert",
+"estatFont": "Termini obert",
+"vist": "2026-12-13",
+"primer": "2026-12-13",
+"_font_nom": "CIDO contractació"
+},
+{
+"id": "cido-c-22601526",
+"tip": "Licitació pública",
+"tit": "Servei de manteniment preventiu i correctiu per garantir la presència constant dels mitjans de protecció contra incendis en condicions de funcionament, en termes de fiabilitat i disponibilitat, o en condicions de funcionar correctament a les instal·lacions del Barcelona Supercomputing Center - Centre Nacional de Supercomputació",
+"org": "Barcelona Supercomputing Center-Centro Nacional de Supercomputación  (BSC-CNS)",
+"amb": "Catalunya",
+"tem": [
+"Manteniment i inspecció (RIPCI)"
+],
+"dest": [
+"Instal·ladores i mantenidores"
+],
+"imp": 0.0,
+"pub": null,
+"tanca": "2026-12-28",
+"font": "CIDO",
+"cpv": [
+"50413200"
+],
+"url": "https://cido.diba.cat/contractacio/22601526",
+"exp": "CONSER02026026OP",
+"tc": "",
+"proc": "",
+"estatFont": "Termini obert",
+"vist": "2026-12-13",
+"primer": "2026-12-13",
+"_font_nom": "CIDO contractació"
+},
+{
+"id": "ted-827064-2026",
+"tip": "Licitació pública",
+"tit": "Servicio de mantenimiento preventivo y correctivo para garantizar la constante presencia de los medios de protección contra incendios en condiciones de funcionamiento en términos de fiabilidad y disponibilidad o en condiciones de funcionar correctamente en las instalaciones del Barcelona Supercomputing Center Centro Nacional de Supercomputación.",
+"org": "Dirección de Barcelona Supercomputing Center - Centro Nacional de Supercomputación (BSC-CNS)",
+"amb": "Catalunya",
+"pais": "ESP",
+"tem": [
+"Manteniment i inspecció (RIPCI)"
+],
+"dest": [
+"Instal·ladores i mantenidores"
+],
+"imp": null,
+"pub": "2026-11-27",
+"tanca": "2026-12-28",
+"font": "TED",
+"cpv": [
+"50413200"
+],
+"url": "https://ted.europa.eu/es/notice/-/detail/827064-2026",
+"exp": "827064-2026",
+"vist": "2026-12-13",
+"primer": "2026-12-13",
+"_font_nom": "TED"
+},
+{
+"id": "cido-c-22570992",
+"tip": "Licitació pública",
+"tit": "Servei de treballs forestals per assegurar una franja de protecció contra incendis de vint-i-cinc metres al voltant de les urbanitzacions, els nuclis de població, les edificacions i les instal·lacions aïllades situades en terrenys forestals",
+"org": "Ajuntament de Roses",
+"amb": "Local",
+"tem": [
+"Incendis forestals i interfície"
+],
+"dest": [
+"Instal·ladores i mantenidores"
+],
+"imp": 143512.25,
+"pub": null,
+"tanca": "2026-12-28T23:59",
+"font": "CIDO",
+"cpv": [
+"77200000"
+],
+"url": "https://cido.diba.cat/contractacio/22570992",
+"exp": "2026/009232",
+"tc": "Serveis",
+"proc": "Obert",
+"estatFont": "Termini obert",
+"vist": "2026-12-13",
+"primer": "2026-12-13",
+"_font_nom": "CIDO contractació"
+},
+{
+"id": "ted-832225-2026",
+"tip": "Licitació pública",
+"tit": "Maintenance des systèmes de sécurité incendie (SSI) et des systèmes de désenfumage des différents sites de l'Université Toulouse Capitole",
+"org": "UNIVERSITÉ TOULOUSE CAPITOLE",
+"amb": "Unió Europea",
+"pais": "FRA",
+"tem": [
+"Internacionalització"
+],
+"dest": [
+"Qualsevol empresa o pime"
+],
+"imp": 700000.0,
+"pub": "2026-12-01",
+"tanca": "2026-12-30",
+"font": "TED",
+"cpv": [
+"50413200"
+],
+"url": "https://ted.europa.eu/es/notice/-/detail/832225-2026",
+"exp": "832225-2026",
+"vist": "2026-12-13",
+"primer": "2026-12-13",
+"_font_nom": "TED"
+},
+{
+"id": "cido-c-22594908",
+"tip": "Licitació pública",
+"tit": "Obres de prevenció d'incendis i millora de l'hàbitat de la perdiu xerra a les rnc pirinenques (VP, AP, CAU, FS)",
+"org": "Forestal Catalana, SA",
+"amb": "Catalunya",
+"tem": [],
+"dest": [
+"Qualsevol empresa o pime"
+],
+"imp": 90909.08,
+"pub": null,
+"tanca": "2026-12-31T14:00",
+"font": "CIDO",
+"cpv": [
+"45200000"
+],
+"url": "https://cido.diba.cat/contractacio/22594908",
+"exp": "ZCP-0533-22",
+"tc": "Obres",
+"proc": "Obert",
+"estatFont": "Termini obert",
+"vist": "2026-12-13",
+"primer": "2026-12-13",
+"_font_nom": "CIDO contractació"
+},
+{
+"id": "cido-c-22594911",
+"tip": "Licitació pública",
+"tit": "Obres d'establiment d'infraestructures de prevenció d'incendis i maneig ramader a les forests publica de Mas Pluja, El Pujol i Colldejou (CUP G-108/109/79). fase 1 actuacions en xarxa viària",
+"org": "Forestal Catalana, SA",
+"amb": "Catalunya",
+"tem": [],
+"dest": [
+"Qualsevol empresa o pime"
+],
+"imp": 163754.9,
+"pub": null,
+"tanca": "2026-12-31T14:00",
+"font": "CIDO",
+"cpv": [
+"45200000"
+],
+"url": "https://cido.diba.cat/contractacio/22594911",
+"exp": "BGP-0491a-22",
+"tc": "Obres",
+"proc": "Obert",
+"estatFont": "Termini obert",
+"vist": "2026-12-13",
+"primer": "2026-12-13",
+"_font_nom": "CIDO contractació"
+},
+{
+"id": "cido-c-22594914",
+"tip": "Licitació pública",
+"tit": "Obres de millora d'infraestructures de prevenció d'incendis a PPP de Baix Camp i Priorat",
+"org": "Forestal Catalana, SA",
+"amb": "Catalunya",
+"tem": [],
+"dest": [
+"Qualsevol empresa o pime"
+],
+"imp": 101360.68,
+"pub": null,
+"tanca": "2026-12-31T14:00",
+"font": "CIDO",
+"cpv": [
+"45200000"
+],
+"url": "https://cido.diba.cat/contractacio/22594914",
+"exp": "BTP-0512-22",
+"tc": "Obres",
+"proc": "Obert",
+"estatFont": "Termini obert",
+"vist": "2026-12-13",
+"primer": "2026-12-13",
+"_font_nom": "CIDO contractació"
+},
+{
+"id": "cido-c-22594920",
+"tip": "Licitació pública",
+"tit": "Obres d'actuacions de prevenció d'incendis a les Garrigues (arranjament camins, franges FAT i AE)",
+"org": "Forestal Catalana, SA",
+"amb": "Catalunya",
+"tem": [],
+"dest": [
+"Qualsevol empresa o pime"
+],
+"imp": 83464.53,
+"pub": null,
+"tanca": "2026-12-31T14:00",
+"font": "CIDO",
+"cpv": [
+"45200000"
+],
+"url": "https://cido.diba.cat/contractacio/22594920",
+"exp": "BLP-0445-22",
+"tc": "Obres",
+"proc": "Obert",
+"estatFont": "Termini obert",
+"vist": "2026-12-13",
+"primer": "2026-12-13",
+"_font_nom": "CIDO contractació"
+},
+{
+"id": "cido-c-22594926",
+"tip": "Licitació pública",
+"tit": "Obres de prevenció d'incendis i millora d'hàbitat a la zona de caça controlada del Montgrí",
+"org": "Forestal Catalana, SA",
+"amb": "Catalunya",
+"tem": [],
+"dest": [
+"Organismes de control"
+],
+"imp": 132231.4,
+"pub": null,
+"tanca": "2026-12-31T14:00",
+"font": "CIDO",
+"cpv": [
+"45200000"
+],
+"url": "https://cido.diba.cat/contractacio/22594926",
+"exp": "ZCP-0535-22",
+"tc": "Obres",
+"proc": "Obert",
+"estatFont": "Termini obert",
+"vist": "2026-12-13",
+"primer": "2026-12-13",
+"_font_nom": "CIDO contractació"
+},
+{
+"id": "ted-845620-2026",
+"tip": "Licitació pública",
+"tit": "Concurso público com publicação no JOUE para aquisição de viatura de combate a incêndio (VFCI), da classe M, categoria 3, dotado de bomba de serviço de incêndios e tanque de agente extintor.",
+"org": "Associação Humanitária Bombeiros Voluntários Condeixa-a-Nova",
+"amb": "Unió Europea",
+"pais": "PRT",
+"tem": [
+"Extintors, BIE i hidrants",
+"Internacionalització",
+"Sostenibilitat i agents extintors"
+],
+"dest": [
+"Centres formatius"
+],
+"imp": null,
+"pub": "2026-12-04",
+"tanca": "2027-01-01",
+"font": "TED",
+"cpv": [
+"34144210"
+],
+"url": "https://ted.europa.eu/es/notice/-/detail/845620-2026",
+"exp": "845620-2026",
+"vist": "2026-12-13",
+"primer": "2026-12-13",
+"_font_nom": "TED"
+},
+{
+"id": "ted-834246-2026",
+"tip": "Licitació pública",
+"tit": "Servicio de mantenimiento y conservacion del Edificio Principe Felipe de la Consejeria de Bienestar Social, Igualdad, Juventud,Infancia y Familias.",
+"org": "Consejería de Bienestar Social, Igualdad, Juventud, Infancia y Familias",
+"amb": "Estat",
+"pais": "ESP",
+"tem": [
+"Manteniment i inspecció (RIPCI)"
+],
+"dest": [
+"Instal·ladores i mantenidores"
+],
+"imp": 411771.36,
+"pub": "2026-12-01",
+"tanca": "2027-01-04",
+"font": "TED",
+"cpv": [
+"50000000",
+"50413200",
+"50510000",
+"50532300",
+"50532400",
+"50730000",
+"50750000"
+],
+"url": "https://ted.europa.eu/es/notice/-/detail/834246-2026",
+"exp": "834246-2026",
+"vist": "2026-12-13",
+"primer": "2026-12-13",
+"_font_nom": "TED"
+},
+{
+"id": "cido-c-22457154",
+"tip": "Licitació pública",
+"tit": "Obres i redacció del projecte bàsic, el projecte executiu, i la posterior obres del nou parc de bombers de Vall d'Aro. Clau: PGG-25372",
+"org": "Generalitat de Catalunya - Infraestructures de la Generalitat de Catalunya, SAU",
+"amb": "Catalunya",
+"tem": [
+"Enginyeria i projectes PCI",
+"Equipament de bombers i EPI"
+],
+"dest": [
+"Enginyeries i consultories"
+],
+"imp": 4252418.46,
+"pub": null,
+"tanca": "2027-01-07T13:00",
+"font": "CIDO",
+"cpv": [
+"45210000"
+],
+"url": "https://cido.diba.cat/contractacio/22457154",
+"exp": "PE+OP. PGG-25372",
+"tc": "Obres",
+"proc": "Obert",
+"estatFont": "Termini obert",
+"vist": "2026-12-13",
+"primer": "2026-12-13",
+"_font_nom": "CIDO contractació"
+},
+{
+"id": "ted-820634-2026",
+"tip": "Licitació pública",
+"tit": "Contratación del suministro de equipos y material de seguridad para la manipulación de vehículos eléctricos, con destino a los Destacamentos de Material Móvil de la Guardia Civil.",
+"org": "Jefatura de Asuntos Económicos de la Guardia Civil",
+"amb": "Estat",
+"pais": "ESP",
+"tem": [
+"Equipament de bombers i EPI"
+],
+"dest": [
+"Fabricants i distribuïdors"
+],
+"imp": 123095.0,
+"pub": "2026-11-26",
+"tanca": "2027-01-08",
+"font": "TED",
+"cpv": [
+"34990000",
+"35100000",
+"35110000",
+"38300000"
+],
+"url": "https://ted.europa.eu/es/notice/-/detail/820634-2026",
+"exp": "820634-2026",
+"vist": "2026-12-13",
+"primer": "2026-12-13",
+"_font_nom": "TED"
+},
+{
+"id": "ted-851323-2026",
+"tip": "Licitació pública",
+"tit": "Mantenimiento integral preventivo, correctivo y técnico-legal de las instalaciones de la relación de edificios y centros de trabajo del Cabildo de Gran Canaria",
+"org": "Consejería de Gobierno de Obras Públicas, Infraestructuras, Arquitectura y Vivienda del Cabildo de Gran Canaria",
+"amb": "Estat",
+"pais": "ESP",
+"tem": [
+"Manteniment i inspecció (RIPCI)"
+],
+"dest": [
+"Instal·ladores i mantenidores"
+],
+"imp": null,
+"pub": "2026-12-08",
+"tanca": "2027-01-08",
+"font": "TED",
+"cpv": [
+"50413200",
+"50700000",
+"50711000",
+"50730000"
+],
+"url": "https://ted.europa.eu/es/notice/-/detail/851323-2026",
+"exp": "851323-2026",
+"vist": "2026-12-13",
+"primer": "2026-12-13",
+"_font_nom": "TED"
+},
+{
+"id": "ted-832621-2026",
+"tip": "Licitació pública",
+"tit": "Suministro de diferentes prendas de bomberos para el Servicio Especial de Prevención y Extinción de Incendios de la Diputación Provincial de Albacete, SEPEI.",
+"org": "Presidencia de Diputación Provincial de Albacete",
+"amb": "Estat",
+"pais": "ESP",
+"tem": [
+"Equipament de bombers i EPI"
+],
+"dest": [
+"Fabricants i distribuïdors"
+],
+"imp": 298112.0,
+"pub": "2026-12-01",
+"tanca": "2027-01-11",
+"font": "TED",
+"cpv": [
+"18100000",
+"18143000",
+"18210000",
+"18444200",
+"18813300",
+"18815000",
+"18815400",
+"18932000",
+"35111100",
+"35113400",
+"35113460"
+],
+"url": "https://ted.europa.eu/es/notice/-/detail/832621-2026",
+"exp": "832621-2026",
+"vist": "2026-12-13",
+"primer": "2026-12-13",
+"_font_nom": "TED"
+},
+{
+"id": "ted-836439-2026",
+"tip": "Licitació pública",
+"tit": "Suministro de un vehículo para el transporte de contenedores especiales, equipado con grúa y equipo portacontenedores de gancho, con destino al servicio de prevención, extinción de incendios y salvamento de la Diputación Foral de Bizkaia.",
+"org": "Presidencia de la Autoridad Portuaria de Bilbao",
+"amb": "Estat",
+"pais": "ESP",
+"tem": [
+"Equipament de bombers i EPI"
+],
+"dest": [
+"Fabricants i distribuïdors"
+],
+"imp": null,
+"pub": "2026-12-02",
+"tanca": "2027-01-11",
+"font": "TED",
+"cpv": [
+"35110000"
+],
+"url": "https://ted.europa.eu/es/notice/-/detail/836439-2026",
+"exp": "836439-2026",
+"vist": "2026-12-13",
+"primer": "2026-12-13",
+"_font_nom": "TED"
+},
+{
+"id": "ted-850451-2026",
+"tip": "Licitació pública",
+"tit": "Acordo Quadro para Aquisição de Veículos e Equipamentos Operacionais para a Proteção Civil e Sapadores Florestais VI",
+"org": "Municípia, Empresa de Cartografia e Sistemas de Informação, SA",
+"amb": "Unió Europea",
+"pais": "PRT",
+"tem": [
+"Internacionalització"
+],
+"dest": [
+"Qualsevol empresa o pime"
+],
+"imp": 35633345.14,
+"pub": "2026-12-07",
+"tanca": "2027-01-11",
+"font": "TED",
+"cpv": [
+"35110000"
+],
+"url": "https://ted.europa.eu/es/notice/-/detail/850451-2026",
+"exp": "850451-2026",
+"vist": "2026-12-13",
+"primer": "2026-12-13",
+"_font_nom": "TED"
+},
+{
+"id": "ted-860979-2026",
+"tip": "Licitació pública",
+"tit": "Adquisición de Bomba Forestal Pesada (BFP) y dotación auxiliar con destino al Servicio de Prevención, Extinción de Incendios y Salvamento (S.P.E.I.S.) del Excmo. Ayuntamiento de Jaén",
+"org": "Alcaldía del Ayuntamiento de Jaén",
+"amb": "Estat",
+"pais": "ESP",
+"tem": [
+"Incendis forestals i interfície"
+],
+"dest": [
+"Fabricants i distribuïdors"
+],
+"imp": null,
+"pub": "2026-12-11",
+"tanca": "2027-01-11",
+"font": "TED",
+"cpv": [
+"34144210",
+"35110000",
+"35112000"
+],
+"url": "https://ted.europa.eu/es/notice/-/detail/860979-2026",
+"exp": "860979-2026",
+"vist": "2026-12-13",
+"primer": "2026-12-13",
+"_font_nom": "TED"
+},
+{
+"id": "ted-850158-2026",
+"tip": "Licitació pública",
+"tit": "Mantenimiento preventivo/correctivo sistemas pci inst. inta zona centro",
+"org": "Dirección General del INTA",
+"amb": "Estat",
+"pais": "ESP",
+"tem": [
+"Manteniment i inspecció (RIPCI)"
+],
+"dest": [
+"Instal·ladores i mantenidores"
+],
+"imp": null,
+"pub": "2026-12-07",
+"tanca": "2027-01-12",
+"font": "TED",
+"cpv": [
+"50413200"
+],
+"url": "https://ted.europa.eu/es/notice/-/detail/850158-2026",
+"exp": "850158-2026",
+"vist": "2026-12-13",
+"primer": "2026-12-13",
+"_font_nom": "TED"
+},
+{
+"id": "cido-c-22624898",
+"tip": "Licitació pública",
+"tit": "Servei de neteja, manteniment i subministrament d'equips de respiració autònoma (ERA) i els seus accessoris de la Direcció General de Prevenció, Extinció d'Incendis i Salvaments",
+"org": "Generalitat de Catalunya - Departament d'Interior i Seguretat Pública",
+"amb": "Catalunya",
+"tem": [
+"Manteniment i inspecció (RIPCI)"
+],
+"dest": [
+"Enginyeries i consultories",
+"Fabricants i distribuïdors",
+"Instal·ladores i mantenidores"
+],
+"imp": 4386818.39,
+"pub": null,
+"tanca": "2027-01-12T14:00",
+"font": "CIDO",
+"cpv": [
+"50610000"
+],
+"url": "https://cido.diba.cat/contractacio/22624898",
+"exp": "IT-2027-28",
+"tc": "Serveis",
+"proc": "Obert",
+"estatFont": "Termini obert",
+"vist": "2026-12-13",
+"primer": "2026-12-13",
+"_font_nom": "CIDO contractació"
+},
+{
+"id": "ted-859446-2026",
+"tip": "Licitació pública",
+"tit": "Suministro de vehículos con destino al servicio de prevención, extinción de incendios y salvamento (S.P.E.I.S.) del Ayuntamiento de Córdoba.",
+"org": "Junta de Gobierno del Ayuntamiento de Córdoba",
+"amb": "Estat",
+"pais": "ESP",
+"tem": [
+"Equipament de bombers i EPI"
+],
+"dest": [
+"Fabricants i distribuïdors"
+],
+"imp": 975718.0,
+"pub": "2026-12-10",
+"tanca": "2027-01-13",
+"font": "TED",
+"cpv": [
+"34144200",
+"34144213"
+],
+"url": "https://ted.europa.eu/es/notice/-/detail/859446-2026",
+"exp": "859446-2026",
+"vist": "2026-12-13",
+"primer": "2026-12-13",
+"_font_nom": "TED"
+},
+{
+"id": "ted-851297-2026",
+"tip": "Licitació pública",
+"tit": "Vérification préventive et maintenance corrective des Systèmes de Sécurité Incendie (SSI)",
+"org": "OFFICE PUBLIC DE L'HABITAT DE HAUTE GARONNE",
+"amb": "Unió Europea",
+"pais": "FRA",
+"tem": [
+"Internacionalització"
+],
+"dest": [
+"Qualsevol empresa o pime"
+],
+"imp": null,
+"pub": "2026-12-08",
+"tanca": "2027-01-15",
+"font": "TED",
+"cpv": [
+"31625100",
+"50413200",
+"50610000",
+"51700000"
+],
+"url": "https://ted.europa.eu/es/notice/-/detail/851297-2026",
+"exp": "851297-2026",
+"vist": "2026-12-13",
+"primer": "2026-12-13",
+"_font_nom": "TED"
+},
+{
+"id": "ted-837597-2026",
+"tip": "Licitació pública",
+"tit": "Servicio de asistencia técnica para el cuidado y mantenimiento biológico de los organismos marinos en las plantas de cultivo de las sedes de Santander, Vigo, Canarias y Murcia del Centro Nacional Instituto Español de Oceanografía de la Agencia Estatal Consejo Superior de Investigaciones Científicas.",
+"org": "Secretaría General de la Agencia Estatal Consejo Superior de Investigaciones Científicas",
+"amb": "Catalunya",
+"pais": "ESP",
+"tem": [
+"Manteniment i inspecció (RIPCI)"
+],
+"dest": [
+"Instal·ladores i mantenidores"
+],
+"imp": 3190569.6,
+"pub": "2026-12-02",
+"tanca": "2027-01-18",
+"font": "TED",
+"cpv": [
+"50413200",
+"77800000"
+],
+"url": "https://ted.europa.eu/es/notice/-/detail/837597-2026",
+"exp": "837597-2026",
+"vist": "2026-12-13",
+"primer": "2026-12-13",
+"_font_nom": "TED"
+},
+{
+"id": "ted-796607-2026",
+"tip": "Licitació pública",
+"tit": "La MAINTENANCE PREVENTIVE, CORRECTIVE ET FOURNITURES DES MOYENS DE SECOURS HORS SSI pour le GHT Cévennes Gard Camargue",
+"org": "GHT Cévennes-Gard-Camargue",
+"amb": "Unió Europea",
+"pais": "FRA",
+"tem": [
+"Internacionalització"
+],
+"dest": [
+"Qualsevol empresa o pime"
+],
+"imp": null,
+"pub": "2026-11-16",
+"tanca": "2027-01-19",
+"font": "TED",
+"cpv": [
+"50324200",
+"50413200",
+"50610000"
+],
+"url": "https://ted.europa.eu/es/notice/-/detail/796607-2026",
+"exp": "796607-2026",
+"vist": "2026-12-13",
+"primer": "2026-12-13",
+"_font_nom": "TED"
+},
+{
+"id": "ted-832211-2026",
+"tip": "Licitació pública",
+"tit": "Suministro de equipos y materiales de seguridad y rescate",
+"org": "Dirección de Gestión Económica de la Jefatura de Apoyo Logístico de la Armada",
+"amb": "Estat",
+"pais": "ESP",
+"tem": [],
+"dest": [
+"Fabricants i distribuïdors"
+],
+"imp": null,
+"pub": "2026-12-01",
+"tanca": "2027-01-29",
+"font": "TED",
+"cpv": [
+"35110000"
+],
+"url": "https://ted.europa.eu/es/notice/-/detail/832211-2026",
+"exp": "832211-2026",
+"vist": "2026-12-13",
+"primer": "2026-12-13",
+"_font_nom": "TED"
+},
+{
+"id": "ted-834540-2026",
+"tip": "Licitació pública",
+"tit": "FORNECIMENTO E INSTALAÇÃO DE UM SISTEMA INTEGRADO DE VIDEOVIGILÂNCIA DE INCÊNDIOS FLORESTAIS",
+"org": "Secretaria Regional de Equipamentos e Infraestruturas",
+"amb": "Unió Europea",
+"pais": "PRT",
+"tem": [
+"Internacionalització"
+],
+"dest": [
+"Instal·ladores i mantenidores"
+],
+"imp": 3184500.0,
+"pub": "2026-12-01",
+"tanca": "2027-02-08",
+"font": "TED",
+"cpv": [
+"31625100"
+],
+"url": "https://ted.europa.eu/es/notice/-/detail/834540-2026",
+"exp": "834540-2026",
+"vist": "2026-12-13",
+"primer": "2026-12-13",
+"_font_nom": "TED"
+},
+{
+"id": "cido-s-22222274",
+"tip": "Subvenció o ajut",
+"tit": "Subvencions per a actuacions en matèria forestal i de prevenció d'incendis forestals, any 2027-2028",
+"org": "Diputació de Girona",
+"amb": "Provincial (Diputació)",
+"tem": [
+"Incendis forestals i interfície"
+],
+"dest": [
+"Qualsevol empresa o pime"
+],
+"imp": null,
+"pub": null,
+"tanca": "2027-09-30",
+"font": "CIDO",
+"cpv": [],
+"url": "https://cido.diba.cat/subvencions/22222274",
+"exp": "20260923S2",
+"estatFont": "Termini obert",
+"vist": "2026-12-13",
+"primer": "2026-12-13",
+"_font_nom": "CIDO subvencions"
+},
+{
+"id": "cido-c-18508959",
+"tip": "Licitació pública",
+"tit": "Concessió demanial directa per la construcció de conductes privats de protecció contra incendis pel subsòl de vials públics situats dins del polígon industrial Poliger Sud Sector I",
+"org": "Ajuntament de Sant Jaume de Llierca",
+"amb": "Local",
+"tem": [],
+"dest": [
+"Qualsevol empresa o pime"
+],
+"imp": 0.0,
+"pub": null,
+"tanca": null,
+"font": "CIDO",
+"cpv": [],
+"url": "https://cido.diba.cat/contractacio/18508959",
+"exp": "",
+"tc": "",
+"proc": "",
+"estatFont": "Pendent de termini",
+"vist": "2026-12-13",
+"primer": "2026-12-13",
+"_font_nom": "CIDO contractació"
+},
+{
+"id": "ted-732301-2026",
+"tip": "Licitació pública",
+"tit": "Sistema Dinámico de Adquisición de suministro materiales diversos y productos de uso habitual para los diferentes departamentos del Ayuntamiento de Bétera",
+"org": "Junta de Gobierno del Ayuntamiento de Bétera",
+"amb": "Estat",
+"pais": "ESP",
+"tem": [],
+"dest": [
+"Fabricants i distribuïdors"
+],
+"imp": null,
+"pub": "2026-10-22",
+"tanca": null,
+"font": "TED",
+"cpv": [
+"03100000",
+"03121200",
+"03450000",
+"09100000",
+"09200000",
+"15000000",
+"18000000",
+"18100000",
+"18512200",
+"18530000",
+"19200000",
+"22000000",
+"22100000",
+"22113000",
+"22200000",
+"22458000",
+"22462000",
+"22900000",
+"24000000",
+"24312220",
+"24613000",
+"30190000",
+"30200000",
+"31000000",
+"31100000",
+"31625000",
+"32320000",
+"32330000",
+"33000000",
+"33600000",
+"33700000",
+"34330000",
+"35111300",
+"35120000",
+"35123400",
+"35125300",
+"35200000",
+"35300000",
+"35811200",
+"37000000",
+"37400000",
+"37500000",
+"38544000",
+"39100000",
+"39162000",
+"39220000",
+"39225500",
+"39225600",
+"39260000",
+"39293200",
+"39293400",
+"39294100",
+"39298000",
+"39298300",
+"39298900",
+"39500000",
+"39515100",
+"39515400",
+"39522100",
+"39700000",
+"39800000",
+"44000000",
+"44212000",
+"44411000",
+"44480000",
+"44500000",
+"45223800",
+"45223820",
+"45312100",
+"45343000",
+"45421143",
+"48000000",
+"48952000",
+"50413200"
+],
+"url": "https://ted.europa.eu/es/notice/-/detail/732301-2026",
+"exp": "732301-2026",
+"vist": "2026-12-13",
+"primer": "2026-12-13",
+"_font_nom": "TED"
+},
+{
+"id": "ted-737058-2026",
+"tip": "Licitació pública",
+"tit": "HA_HCT_202674_AC Extincteurs",
+"org": "SOCIETE HYDROELECTRIQUE DU MIDI (SHEM)",
+"amb": "Unió Europea",
+"pais": "FRA",
+"tem": [
+"Internacionalització"
+],
+"dest": [
+"Qualsevol empresa o pime"
+],
+"imp": null,
+"pub": "2026-10-23",
+"tanca": null,
+"font": "TED",
+"cpv": [
+"35110000"
+],
+"url": "https://ted.europa.eu/es/notice/-/detail/737058-2026",
+"exp": "737058-2026",
+"vist": "2026-12-13",
+"primer": "2026-12-13",
+"_font_nom": "TED"
+}
+]
+}
