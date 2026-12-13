@@ -386,6 +386,80 @@ def bdns():
     return out
 
 
+# ---------------------------------------------------------------- Funding & Tenders (programes europeus)
+FT = "https://api.tech.ec.europa.eu/search-api/prod/rest/search"
+
+
+def multipart(fields):
+    """Cos multipart/form-data amb parts JSON, com el que fa servir el portal europeu."""
+    b = "----clusic" + str(int(time.time() * 1000))
+    body = b""
+    for name, value in fields.items():
+        body += (f"--{b}\r\nContent-Disposition: form-data; name=\"{name}\"; filename=\"blob\"\r\n"
+                 f"Content-Type: application/json\r\n\r\n").encode() + json.dumps(value).encode() + b"\r\n"
+    body += f"--{b}--\r\n".encode()
+    return body, f"multipart/form-data; boundary={b}"
+
+
+def funding_tenders():
+    cfg = CFG.get("funding_tenders", {})
+    cerques = cfg.get("cerques", ["fire", "wildfire", "wildfires", "firefighting", "firefighters"])
+    excl = [norm(x) for x in cfg.get("exclusions", ["indirect fire", "fire support", "fire control system"])]
+    query = {"bool": {"must": [{"terms": {"type": ["1", "2", "8"]}}, {"terms": {"status": ["31094501", "31094502"]}}]}}
+    vistos, out, mostres = set(), [], []
+    for t in cerques:
+        body, ctype = multipart({"query": query, "languages": ["en"]})
+        url = FT + "?" + urllib.parse.urlencode({"apiKey": "SEDIA", "text": t, "pageSize": 100, "pageNumber": 1})
+        req = urllib.request.Request(url, data=body, headers={"User-Agent": UA, "Content-Type": ctype, "Accept": "application/json"}, method="POST")
+        with urllib.request.urlopen(req, timeout=60) as r:
+            js = json.loads(r.read().decode("utf-8"))
+        for res in js.get("results", []):
+            m = res.get("metadata", {})
+            ident = (m.get("identifier") or [res.get("reference")])[0]
+            if not ident or ident in vistos:
+                continue
+            vistos.add(ident)
+            tit = (m.get("title") or [res.get("summary") or ""])[0]
+            if any(e in norm(tit) for e in excl):
+                continue
+            if len(mostres) < 2:
+                mostres.append({k: m.get(k) for k in ("identifier", "title", "deadlineDate", "startDate", "status", "type", "callTitle")})
+            dl = sorted(iso_date(x) for x in (m.get("deadlineDate") or []) if iso_date(x))
+            imp = None
+            try:
+                bo = json.loads((m.get("budgetOverview") or ["{}"])[0])
+                for accions in (bo.get("budgetTopicActionMap") or {}).values():
+                    for a in accions:
+                        if str(a.get("action", "")).startswith(ident):
+                            imp = (imp or 0) + sum(float(v) for v in (a.get("budgetYearMap") or {}).values())
+            except Exception:
+                pass
+            tipus = (m.get("type") or [""])[0]
+            estat = "Propera" if (m.get("status") or [""])[0] == "31094501" else "Oberta"
+            prog = (m.get("callTitle") or [""])[0]
+            out.append({
+                "id": f"ft-{ident}",
+                "tip": "Licitació pública" if tipus == "2" else "Projecte col·laboratiu (R+D+i)",
+                "tit": tit.strip(),
+                "org": "Comissió Europea" + (f" · {prog}" if prog else "") + f" · {ident}",
+                "amb": "Unió Europea",
+                "tem": sorted(set(tematiques(tit) + ["Digitalització i innovació"])),
+                "dest": ["Enginyeries i consultories", "Fabricants i distribuïdors", "Qualsevol empresa o pime"],
+                "imp": imp,
+                "pub": iso_date((m.get("startDate") or [None])[0]),
+                "tanca": dl[-1] if dl else None,
+                "estat": estat,
+                "font": "F&T",
+                "cpv": [],
+                "url": (m.get("url") or [res.get("url")])[0],
+                "exp": ident,
+                "tc": "Convocatòria europea" + (" (encara no oberta)" if estat == "Propera" else ""),
+            })
+        time.sleep(1)
+    diag["fonts"]["F&T (programes UE)"] = {"rebuts": len(vistos), "mostra": mostres}
+    return out
+
+
 # ---------------------------------------------------------------- execució
 def vigent(it):
     """Oberta avui, o sense termini però publicada fa menys de 60 dies."""
@@ -402,7 +476,7 @@ def main():
         except Exception:
             previ = {}
     nous, estat = {}, {}
-    for nom, fn in [("CIDO contractació", cido_contractes), ("CIDO subvencions", cido_subvencions), ("TED", ted), ("BDNS", bdns)]:
+    for nom, fn in [("CIDO contractació", cido_contractes), ("CIDO subvencions", cido_subvencions), ("TED", ted), ("BDNS", bdns), ("F&T (programes UE)", funding_tenders)]:
         try:
             items = [it for it in fn() if vigent(it)]
             estat[nom] = {"ok": True, "n": len(items)}
