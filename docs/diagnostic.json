@@ -1,8 +1,8 @@
 {
- "execucio": "2026-12-14T09:13:20+00:00",
+ "execucio": "2026-12-15T08:44:44+00:00",
  "fonts": {
   "CIDO contractació": {
-   "rebuts": 1348,
+   "rebuts": 1309,
    "mostra": [
     {
      "institucioDesenvolupat": "Diputació de Barcelona - Servei de Teixit Productiu",
@@ -83,7 +83,7 @@
    ]
   },
   "CIDO subvencions": {
-   "rebuts": 1319,
+   "rebuts": 1335,
    "mostra": [
     {
      "institucioDesenvolupat": "Ajuntament de Torroella de Montgrí",
@@ -136,305 +136,510 @@
    ]
   },
   "TED": {
-   "consulta": "classification-cpv IN (50413200 35111* 35110000 31625* 44480000 44482* 45343* 45312100 71317100 34144210) AND buyer-country IN (ESP AND PRT FRA) AND publication-date>=20261015",
-   "rebuts": 367,
+   "consulta": "classification-cpv IN (50413200 35111* 35110000 31625* 44480000 44482* 45343* 45312100 71317100 34144210) AND buyer-country IN (ESP AND PRT FRA) AND publication-date>=20261016",
+   "rebuts": 362,
    "mostra": [
     {
      "place-of-performance": [
-      "FRY40",
-      "FRA",
-      "FRY40",
-      "FRA"
+      "ES212",
+      "ESP",
+      "ES212",
+      "ES212",
+      "ES212",
+      "ES212",
+      "ES212",
+      "ES212",
+      "ES212",
+      "ES212",
+      "ES212",
+      "ESP",
+      "ESP",
+      "ESP",
+      "ESP",
+      "ESP",
+      "ESP",
+      "ESP",
+      "ESP",
+      "ESP"
      ],
-     "deadline-receipt-tender-date-lot": [
-      "2026-11-17+01:00"
-     ],
-     "notice-type": "cn-standard",
-     "publication-number": "712528-2026",
+     "notice-type": "can-standard",
+     "publication-number": "715280-2026",
      "classification-cpv": [
-      "35111300",
-      "35100000",
-      "35111320",
-      "35111300",
-      "35100000",
-      "35111320"
+      "50413200",
+      "50610000",
+      "79711000",
+      "50413200",
+      "50413200",
+      "50413200",
+      "50413200",
+      "50413200",
+      "50413200",
+      "50413200",
+      "50413200",
+      "50413200",
+      "50610000",
+      "79711000",
+      "50610000",
+      "79711000",
+      "50610000",
+      "79711000",
+      "50610000",
+      "79711000"
      ],
-     "publication-date": "2026-10-15+02:00",
+     "estimated-value-lot": [
+      "773064",
+      "1062441.6",
+      "740611.2",
+      "1333459.2",
+      "876009.6",
+      "871756.8",
+      "1957051.2",
+      "531115.2",
+      "758140.8"
+     ],
+     "publication-date": "2026-10-16+02:00",
      "buyer-name": {
-      "fra": [
-       "Ville de Saint-Paul"
+      "spa": [
+       "Diputación Foral de Gipuzkoa - Departamento de Gobernanza"
       ]
      },
      "links": {
       "xml": {
-       "MUL": "https://ted.europa.eu/en/notice/712528-2026/xml"
+       "MUL": "https://ted.europa.eu/en/notice/715280-2026/xml"
       },
       "pdf": {
-       "BUL": "https://ted.europa.eu/bg/notice/712528-2026/pdf",
-       "SPA": "https://ted.europa.eu/es/notice/712528-2026/pdf",
-       "CES": "https://ted.europa.eu/cs/notice/712528-2026/pdf",
-       "DAN": "https://ted.europa.eu/da/notice/712528-2026/pdf",
-       "DEU": "https://ted.europa.eu/de/notice/712528-2026/pdf",
-       "EST": "https://ted.europa.eu/et/notice/712528-2026/pdf",
-       "ELL": "https://ted.europa.eu/el/notice/712528-2026/pdf",
-       "ENG": "https://ted.europa.eu/en/notice/712528-2026/pdf",
-       "FRA": "https://ted.europa.eu/fr/notice/712528-2026/pdf",
-       "GLE": "https://ted.europa.eu/ga/notice/712528-2026/pdf",
-       "HRV": "https://ted.europa.eu/hr/notice/712528-2026/pdf",
-       "ITA": "https://ted.europa.eu/it/notice/712528-2026/pdf",
-       "LAV": "https://ted.europa.eu/lv/notice/712528-2026/pdf",
-       "LIT": "https://ted.europa.eu/lt/notice/712528-2026/pdf",
-       "HUN": "https://ted.europa.eu/hu/notice/712528-2026/pdf",
-       "MLT": "https://ted.europa.eu/mt/notice/712528-2026/pdf",
-       "NLD": "https://ted.europa.eu/nl/notice/712528-2026/pdf",
-       "POL": "https://ted.europa.eu/pl/notice/712528-2026/pdf",
-       "POR": "https://ted.europa.eu/pt/notice/712528-2026/pdf",
-       "RON": "https://ted.europa.eu/ro/notice/712528-2026/pdf",
-       "SLK": "https://ted.europa.eu/sk/notice/712528-2026/pdf",
-       "SLV": "https://ted.europa.eu/sl/notice/712528-2026/pdf",
-       "FIN": "https://ted.europa.eu/fi/notice/712528-2026/pdf",
-       "SWE": "https://ted.europa.eu/sv/notice/712528-2026/pdf"
+       "BUL": "https://ted.europa.eu/bg/notice/715280-2026/pdf",
+       "SPA": "https://ted.europa.eu/es/notice/715280-2026/pdf",
+       "CES": "https://ted.europa.eu/cs/notice/715280-2026/pdf",
+       "DAN": "https://ted.europa.eu/da/notice/715280-2026/pdf",
+       "DEU": "https://ted.europa.eu/de/notice/715280-2026/pdf",
+       "EST": "https://ted.europa.eu/et/notice/715280-2026/pdf",
+       "ELL": "https://ted.europa.eu/el/notice/715280-2026/pdf",
+       "ENG": "https://ted.europa.eu/en/notice/715280-2026/pdf",
+       "FRA": "https://ted.europa.eu/fr/notice/715280-2026/pdf",
+       "GLE": "https://ted.europa.eu/ga/notice/715280-2026/pdf",
+       "HRV": "https://ted.europa.eu/hr/notice/715280-2026/pdf",
+       "ITA": "https://ted.europa.eu/it/notice/715280-2026/pdf",
+       "LAV": "https://ted.europa.eu/lv/notice/715280-2026/pdf",
+       "LIT": "https://ted.europa.eu/lt/notice/715280-2026/pdf",
+       "HUN": "https://ted.europa.eu/hu/notice/715280-2026/pdf",
+       "MLT": "https://ted.europa.eu/mt/notice/715280-2026/pdf",
+       "NLD": "https://ted.europa.eu/nl/notice/715280-2026/pdf",
+       "POL": "https://ted.europa.eu/pl/notice/715280-2026/pdf",
+       "POR": "https://ted.europa.eu/pt/notice/715280-2026/pdf",
+       "RON": "https://ted.europa.eu/ro/notice/715280-2026/pdf",
+       "SLK": "https://ted.europa.eu/sk/notice/715280-2026/pdf",
+       "SLV": "https://ted.europa.eu/sl/notice/715280-2026/pdf",
+       "FIN": "https://ted.europa.eu/fi/notice/715280-2026/pdf",
+       "SWE": "https://ted.europa.eu/sv/notice/715280-2026/pdf"
       },
       "pdfs": {
-       "FRA": "https://ted.europa.eu/fr/notice/712528-2026/pdfs"
+       "SPA": "https://ted.europa.eu/es/notice/715280-2026/pdfs"
       },
       "html": {
-       "BUL": "https://ted.europa.eu/bg/notice/-/detail/712528-2026",
-       "SPA": "https://ted.europa.eu/es/notice/-/detail/712528-2026",
-       "CES": "https://ted.europa.eu/cs/notice/-/detail/712528-2026",
-       "DAN": "https://ted.europa.eu/da/notice/-/detail/712528-2026",
-       "DEU": "https://ted.europa.eu/de/notice/-/detail/712528-2026",
-       "EST": "https://ted.europa.eu/et/notice/-/detail/712528-2026",
-       "ELL": "https://ted.europa.eu/el/notice/-/detail/712528-2026",
-       "ENG": "https://ted.europa.eu/en/notice/-/detail/712528-2026",
-       "FRA": "https://ted.europa.eu/fr/notice/-/detail/712528-2026",
-       "GLE": "https://ted.europa.eu/ga/notice/-/detail/712528-2026",
-       "HRV": "https://ted.europa.eu/hr/notice/-/detail/712528-2026",
-       "ITA": "https://ted.europa.eu/it/notice/-/detail/712528-2026",
-       "LAV": "https://ted.europa.eu/lv/notice/-/detail/712528-2026",
-       "LIT": "https://ted.europa.eu/lt/notice/-/detail/712528-2026",
-       "HUN": "https://ted.europa.eu/hu/notice/-/detail/712528-2026",
-       "MLT": "https://ted.europa.eu/mt/notice/-/detail/712528-2026",
-       "NLD": "https://ted.europa.eu/nl/notice/-/detail/712528-2026",
-       "POL": "https://ted.europa.eu/pl/notice/-/detail/712528-2026",
-       "POR": "https://ted.europa.eu/pt/notice/-/detail/712528-2026",
-       "RON": "https://ted.europa.eu/ro/notice/-/detail/712528-2026",
-       "SLK": "https://ted.europa.eu/sk/notice/-/detail/712528-2026",
-       "SLV": "https://ted.europa.eu/sl/notice/-/detail/712528-2026",
-       "FIN": "https://ted.europa.eu/fi/notice/-/detail/712528-2026",
-       "SWE": "https://ted.europa.eu/sv/notice/-/detail/712528-2026"
+       "BUL": "https://ted.europa.eu/bg/notice/-/detail/715280-2026",
+       "SPA": "https://ted.europa.eu/es/notice/-/detail/715280-2026",
+       "CES": "https://ted.europa.eu/cs/notice/-/detail/715280-2026",
+       "DAN": "https://ted.europa.eu/da/notice/-/detail/715280-2026",
+       "DEU": "https://ted.europa.eu/de/notice/-/detail/715280-2026",
+       "EST": "https://ted.europa.eu/et/notice/-/detail/715280-2026",
+       "ELL": "https://ted.europa.eu/el/notice/-/detail/715280-2026",
+       "ENG": "https://ted.europa.eu/en/notice/-/detail/715280-2026",
+       "FRA": "https://ted.europa.eu/fr/notice/-/detail/715280-2026",
+       "GLE": "https://ted.europa.eu/ga/notice/-/detail/715280-2026",
+       "HRV": "https://ted.europa.eu/hr/notice/-/detail/715280-2026",
+       "ITA": "https://ted.europa.eu/it/notice/-/detail/715280-2026",
+       "LAV": "https://ted.europa.eu/lv/notice/-/detail/715280-2026",
+       "LIT": "https://ted.europa.eu/lt/notice/-/detail/715280-2026",
+       "HUN": "https://ted.europa.eu/hu/notice/-/detail/715280-2026",
+       "MLT": "https://ted.europa.eu/mt/notice/-/detail/715280-2026",
+       "NLD": "https://ted.europa.eu/nl/notice/-/detail/715280-2026",
+       "POL": "https://ted.europa.eu/pl/notice/-/detail/715280-2026",
+       "POR": "https://ted.europa.eu/pt/notice/-/detail/715280-2026",
+       "RON": "https://ted.europa.eu/ro/notice/-/detail/715280-2026",
+       "SLK": "https://ted.europa.eu/sk/notice/-/detail/715280-2026",
+       "SLV": "https://ted.europa.eu/sl/notice/-/detail/715280-2026",
+       "FIN": "https://ted.europa.eu/fi/notice/-/detail/715280-2026",
+       "SWE": "https://ted.europa.eu/sv/notice/-/detail/715280-2026"
       },
       "htmlDirect": {
-       "BUL": "https://ted.europa.eu/bg/notice/712528-2026/html",
-       "SPA": "https://ted.europa.eu/es/notice/712528-2026/html",
-       "CES": "https://ted.europa.eu/cs/notice/712528-2026/html",
-       "DAN": "https://ted.europa.eu/da/notice/712528-2026/html",
-       "DEU": "https://ted.europa.eu/de/notice/712528-2026/html",
-       "EST": "https://ted.europa.eu/et/notice/712528-2026/html",
-       "ELL": "https://ted.europa.eu/el/notice/712528-2026/html",
-       "ENG": "https://ted.europa.eu/en/notice/712528-2026/html",
-       "FRA": "https://ted.europa.eu/fr/notice/712528-2026/html",
-       "GLE": "https://ted.europa.eu/ga/notice/712528-2026/html",
-       "HRV": "https://ted.europa.eu/hr/notice/712528-2026/html",
-       "ITA": "https://ted.europa.eu/it/notice/712528-2026/html",
-       "LAV": "https://ted.europa.eu/lv/notice/712528-2026/html",
-       "LIT": "https://ted.europa.eu/lt/notice/712528-2026/html",
-       "HUN": "https://ted.europa.eu/hu/notice/712528-2026/html",
-       "MLT": "https://ted.europa.eu/mt/notice/712528-2026/html",
-       "NLD": "https://ted.europa.eu/nl/notice/712528-2026/html",
-       "POL": "https://ted.europa.eu/pl/notice/712528-2026/html",
-       "POR": "https://ted.europa.eu/pt/notice/712528-2026/html",
-       "RON": "https://ted.europa.eu/ro/notice/712528-2026/html",
-       "SLK": "https://ted.europa.eu/sk/notice/712528-2026/html",
-       "SLV": "https://ted.europa.eu/sl/notice/712528-2026/html",
-       "FIN": "https://ted.europa.eu/fi/notice/712528-2026/html",
-       "SWE": "https://ted.europa.eu/sv/notice/712528-2026/html"
+       "BUL": "https://ted.europa.eu/bg/notice/715280-2026/html",
+       "SPA": "https://ted.europa.eu/es/notice/715280-2026/html",
+       "CES": "https://ted.europa.eu/cs/notice/715280-2026/html",
+       "DAN": "https://ted.europa.eu/da/notice/715280-2026/html",
+       "DEU": "https://ted.europa.eu/de/notice/715280-2026/html",
+       "EST": "https://ted.europa.eu/et/notice/715280-2026/html",
+       "ELL": "https://ted.europa.eu/el/notice/715280-2026/html",
+       "ENG": "https://ted.europa.eu/en/notice/715280-2026/html",
+       "FRA": "https://ted.europa.eu/fr/notice/715280-2026/html",
+       "GLE": "https://ted.europa.eu/ga/notice/715280-2026/html",
+       "HRV": "https://ted.europa.eu/hr/notice/715280-2026/html",
+       "ITA": "https://ted.europa.eu/it/notice/715280-2026/html",
+       "LAV": "https://ted.europa.eu/lv/notice/715280-2026/html",
+       "LIT": "https://ted.europa.eu/lt/notice/715280-2026/html",
+       "HUN": "https://ted.europa.eu/hu/notice/715280-2026/html",
+       "MLT": "https://ted.europa.eu/mt/notice/715280-2026/html",
+       "NLD": "https://ted.europa.eu/nl/notice/715280-2026/html",
+       "POL": "https://ted.europa.eu/pl/notice/715280-2026/html",
+       "POR": "https://ted.europa.eu/pt/notice/715280-2026/html",
+       "RON": "https://ted.europa.eu/ro/notice/715280-2026/html",
+       "SLK": "https://ted.europa.eu/sk/notice/715280-2026/html",
+       "SLV": "https://ted.europa.eu/sl/notice/715280-2026/html",
+       "FIN": "https://ted.europa.eu/fi/notice/715280-2026/html",
+       "SWE": "https://ted.europa.eu/sv/notice/715280-2026/html"
       }
      },
      "notice-title": {
-      "hun": "Franciaország – Tűzoltó készülékek – Maintenance, acquisition et mise en place des moyens de secours contre l'incendie autres que les équipements d'alarme dans les bâtiments communaux de Saint Paul",
-      "lav": "Francija – Ugunsdzēšanas aparāts – Maintenance, acquisition et mise en place des moyens de secours contre l'incendie autres que les équipements d'alarme dans les bâtiments communaux de Saint Paul",
-      "swe": "Frankrike – Brandsläckare – Maintenance, acquisition et mise en place des moyens de secours contre l'incendie autres que les équipements d'alarme dans les bâtiments communaux de Saint Paul",
-      "gle": "An Fhrainc – Fire extinguishers – Maintenance, acquisition et mise en place des moyens de secours contre l'incendie autres que les équipements d'alarme dans les bâtiments communaux de Saint Paul",
-      "ell": "Γαλλία – Πυροκατασβεστήρες – Maintenance, acquisition et mise en place des moyens de secours contre l'incendie autres que les équipements d'alarme dans les bâtiments communaux de Saint Paul",
-      "spa": "Francia – Extintores – Maintenance, acquisition et mise en place des moyens de secours contre l'incendie autres que les équipements d'alarme dans les bâtiments communaux de Saint Paul",
-      "est": "Prantsusmaa – Tulekustutid – Maintenance, acquisition et mise en place des moyens de secours contre l'incendie autres que les équipements d'alarme dans les bâtiments communaux de Saint Paul",
-      "nld": "Frankrijk – Brandblustoestellen – Maintenance, acquisition et mise en place des moyens de secours contre l'incendie autres que les équipements d'alarme dans les bâtiments communaux de Saint Paul",
-      "fin": "Ranska – Sammuttimet – Maintenance, acquisition et mise en place des moyens de secours contre l'incendie autres que les équipements d'alarme dans les bâtiments communaux de Saint Paul",
-      "pol": "Francja – Gaśnice – Maintenance, acquisition et mise en place des moyens de secours contre l'incendie autres que les équipements d'alarme dans les bâtiments communaux de Saint Paul",
-      "hrv": "Francuska – Aparati za gašenje – Maintenance, acquisition et mise en place des moyens de secours contre l'incendie autres que les équipements d'alarme dans les bâtiments communaux de Saint Paul",
-      "ces": "Francie – Hasicí přístroje – Maintenance, acquisition et mise en place des moyens de secours contre l'incendie autres que les équipements d'alarme dans les bâtiments communaux de Saint Paul",
-      "dan": "Frankrig – Brandslukkere – Maintenance, acquisition et mise en place des moyens de secours contre l'incendie autres que les équipements d'alarme dans les bâtiments communaux de Saint Paul",
-      "ron": "Franţa – Extinctoare – Maintenance, acquisition et mise en place des moyens de secours contre l'incendie autres que les équipements d'alarme dans les bâtiments communaux de Saint Paul",
-      "por": "França – Extintores – Maintenance, acquisition et mise en place des moyens de secours contre l'incendie autres que les équipements d'alarme dans les bâtiments communaux de Saint Paul",
-      "slk": "Francúzsko – Hasiace zariadenia – Maintenance, acquisition et mise en place des moyens de secours contre l'incendie autres que les équipements d'alarme dans les bâtiments communaux de Saint Paul",
-      "fra": "France – Appareils extincteurs – Maintenance, acquisition et mise en place des moyens de secours contre l'incendie autres que les équipements d'alarme dans les bâtiments communaux de Saint Paul",
-      "mlt": "Franza – Apparat li jitfi n-nar (estinturi) – Maintenance, acquisition et mise en place des moyens de secours contre l'incendie autres que les équipements d'alarme dans les bâtiments communaux de Saint Paul",
-      "deu": "Frankreich – Feuerlöscher – Maintenance, acquisition et mise en place des moyens de secours contre l'incendie autres que les équipements d'alarme dans les bâtiments communaux de Saint Paul",
-      "lit": "Prancūzija – Ugnies gesintuvai – Maintenance, acquisition et mise en place des moyens de secours contre l'incendie autres que les équipements d'alarme dans les bâtiments communaux de Saint Paul",
-      "ita": "Francia – Estintori – Maintenance, acquisition et mise en place des moyens de secours contre l'incendie autres que les équipements d'alarme dans les bâtiments communaux de Saint Paul",
-      "bul": "Фpaнция – Пожарогасители – Maintenance, acquisition et mise en place des moyens de secours contre l'incendie autres que les équipements d'alarme dans les bâtiments communaux de Saint Paul",
-      "slv": "Francija – Gasilni aparati – Maintenance, acquisition et mise en place des moyens de secours contre l'incendie autres que les équipements d'alarme dans les bâtiments communaux de Saint Paul",
-      "eng": "France – Fire extinguishers – Maintenance, acquisition et mise en place des moyens de secours contre l'incendie autres que les équipements d'alarme dans les bâtiments communaux de Saint Paul"
+      "hun": "Spanyolország – Tűzoltó készülékkel kapcsolatos javítási és karbantartási szolgáltatások – Acuerdo marco para el Servicio de mantenimiento de sistemas de seguridad y protección contra incendios a través de la Central de Contratación Foral de Gipuzkoa",
+      "lav": "Spānija – Ugunsdzēšanas aprīkojuma remonta un tehniskās apkopes pakalpojumi – Acuerdo marco para el Servicio de mantenimiento de sistemas de seguridad y protección contra incendios a través de la Central de Contratación Foral de Gipuzkoa",
+      "swe": "Spanien – Reparation och underhåll av utrustning och anordningar för brandbekämpning – Acuerdo marco para el Servicio de mantenimiento de sistemas de seguridad y protección contra incendios a través de la Central de Contratación Foral de Gipuzkoa",
+      "gle": "An Spáinn – Repair and maintenance services of firefighting equipment – Acuerdo marco para el Servicio de mantenimiento de sistemas de seguridad y protección contra incendios a través de la Central de Contratación Foral de Gipuzkoa",
+      "ell": "Ισπανία – Υπηρεσίες επισκευής και συντήρησης εξοπλισμού πυρόσβεσης – Acuerdo marco para el Servicio de mantenimiento de sistemas de seguridad y protección contra incendios a través de la Central de Contratación Foral de Gipuzkoa",
+      "spa": "España – Servicios de reparación y mantenimiento de instalaciones contra incendios – Acuerdo marco para el Servicio de mantenimiento de sistemas de seguridad y protección contra incendios a través de la Central de Contratación Foral de Gipuzkoa",
+      "est": "Hispaania – Tuletõrjeseadmete hooldusteenused – Acuerdo marco para el Servicio de mantenimiento de sistemas de seguridad y protección contra incendios a través de la Central de Contratación Foral de Gipuzkoa",
+      "nld": "Spanje – Reparatie en onderhoud van brandblusinstallaties – Acuerdo marco para el Servicio de mantenimiento de sistemas de seguridad y protección contra incendios a través de la Central de Contratación Foral de Gipuzkoa",
+      "fin": "Espanja – Palontorjuntalaitteiden korjaus ja huolto – Acuerdo marco para el Servicio de mantenimiento de sistemas de seguridad y protección contra incendios a través de la Central de Contratación Foral de Gipuzkoa",
+      "pol": "Hiszpania – Usługi w zakresie napraw i konserwacji sprzętu gaśniczego – Acuerdo marco para el Servicio de mantenimiento de sistemas de seguridad y protección contra incendios a través de la Central de Contratación Foral de Gipuzkoa",
+      "hrv": "Španjolska – Usluge popravaka i održavanja vatrogasne opreme – Acuerdo marco para el Servicio de mantenimiento de sistemas de seguridad y protección contra incendios a través de la Central de Contratación Foral de Gipuzkoa",
+      "ces": "Španělsko – Opravy a údržba protipožárních systémů a hasicích přístrojů – Acuerdo marco para el Servicio de mantenimiento de sistemas de seguridad y protección contra incendios a través de la Central de Contratación Foral de Gipuzkoa",
+      "dan": "Spanien – Reparation og vedligeholdelse af brandslukningsanlæg – Acuerdo marco para el Servicio de mantenimiento de sistemas de seguridad y protección contra incendios a través de la Central de Contratación Foral de Gipuzkoa",
+      "ron": "Spania – Servicii de reparare şi de întreţinere a echipamentului de stingere a incendiilor – Acuerdo marco para el Servicio de mantenimiento de sistemas de seguridad y protección contra incendios a través de la Central de Contratación Foral de Gipuzkoa",
+      "por": "Espanha – Serviços de reparação e manutenção de equipamento de combate a incêndios – Acuerdo marco para el Servicio de mantenimiento de sistemas de seguridad y protección contra incendios a través de la Central de Contratación Foral de Gipuzkoa",
+      "slk": "Španielsko – Opravy a údržba protipožiarnych zariadení – Acuerdo marco para el Servicio de mantenimiento de sistemas de seguridad y protección contra incendios a través de la Central de Contratación Foral de Gipuzkoa",
+      "fra": "Espagne – Services de réparation et d'entretien d'installations d'extinction d'incendie – Acuerdo marco para el Servicio de mantenimiento de sistemas de seguridad y protección contra incendios a través de la Central de Contratación Foral de Gipuzkoa",
+      "mlt": "Spanja – Servizzi ta’ tiswija u tal-manutenzjoni ta’ l-apparat tat-tifi tan-nar – Acuerdo marco para el Servicio de mantenimiento de sistemas de seguridad y protección contra incendios a través de la Central de Contratación Foral de Gipuzkoa",
+      "deu": "Spanien – Reparatur und Wartung von Feuerlöschanlagen – Acuerdo marco para el Servicio de mantenimiento de sistemas de seguridad y protección contra incendios a través de la Central de Contratación Foral de Gipuzkoa",
+      "lit": "Ispanija – Gaisrų gesinimo įrenginių priežiūros paslaugos – Acuerdo marco para el Servicio de mantenimiento de sistemas de seguridad y protección contra incendios a través de la Central de Contratación Foral de Gipuzkoa",
+      "ita": "Spagna – Servizi di riparazione e manutenzione di impianti antincendio – Acuerdo marco para el Servicio de mantenimiento de sistemas de seguridad y protección contra incendios a través de la Central de Contratación Foral de Gipuzkoa",
+      "bul": "Иcпaния – Услуги по ремонт и поддържане на пожарогасители – Acuerdo marco para el Servicio de mantenimiento de sistemas de seguridad y protección contra incendios a través de la Central de Contratación Foral de Gipuzkoa",
+      "slv": "Španija – Storitve popravila in vzdrževanja opreme za gašenje požara – Acuerdo marco para el Servicio de mantenimiento de sistemas de seguridad y protección contra incendios a través de la Central de Contratación Foral de Gipuzkoa",
+      "eng": "Spain – Repair and maintenance services of firefighting equipment – Acuerdo marco para el Servicio de mantenimiento de sistemas de seguridad y protección contra incendios a través de la Central de Contratación Foral de Gipuzkoa"
      },
      "buyer-country": [
-      "FRA"
+      "ESP"
      ]
     },
     {
      "place-of-performance": [
-      "00"
+      "ES511",
+      "ESP",
+      "ES511",
+      "ES511",
+      "ES511",
+      "ES511",
+      "ES511",
+      "ES511",
+      "ES511",
+      "ESP",
+      "ESP",
+      "ESP",
+      "ESP",
+      "ESP",
+      "ESP",
+      "ESP"
      ],
      "notice-type": "can-standard",
-     "publication-number": "712864-2026",
+     "publication-number": "715600-2026",
      "classification-cpv": [
-      "71317100",
-      "71317100",
-      "71317100",
-      "71317100",
-      "71317100",
-      "71317100",
-      "71317100",
-      "71317100"
+      "33141100",
+      "35113400",
+      "35113400",
+      "35113400",
+      "35113400",
+      "35113400",
+      "35113400",
+      "35113400",
+      "33199000",
+      "33141420",
+      "39511100",
+      "33770000",
+      "39530000",
+      "18925200",
+      "18143000",
+      "30192124",
+      "33141000",
+      "33140000",
+      "33199000",
+      "33141420",
+      "39511100",
+      "33770000",
+      "39530000",
+      "18925200",
+      "18143000",
+      "30192124",
+      "33141000",
+      "33140000",
+      "33199000",
+      "33141420",
+      "39511100",
+      "33770000",
+      "39530000",
+      "18925200",
+      "18143000",
+      "30192124",
+      "33141000",
+      "33140000",
+      "33199000",
+      "33141420",
+      "39511100",
+      "33770000",
+      "39530000",
+      "18925200",
+      "18143000",
+      "30192124",
+      "33141000",
+      "33140000",
+      "33199000",
+      "33141420",
+      "39511100",
+      "33770000",
+      "39530000",
+      "18925200",
+      "18143000",
+      "30192124",
+      "33141000",
+      "33140000",
+      "33199000",
+      "33141420",
+      "39511100",
+      "33770000",
+      "39530000",
+      "18925200",
+      "18143000",
+      "30192124",
+      "33141000",
+      "33140000",
+      "33199000",
+      "33141420",
+      "39511100",
+      "33770000",
+      "39530000",
+      "18925200",
+      "18143000",
+      "30192124",
+      "33141000",
+      "33140000"
      ],
-     "publication-date": "2026-10-15+02:00",
+     "estimated-value-lot": [
+      "1612.8",
+      "34500",
+      "77769.6",
+      "50178",
+      "214273.73",
+      "27358.17",
+      "26846.4"
+     ],
+     "publication-date": "2026-10-16+02:00",
      "buyer-name": {
-      "fra": [
-       "Région Hauts-de-France"
+      "spa": [
+       "CONSORCI HOSPITAL CLÍNIC DE BARCELONA (HCB)"
       ]
      },
      "links": {
       "xml": {
-       "MUL": "https://ted.europa.eu/en/notice/712864-2026/xml"
+       "MUL": "https://ted.europa.eu/en/notice/715600-2026/xml"
       },
       "pdf": {
-       "BUL": "https://ted.europa.eu/bg/notice/712864-2026/pdf",
-       "SPA": "https://ted.europa.eu/es/notice/712864-2026/pdf",
-       "CES": "https://ted.europa.eu/cs/notice/712864-2026/pdf",
-       "DAN": "https://ted.europa.eu/da/notice/712864-2026/pdf",
-       "DEU": "https://ted.europa.eu/de/notice/712864-2026/pdf",
-       "EST": "https://ted.europa.eu/et/notice/712864-2026/pdf",
-       "ELL": "https://ted.europa.eu/el/notice/712864-2026/pdf",
-       "ENG": "https://ted.europa.eu/en/notice/712864-2026/pdf",
-       "FRA": "https://ted.europa.eu/fr/notice/712864-2026/pdf",
-       "GLE": "https://ted.europa.eu/ga/notice/712864-2026/pdf",
-       "HRV": "https://ted.europa.eu/hr/notice/712864-2026/pdf",
-       "ITA": "https://ted.europa.eu/it/notice/712864-2026/pdf",
-       "LAV": "https://ted.europa.eu/lv/notice/712864-2026/pdf",
-       "LIT": "https://ted.europa.eu/lt/notice/712864-2026/pdf",
-       "HUN": "https://ted.europa.eu/hu/notice/712864-2026/pdf",
-       "MLT": "https://ted.europa.eu/mt/notice/712864-2026/pdf",
-       "NLD": "https://ted.europa.eu/nl/notice/712864-2026/pdf",
-       "POL": "https://ted.europa.eu/pl/notice/712864-2026/pdf",
-       "POR": "https://ted.europa.eu/pt/notice/712864-2026/pdf",
-       "RON": "https://ted.europa.eu/ro/notice/712864-2026/pdf",
-       "SLK": "https://ted.europa.eu/sk/notice/712864-2026/pdf",
-       "SLV": "https://ted.europa.eu/sl/notice/712864-2026/pdf",
-       "FIN": "https://ted.europa.eu/fi/notice/712864-2026/pdf",
-       "SWE": "https://ted.europa.eu/sv/notice/712864-2026/pdf"
+       "BUL": "https://ted.europa.eu/bg/notice/715600-2026/pdf",
+       "SPA": "https://ted.europa.eu/es/notice/715600-2026/pdf",
+       "CES": "https://ted.europa.eu/cs/notice/715600-2026/pdf",
+       "DAN": "https://ted.europa.eu/da/notice/715600-2026/pdf",
+       "DEU": "https://ted.europa.eu/de/notice/715600-2026/pdf",
+       "EST": "https://ted.europa.eu/et/notice/715600-2026/pdf",
+       "ELL": "https://ted.europa.eu/el/notice/715600-2026/pdf",
+       "ENG": "https://ted.europa.eu/en/notice/715600-2026/pdf",
+       "FRA": "https://ted.europa.eu/fr/notice/715600-2026/pdf",
+       "GLE": "https://ted.europa.eu/ga/notice/715600-2026/pdf",
+       "HRV": "https://ted.europa.eu/hr/notice/715600-2026/pdf",
+       "ITA": "https://ted.europa.eu/it/notice/715600-2026/pdf",
+       "LAV": "https://ted.europa.eu/lv/notice/715600-2026/pdf",
+       "LIT": "https://ted.europa.eu/lt/notice/715600-2026/pdf",
+       "HUN": "https://ted.europa.eu/hu/notice/715600-2026/pdf",
+       "MLT": "https://ted.europa.eu/mt/notice/715600-2026/pdf",
+       "NLD": "https://ted.europa.eu/nl/notice/715600-2026/pdf",
+       "POL": "https://ted.europa.eu/pl/notice/715600-2026/pdf",
+       "POR": "https://ted.europa.eu/pt/notice/715600-2026/pdf",
+       "RON": "https://ted.europa.eu/ro/notice/715600-2026/pdf",
+       "SLK": "https://ted.europa.eu/sk/notice/715600-2026/pdf",
+       "SLV": "https://ted.europa.eu/sl/notice/715600-2026/pdf",
+       "FIN": "https://ted.europa.eu/fi/notice/715600-2026/pdf",
+       "SWE": "https://ted.europa.eu/sv/notice/715600-2026/pdf"
       },
       "pdfs": {
-       "FRA": "https://ted.europa.eu/fr/notice/712864-2026/pdfs"
+       "SPA": "https://ted.europa.eu/es/notice/715600-2026/pdfs"
       },
       "html": {
-       "BUL": "https://ted.europa.eu/bg/notice/-/detail/712864-2026",
-       "SPA": "https://ted.europa.eu/es/notice/-/detail/712864-2026",
-       "CES": "https://ted.europa.eu/cs/notice/-/detail/712864-2026",
-       "DAN": "https://ted.europa.eu/da/notice/-/detail/712864-2026",
-       "DEU": "https://ted.europa.eu/de/notice/-/detail/712864-2026",
-       "EST": "https://ted.europa.eu/et/notice/-/detail/712864-2026",
-       "ELL": "https://ted.europa.eu/el/notice/-/detail/712864-2026",
-       "ENG": "https://ted.europa.eu/en/notice/-/detail/712864-2026",
-       "FRA": "https://ted.europa.eu/fr/notice/-/detail/712864-2026",
-       "GLE": "https://ted.europa.eu/ga/notice/-/detail/712864-2026",
-       "HRV": "https://ted.europa.eu/hr/notice/-/detail/712864-2026",
-       "ITA": "https://ted.europa.eu/it/notice/-/detail/712864-2026",
-       "LAV": "https://ted.europa.eu/lv/notice/-/detail/712864-2026",
-       "LIT": "https://ted.europa.eu/lt/notice/-/detail/712864-2026",
-       "HUN": "https://ted.europa.eu/hu/notice/-/detail/712864-2026",
-       "MLT": "https://ted.europa.eu/mt/notice/-/detail/712864-2026",
-       "NLD": "https://ted.europa.eu/nl/notice/-/detail/712864-2026",
-       "POL": "https://ted.europa.eu/pl/notice/-/detail/712864-2026",
-       "POR": "https://ted.europa.eu/pt/notice/-/detail/712864-2026",
-       "RON": "https://ted.europa.eu/ro/notice/-/detail/712864-2026",
-       "SLK": "https://ted.europa.eu/sk/notice/-/detail/712864-2026",
-       "SLV": "https://ted.europa.eu/sl/notice/-/detail/712864-2026",
-       "FIN": "https://ted.europa.eu/fi/notice/-/detail/712864-2026",
-       "SWE": "https://ted.europa.eu/sv/notice/-/detail/712864-2026"
+       "BUL": "https://ted.europa.eu/bg/notice/-/detail/715600-2026",
+       "SPA": "https://ted.europa.eu/es/notice/-/detail/715600-2026",
+       "CES": "https://ted.europa.eu/cs/notice/-/detail/715600-2026",
+       "DAN": "https://ted.europa.eu/da/notice/-/detail/715600-2026",
+       "DEU": "https://ted.europa.eu/de/notice/-/detail/715600-2026",
+       "EST": "https://ted.europa.eu/et/notice/-/detail/715600-2026",
+       "ELL": "https://ted.europa.eu/el/notice/-/detail/715600-2026",
+       "ENG": "https://ted.europa.eu/en/notice/-/detail/715600-2026",
+       "FRA": "https://ted.europa.eu/fr/notice/-/detail/715600-2026",
+       "GLE": "https://ted.europa.eu/ga/notice/-/detail/715600-2026",
+       "HRV": "https://ted.europa.eu/hr/notice/-/detail/715600-2026",
+       "ITA": "https://ted.europa.eu/it/notice/-/detail/715600-2026",
+       "LAV": "https://ted.europa.eu/lv/notice/-/detail/715600-2026",
+       "LIT": "https://ted.europa.eu/lt/notice/-/detail/715600-2026",
+       "HUN": "https://ted.europa.eu/hu/notice/-/detail/715600-2026",
+       "MLT": "https://ted.europa.eu/mt/notice/-/detail/715600-2026",
+       "NLD": "https://ted.europa.eu/nl/notice/-/detail/715600-2026",
+       "POL": "https://ted.europa.eu/pl/notice/-/detail/715600-2026",
+       "POR": "https://ted.europa.eu/pt/notice/-/detail/715600-2026",
+       "RON": "https://ted.europa.eu/ro/notice/-/detail/715600-2026",
+       "SLK": "https://ted.europa.eu/sk/notice/-/detail/715600-2026",
+       "SLV": "https://ted.europa.eu/sl/notice/-/detail/715600-2026",
+       "FIN": "https://ted.europa.eu/fi/notice/-/detail/715600-2026",
+       "SWE": "https://ted.europa.eu/sv/notice/-/detail/715600-2026"
       },
       "htmlDirect": {
-       "BUL": "https://ted.europa.eu/bg/notice/712864-2026/html",
-       "SPA": "https://ted.europa.eu/es/notice/712864-2026/html",
-       "CES": "https://ted.europa.eu/cs/notice/712864-2026/html",
-       "DAN": "https://ted.europa.eu/da/notice/712864-2026/html",
-       "DEU": "https://ted.europa.eu/de/notice/712864-2026/html",
-       "EST": "https://ted.europa.eu/et/notice/712864-2026/html",
-       "ELL": "https://ted.europa.eu/el/notice/712864-2026/html",
-       "ENG": "https://ted.europa.eu/en/notice/712864-2026/html",
-       "FRA": "https://ted.europa.eu/fr/notice/712864-2026/html",
-       "GLE": "https://ted.europa.eu/ga/notice/712864-2026/html",
-       "HRV": "https://ted.europa.eu/hr/notice/712864-2026/html",
-       "ITA": "https://ted.europa.eu/it/notice/712864-2026/html",
-       "LAV": "https://ted.europa.eu/lv/notice/712864-2026/html",
-       "LIT": "https://ted.europa.eu/lt/notice/712864-2026/html",
-       "HUN": "https://ted.europa.eu/hu/notice/712864-2026/html",
-       "MLT": "https://ted.europa.eu/mt/notice/712864-2026/html",
-       "NLD": "https://ted.europa.eu/nl/notice/712864-2026/html",
-       "POL": "https://ted.europa.eu/pl/notice/712864-2026/html",
-       "POR": "https://ted.europa.eu/pt/notice/712864-2026/html",
-       "RON": "https://ted.europa.eu/ro/notice/712864-2026/html",
-       "SLK": "https://ted.europa.eu/sk/notice/712864-2026/html",
-       "SLV": "https://ted.europa.eu/sl/notice/712864-2026/html",
-       "FIN": "https://ted.europa.eu/fi/notice/712864-2026/html",
-       "SWE": "https://ted.europa.eu/sv/notice/712864-2026/html"
+       "BUL": "https://ted.europa.eu/bg/notice/715600-2026/html",
+       "SPA": "https://ted.europa.eu/es/notice/715600-2026/html",
+       "CES": "https://ted.europa.eu/cs/notice/715600-2026/html",
+       "DAN": "https://ted.europa.eu/da/notice/715600-2026/html",
+       "DEU": "https://ted.europa.eu/de/notice/715600-2026/html",
+       "EST": "https://ted.europa.eu/et/notice/715600-2026/html",
+       "ELL": "https://ted.europa.eu/el/notice/715600-2026/html",
+       "ENG": "https://ted.europa.eu/en/notice/715600-2026/html",
+       "FRA": "https://ted.europa.eu/fr/notice/715600-2026/html",
+       "GLE": "https://ted.europa.eu/ga/notice/715600-2026/html",
+       "HRV": "https://ted.europa.eu/hr/notice/715600-2026/html",
+       "ITA": "https://ted.europa.eu/it/notice/715600-2026/html",
+       "LAV": "https://ted.europa.eu/lv/notice/715600-2026/html",
+       "LIT": "https://ted.europa.eu/lt/notice/715600-2026/html",
+       "HUN": "https://ted.europa.eu/hu/notice/715600-2026/html",
+       "MLT": "https://ted.europa.eu/mt/notice/715600-2026/html",
+       "NLD": "https://ted.europa.eu/nl/notice/715600-2026/html",
+       "POL": "https://ted.europa.eu/pl/notice/715600-2026/html",
+       "POR": "https://ted.europa.eu/pt/notice/715600-2026/html",
+       "RON": "https://ted.europa.eu/ro/notice/715600-2026/html",
+       "SLK": "https://ted.europa.eu/sk/notice/715600-2026/html",
+       "SLV": "https://ted.europa.eu/sl/notice/715600-2026/html",
+       "FIN": "https://ted.europa.eu/fi/notice/715600-2026/html",
+       "SWE": "https://ted.europa.eu/sv/notice/715600-2026/html"
       }
      },
      "notice-title": {
-      "hun": "Franciaország – Tűz- és robbanásvédelmi és ellenőrzési tanácsadó szolgáltatások – Accords-cadres à bons de commande pour la coordination des Systèmes de Sécurité Incendie (S.S.I.) pour les travaux réalisés dans les E.P.L.E. et les bâtiments",
-      "lav": "Francija – Ugunsgrēku un eksploziju aizsardzības un kontroles konsultāciju pakalpojumi – Accords-cadres à bons de commande pour la coordination des Systèmes de Sécurité Incendie (S.S.I.) pour les travaux réalisés dans les E.P.L.E. et les bâtiments",
-      "swe": "Frankrike – Konsulttjänster för skydd och kontroll av eldsvåda och explosion – Accords-cadres à bons de commande pour la coordination des Systèmes de Sécurité Incendie (S.S.I.) pour les travaux réalisés dans les E.P.L.E. et les bâtiments",
-      "gle": "An Fhrainc – Fire and explosion protection and control consultancy services – Accords-cadres à bons de commande pour la coordination des Systèmes de Sécurité Incendie (S.S.I.) pour les travaux réalisés dans les E.P.L.E. et les bâtiments",
-      "ell": "Γαλλία – Υπηρεσίες παροχής συμβουλών σχετικά με την προστασία και τον έλεγχο πυρκαγιάς και εκρήξεων – Accords-cadres à bons de commande pour la coordination des Systèmes de Sécurité Incendie (S.S.I.) pour les travaux réalisés dans les E.P.L.E. et les bâtiments",
-      "spa": "Francia – Servicios de consultoría en protección y control de incendios y explosiones – Accords-cadres à bons de commande pour la coordination des Systèmes de Sécurité Incendie (S.S.I.) pour les travaux réalisés dans les E.P.L.E. et les bâtiments",
-      "est": "Prantsusmaa – Tule- ja plahvatusohutuse ja -kontrolli nõustamisteenused – Accords-cadres à bons de commande pour la coordination des Systèmes de Sécurité Incendie (S.S.I.) pour les travaux réalisés dans les E.P.L.E. et les bâtiments",
-      "nld": "Frankrijk – Advies inzake brand- en explosiebeveiliging en -controle – Accords-cadres à bons de commande pour la coordination des Systèmes de Sécurité Incendie (S.S.I.) pour les travaux réalisés dans les E.P.L.E. et les bâtiments",
-      "fin": "Ranska – Palosuojelua, palon ja räjähdysvaaran torjuntaa sekä räjähdevalvontaa koskevat konsulttipalvelut – Accords-cadres à bons de commande pour la coordination des Systèmes de Sécurité Incendie (S.S.I.) pour les travaux réalisés dans les E.P.L.E. et les bâtiments",
-      "pol": "Francja – Usługi doradcze w zakresie kontroli i ochrony przeciwpożarowej i przeciwwybuchowej – Accords-cadres à bons de commande pour la coordination des Systèmes de Sécurité Incendie (S.S.I.) pour les travaux réalisés dans les E.P.L.E. et les bâtiments",
-      "hrv": "Francuska – Savjetodavne usluge u zaštiti od požara i eksplozije i obuzdavanja požara i eksplozije – Accords-cadres à bons de commande pour la coordination des Systèmes de Sécurité Incendie (S.S.I.) pour les travaux réalisés dans les E.P.L.E. et les bâtiments",
-      "ces": "Francie – Poradenství v oblasti ochrany před požárem a výbuchem a boje s nimi – Accords-cadres à bons de commande pour la coordination des Systèmes de Sécurité Incendie (S.S.I.) pour les travaux réalisés dans les E.P.L.E. et les bâtiments",
-      "dan": "Frankrig – Rådgivning i forbindelse med forebyggelse og bekæmpelse af brand og eksplosion – Accords-cadres à bons de commande pour la coordination des Systèmes de Sécurité Incendie (S.S.I.) pour les travaux réalisés dans les E.P.L.E. et les bâtiments",
-      "ron": "Franţa – Servicii de consultanţă în protecţia contra incendiilor şi a exploziilor şi în controlul incendiilor şi al exploziilor – Accords-cadres à bons de commande pour la coordination des Systèmes de Sécurité Incendie (S.S.I.) pour les travaux réalisés dans les E.P.L.E. et les bâtiments",
-      "por": "França – Serviços de consultoria em matéria de controlo e protecção contra incêndios e explosões – Accords-cadres à bons de commande pour la coordination des Systèmes de Sécurité Incendie (S.S.I.) pour les travaux réalisés dans les E.P.L.E. et les bâtiments",
-      "slk": "Francúzsko – Poradenské služby pre oblasť ochrany a kontroly pred požiarom a výbuchom – Accords-cadres à bons de commande pour la coordination des Systèmes de Sécurité Incendie (S.S.I.) pour les travaux réalisés dans les E.P.L.E. et les bâtiments",
-      "fra": "France – Services de conseil en protection et contrôle en matière d'incendie et d'explosion – Accords-cadres à bons de commande pour la coordination des Systèmes de Sécurité Incendie (S.S.I.) pour les travaux réalisés dans les E.P.L.E. et les bâtiments",
-      "mlt": "Franza – Servizzi ta' spezzjoni dwar dwar il-protezzjoni u l-kontroll ta' tan-nirien u splużżjonijiet – Accords-cadres à bons de commande pour la coordination des Systèmes de Sécurité Incendie (S.S.I.) pour les travaux réalisés dans les E.P.L.E. et les bâtiments",
-      "deu": "Frankreich – Beratung im Bereich Brand- und Explosionsschutz und -überwachung – Accords-cadres à bons de commande pour la coordination des Systèmes de Sécurité Incendie (S.S.I.) pour les travaux réalisés dans les E.P.L.E. et les bâtiments",
-      "lit": "Prancūzija – Priešgaisrinės apsaugos ir sprogosaugos konsultacinės paslaugos – Accords-cadres à bons de commande pour la coordination des Systèmes de Sécurité Incendie (S.S.I.) pour les travaux réalisés dans les E.P.L.E. et les bâtiments",
-      "ita": "Francia – Servizi di consulenza per la protezione e il controllo di incendi ed esplosioni – Accords-cadres à bons de commande pour la coordination des Systèmes de Sécurité Incendie (S.S.I.) pour les travaux réalisés dans les E.P.L.E. et les bâtiments",
-      "bul": "Фpaнция – Консултантски услуги относно защита и контрол при пожар и експлозия – Accords-cadres à bons de commande pour la coordination des Systèmes de Sécurité Incendie (S.S.I.) pour les travaux réalisés dans les E.P.L.E. et les bâtiments",
-      "slv": "Francija – Storitve svetovanja na področju zaščite pred požari in eksplozijami ter nadzora nad njimi – Accords-cadres à bons de commande pour la coordination des Systèmes de Sécurité Incendie (S.S.I.) pour les travaux réalisés dans les E.P.L.E. et les bâtiments",
-      "eng": "France – Fire and explosion protection and control consultancy services – Accords-cadres à bons de commande pour la coordination des Systèmes de Sécurité Incendie (S.S.I.) pour les travaux réalisés dans les E.P.L.E. et les bâtiments"
+      "hun": "Spanyolország – Kötszer; sebkapcsoló, sebvarró, érlekötő kellékek – 2025-186 - Suministro de material de protección de equipos y personal sanitario con destino en el Hospital Clínic de Barcelona.",
+      "lav": "Spānija – Pārsēji; spailes, šuvju materiāli un ligatūras – 2025-186 - Suministro de material de protección de equipos y personal sanitario con destino en el Hospital Clínic de Barcelona.",
+      "swe": "Spanien – Förbandsartiklar; clips, suturer och ligaturer – 2025-186 - Suministro de material de protección de equipos y personal sanitario con destino en el Hospital Clínic de Barcelona.",
+      "gle": "An Spáinn – Dressings; clip, suture, ligature supplies – 2025-186 - Suministro de material de protección de equipos y personal sanitario con destino en el Hospital Clínic de Barcelona.",
+      "ell": "Ισπανία – Επίδεσμοι· αγκτήρες, ράμματα, υλικά απολίνωσης – 2025-186 - Suministro de material de protección de equipos y personal sanitario con destino en el Hospital Clínic de Barcelona.",
+      "spa": "España – Apósitos; clips, suturas y ligaduras – 2025-186 - Suministro de material de protección de equipos y personal sanitario con destino en el Hospital Clínic de Barcelona.",
+      "est": "Hispaania – Sidumismaterjalid; haavaklammerdus-, õmblus- ja sulgemisvahendid – 2025-186 - Suministro de material de protección de equipos y personal sanitario con destino en el Hospital Clínic de Barcelona.",
+      "nld": "Spanje – Verband; levering van clips, hechtdraad, ligatuur – 2025-186 - Suministro de material de protección de equipos y personal sanitario con destino en el Hospital Clínic de Barcelona.",
+      "fin": "Espanja – Siteet; suonenpuristin-, suonensulku- ja suonenompelutarvikkeet – 2025-186 - Suministro de material de protección de equipos y personal sanitario con destino en el Hospital Clínic de Barcelona.",
+      "pol": "Hiszpania – Opatrunki, zaciski, szwy, podwiązki – 2025-186 - Suministro de material de protección de equipos y personal sanitario con destino en el Hospital Clínic de Barcelona.",
+      "hrv": "Španjolska – Zavojni materijal; materijali za spajanje, šivanje, ligature – 2025-186 - Suministro de material de protección de equipos y personal sanitario con destino en el Hospital Clínic de Barcelona.",
+      "ces": "Španělsko – Obvazy; svorky, šicí materiál, podvazovací materiál – 2025-186 - Suministro de material de protección de equipos y personal sanitario con destino en el Hospital Clínic de Barcelona.",
+      "dan": "Spanien – Forbindsstoffer; clips, suturer, ligaturer – 2025-186 - Suministro de material de protección de equipos y personal sanitario con destino en el Hospital Clínic de Barcelona.",
+      "ron": "Spania – Pansamente; cleme, suturi, ligaturi – 2025-186 - Suministro de material de protección de equipos y personal sanitario con destino en el Hospital Clínic de Barcelona.",
+      "por": "Espanha – Pensos; clipes, suturas, ligaduras – 2025-186 - Suministro de material de protección de equipos y personal sanitario con destino en el Hospital Clínic de Barcelona.",
+      "slk": "Španielsko – Chirurgické obväzy; svorky, nite na zošívanie rán, podväzovací materiál (niť) – 2025-186 - Suministro de material de protección de equipos y personal sanitario con destino en el Hospital Clínic de Barcelona.",
+      "fra": "Espagne – Pansements; clips, sutures, ligatures – 2025-186 - Suministro de material de protección de equipos y personal sanitario con destino en el Hospital Clínic de Barcelona.",
+      "mlt": "Spanja – Garżi, fornimenti tal-molol, sutura, ligatura – 2025-186 - Suministro de material de protección de equipos y personal sanitario con destino en el Hospital Clínic de Barcelona.",
+      "deu": "Spanien – Verbandsmaterial; Klemm-, Sutur- und Ligaturausstattung – 2025-186 - Suministro de material de protección de equipos y personal sanitario con destino en el Hospital Clínic de Barcelona.",
+      "lit": "Ispanija – Tvarsliava; kabutės, žaizdų siuvimo ir ligatūros reikmenys – 2025-186 - Suministro de material de protección de equipos y personal sanitario con destino en el Hospital Clínic de Barcelona.",
+      "ita": "Spagna – Fasciature, grappette, suture, legature – 2025-186 - Suministro de material de protección de equipos y personal sanitario con destino en el Hospital Clínic de Barcelona.",
+      "bul": "Иcпaния – Превръзки; клипсове, стерилни конци и други средства за прибиране на рани – 2025-186 - Suministro de material de protección de equipos y personal sanitario con destino en el Hospital Clínic de Barcelona.",
+      "slv": "Španija – Obvezilni material; material za spenjanje, šivanje, ligature – 2025-186 - Suministro de material de protección de equipos y personal sanitario con destino en el Hospital Clínic de Barcelona.",
+      "eng": "Spain – Dressings; clip, suture, ligature supplies – 2025-186 - Suministro de material de protección de equipos y personal sanitario con destino en el Hospital Clínic de Barcelona."
      },
      "buyer-country": [
-      "FRA"
+      "ESP"
      ]
     }
    ]
   },
   "BDNS": {
-   "rebuts": 29,
+   "rebuts": 30,
    "mostra": [
     {
-     "id": 1137779,
+     "id": 1149848,
      "mrr": false,
-     "numeroConvocatoria": "936218",
-     "descripcion": "CONVENIO CON AGRUPACIÓN DE DEFENSA FORESTAL PARA ADQUISICIÓN DE REMOLQUE Y MANTENIMIENTO DEL VEHÍCULO CONTRA INCENDIOS",
+     "numeroConvocatoria": "948287",
+     "descripcion": "Ayudas para apoyar a titulares de pólizas contratadas en el marco del sistema de seguros agrarios combinados por los daños producidos- sobre la actividad agraria por los incendios en 2026",
      "descripcionLeng": null,
-     "fechaRecepcion": "2026-10-19",
-     "nivel1": "LOCAL",
-     "nivel2": "BALSARENY",
-     "nivel3": "AYUNTAMIENTO DE BALSARENY",
+     "fechaRecepcion": "2026-12-14",
+     "nivel1": "ESTADO",
+     "nivel2": "MINISTERIO DE AGRICULTURA, PESCA Y ALIMENTACIÓN",
+     "nivel3": "SUBSECRETARÍA DE AGRICULTURA, PESCA Y ALIMENTACIÓN",
      "codigoInvente": null
+    },
+    {
+     "detall": {
+      "id": 1149848,
+      "organo": {
+       "nivel1": "ESTADO",
+       "nivel2": "MINISTERIO DE AGRICULTURA, PESCA Y ALIMENTACIÓN",
+       "nivel3": "SUBSECRETARÍA DE AGRICULTURA, PESCA Y ALIMENTACIÓN"
+      },
+      "sedeElectronica": null,
+      "codigoBDNS": "948287",
+      "fechaRecepcion": "2026-12-14",
+      "instrumentos": [
+       {
+        "descripcion": "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN "
+       }
+      ],
+      "tipoConvocatoria": "Concesión directa - instrumental",
+      "presupuestoTotal": 6000000,
+      "mrr": false,
+      "descripcion": "Ayudas para apoyar a titulares de pólizas contratadas en el marco del sistema de seguros agrarios combinados por los daños producidos- sobre la actividad agraria por los incendios en 2026",
+      "descripcionLeng": null,
+      "tiposBeneficiarios": [
+       {
+        "descripcion": "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+       }
+      ],
+      "sectores": [
+       {
+        "descripcion": "AGRICULTURA, GANADERÍA, SILVICULTURA Y PESCA",
+        "codigo": "A"
+       }
+      ],
+      "regiones": [
+       {
+        "descripcion": "ES - ESPAÑA "
+       }
+      ],
+      "descripcionFinalidad": "Agricultura, Pesca y Alimentación",
+      "descripcionBasesReguladoras": "Ayudas para apoyar a titulares de pólizas contratadas en el marco del sistema de seguros agrarios combinados por los daños producidos- sobre la actividad agraria por los incendios en 2026",
+      "urlBasesReguladoras": "https://www.boe.es/eli/es/rd/2026/10/21/849",
+      "sePublicaDiarioOficial": false,
+      "abierto": false,
+      "fechaInicioSolicitud": null,
+      "fechaFinSolicitud": null,
+      "textInicio": "Establecido en RD 649/2026",
+      "textFin": "Establecido en RD 649/2026",
+      "ayudaEstado": null,
+      "urlAyudaEstado": null,
+      "fondos": [],
+      "reglamento": {
+       "descripcion": "REG (UE) 1408/2013 de minimis, Agrícola",
+       "orden": null
+      },
+      "objetivos": [],
+      "sectoresProductos": [
+       {
+        "descripcion": "Todos"
+       }
+      ],
+      "documentos": [
+       {
+        "id": 1575332,
+        "descripcion": "Documento de la convocatoria en español",
+        "nombreFic": "RD 849.2026. BOE-A-2026-21948.pdf",
+        "long": 331961,
+        "datMod": "2026-12-14",
+        "datPublicacion": "2026-12-14"
+       }
+      ],
+      "anuncios": [],
+      "advertencia": "La reutilización de los datos del Sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas está sujeta a una serie de restricciones y consideraciones legales. Consulte el aviso legal en https://www.infosubvenciones.es/bdnstrans/GE/es/avisolegal.Además, el usuario debe ser consciente que la información presentada es de naturaleza dinámica, y que los datos pueden ser sometidos a correcciones, inserciones, modificaciones y eliminaciones en momentos posteriores a su extracción. Accesos al API del sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas. La Administración Presupuestaria, para salvaguardar la protección del acceso libre e irrestricto de los ciudadanos a este Portal y a su información podrá adoptar medidas restrictivas de acceso al API ante situaciones de manifiesto abuso del servicio, riesgos de seguridad, o uso fraudulento de la información descargada, de acuerdo con las buenas prácticas de gestión de datos abiertos (https://datos.gob.es/es/blog/limitaciones-la-consulta-de-una-api) establecidas por el Ministerio para la Transformación Digital y de la Función Pública."
+     }
     },
     {
      "detall": {
@@ -507,83 +712,6 @@
       "anuncios": [],
       "advertencia": "La reutilización de los datos del Sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas está sujeta a una serie de restricciones y consideraciones legales. Consulte el aviso legal en https://www.infosubvenciones.es/bdnstrans/GE/es/avisolegal.Además, el usuario debe ser consciente que la información presentada es de naturaleza dinámica, y que los datos pueden ser sometidos a correcciones, inserciones, modificaciones y eliminaciones en momentos posteriores a su extracción. Accesos al API del sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas. La Administración Presupuestaria, para salvaguardar la protección del acceso libre e irrestricto de los ciudadanos a este Portal y a su información podrá adoptar medidas restrictivas de acceso al API ante situaciones de manifiesto abuso del servicio, riesgos de seguridad, o uso fraudulento de la información descargada, de acuerdo con las buenas prácticas de gestión de datos abiertos (https://datos.gob.es/es/blog/limitaciones-la-consulta-de-una-api) establecidas por el Ministerio para la Transformación Digital y de la Función Pública."
      }
-    },
-    {
-     "detall": {
-      "id": 1129966,
-      "organo": {
-       "nivel1": "AUTONOMICA",
-       "nivel2": "CASTILLA-LA MANCHA",
-       "nivel3": "VICECONSEJERÍA DE MEDIO AMBIENTE"
-      },
-      "sedeElectronica": "www.jccm.es",
-      "codigoBDNS": "928405",
-      "fechaRecepcion": "2026-09-09",
-      "instrumentos": [
-       {
-        "descripcion": "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN "
-       }
-      ],
-      "tipoConvocatoria": "Concurrencia competitiva - canónica",
-      "presupuestoTotal": 360000,
-      "mrr": false,
-      "descripcion": "Resolución de la Viceconsejería de Medio Ambiente, por la que se realiza la convocatoria para el año 2026 de las ayudas para el mantenimiento de la Red de Áreas de Defensa (RAD) contra incendios                \nforestales mediante pastoreo controlado en C",
-      "descripcionLeng": null,
-      "tiposBeneficiarios": [
-       {
-        "descripcion": "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
-       }
-      ],
-      "sectores": [
-       {
-        "descripcion": "Silvicultura y explotación forestal",
-        "codigo": "02"
-       }
-      ],
-      "regiones": [
-       {
-        "descripcion": "ES42 - CASTILLA LA MANCHA"
-       }
-      ],
-      "descripcionFinalidad": "Agricultura, Pesca y Alimentación",
-      "descripcionBasesReguladoras": "Orden 145/2024, de 16 de agosto, de la Consejería de Desarrollo Sostenible,por la que se establecen  las Bases reguladoras para la concesión de ayudas para el mantenimiento de la RAD contra incendios forestales mediante pastoreo controlado en CLM",
-      "urlBasesReguladoras": "https://docm.jccm.es/docm/descargarArchivo.do?ruta=2024/09/06/pdf/2024_7009.pdf&tipo=rutaDocm",
-      "sePublicaDiarioOficial": true,
-      "abierto": false,
-      "fechaInicioSolicitud": "2026-09-15",
-      "fechaFinSolicitud": "2026-10-14",
-      "textInicio": "Desde el día siguiente al de la publicación de resolución en DOCM",
-      "textFin": "un mes a contar desde el día siguiente al de la publicación en el DOCM",
-      "ayudaEstado": "SA.116000",
-      "urlAyudaEstado": "https://competition-cases.ec.europa.eu/cases/SA.116000",
-      "fondos": [
-       {
-        "descripcion": "FEADER - FONDO EUROPEO AGRÍCOLA DE DESARROLLO RURAL "
-       }
-      ],
-      "reglamento": {
-       "descripcion": "PRODUCCIÓN AGRÍCOLA PRIMARIA - REG (UE) 2022/2472, de 14 DE DICIEMBRE, de exención de notificación (vigente desde 01-01-2023)",
-       "orden": null
-      },
-      "objetivos": [
-       {
-        "descripcion": "ART. 43 AYUDAS DESTINADAS A LA PREVENCIÓN Y REPARACIÓN DE DAÑOS EN LOS BOSQUES"
-       }
-      ],
-      "sectoresProductos": [],
-      "documentos": [
-       {
-        "id": 1521433,
-        "descripcion": "Texto en castellano de la convocatoria",
-        "nombreFic": "01.CONVOCATORIA 2026_AYUDAS PASTOREO PREVENTIVO 6881.2_142507.PDF",
-        "long": 550559,
-        "datMod": "2026-09-15",
-        "datPublicacion": "2026-09-15"
-       }
-      ],
-      "anuncios": [],
-      "advertencia": "La reutilización de los datos del Sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas está sujeta a una serie de restricciones y consideraciones legales. Consulte el aviso legal en https://www.infosubvenciones.es/bdnstrans/GE/es/avisolegal.Además, el usuario debe ser consciente que la información presentada es de naturaleza dinámica, y que los datos pueden ser sometidos a correcciones, inserciones, modificaciones y eliminaciones en momentos posteriores a su extracción. Accesos al API del sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas. La Administración Presupuestaria, para salvaguardar la protección del acceso libre e irrestricto de los ciudadanos a este Portal y a su información podrá adoptar medidas restrictivas de acceso al API ante situaciones de manifiesto abuso del servicio, riesgos de seguridad, o uso fraudulento de la información descargada, de acuerdo con las buenas prácticas de gestión de datos abiertos (https://datos.gob.es/es/blog/limitaciones-la-consulta-de-una-api) establecidas por el Ministerio para la Transformación Digital y de la Función Pública."
-     }
     }
    ]
   },
@@ -604,7 +732,7 @@
       "2026-12-15T00:00:00.000+0000"
      ],
      "status": [
-      "31094501"
+      "31094502"
      ],
      "type": [
       "1"
