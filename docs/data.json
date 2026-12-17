@@ -1,9 +1,9 @@
 {
-"actualitzat": "2026-12-16T07:41+00:00",
+"actualitzat": "2026-12-17T07:42+00:00",
 "fonts": {
 "CIDO contractació": {
 "ok": true,
-"n": 21
+"n": 16
 },
 "CIDO subvencions": {
 "ok": true,
@@ -11,7 +11,7 @@
 },
 "TED": {
 "ok": true,
-"n": 29
+"n": 34
 },
 "BDNS": {
 "ok": true,
@@ -429,7 +429,7 @@
 ],
 "url": "https://ted.europa.eu/es/notice/-/detail/809486-2026",
 "exp": "809486-2026",
-"vist": "2026-12-16",
+"vist": "2026-12-17",
 "primer": "2026-12-13",
 "_font_nom": "TED"
 },
@@ -467,7 +467,7 @@
 ],
 "url": "https://ted.europa.eu/es/notice/-/detail/809989-2026",
 "exp": "809989-2026",
-"vist": "2026-12-16",
+"vist": "2026-12-17",
 "primer": "2026-12-13",
 "_font_nom": "TED"
 },
@@ -494,7 +494,7 @@
 ],
 "url": "https://ted.europa.eu/es/notice/-/detail/848382-2026",
 "exp": "848382-2026",
-"vist": "2026-12-16",
+"vist": "2026-12-17",
 "primer": "2026-12-13",
 "_font_nom": "TED"
 },
@@ -531,7 +531,7 @@
 ],
 "url": "https://ted.europa.eu/es/notice/-/detail/852853-2026",
 "exp": "852853-2026",
-"vist": "2026-12-16",
+"vist": "2026-12-17",
 "primer": "2026-12-13",
 "_font_nom": "TED"
 },
@@ -559,7 +559,7 @@
 "tc": "Serveis",
 "proc": "Obert",
 "estatFont": "Termini obert",
-"vist": "2026-12-16",
+"vist": "2026-12-17",
 "primer": "2026-12-13",
 "_font_nom": "CIDO contractació"
 },
@@ -587,7 +587,7 @@
 "tc": "Subministraments",
 "proc": "Contracte menor",
 "estatFont": "Termini obert",
-"vist": "2026-12-16",
+"vist": "2026-12-17",
 "primer": "2026-12-16",
 "_font_nom": "CIDO contractació"
 },
@@ -613,7 +613,7 @@
 ],
 "url": "https://ted.europa.eu/es/notice/-/detail/811062-2026",
 "exp": "811062-2026",
-"vist": "2026-12-16",
+"vist": "2026-12-17",
 "primer": "2026-12-13",
 "_font_nom": "TED"
 },
@@ -643,7 +643,7 @@
 ],
 "url": "https://ted.europa.eu/es/notice/-/detail/821616-2026",
 "exp": "821616-2026",
-"vist": "2026-12-16",
+"vist": "2026-12-17",
 "primer": "2026-12-13",
 "_font_nom": "TED"
 },
@@ -675,7 +675,7 @@
 "tc": "Subministraments",
 "proc": "Obert",
 "estatFont": "Termini obert",
-"vist": "2026-12-16",
+"vist": "2026-12-17",
 "primer": "2026-12-13",
 "_font_nom": "CIDO contractació"
 },
@@ -703,7 +703,7 @@
 "tc": "",
 "proc": "",
 "estatFont": "Termini obert",
-"vist": "2026-12-16",
+"vist": "2026-12-17",
 "primer": "2026-12-13",
 "_font_nom": "CIDO contractació"
 },
@@ -729,7 +729,7 @@
 ],
 "url": "https://ted.europa.eu/es/notice/-/detail/827064-2026",
 "exp": "827064-2026",
-"vist": "2026-12-16",
+"vist": "2026-12-17",
 "primer": "2026-12-13",
 "_font_nom": "TED"
 },
@@ -757,7 +757,7 @@
 "tc": "Obres",
 "proc": "Obert simplificat abreujat",
 "estatFont": "Termini obert",
-"vist": "2026-12-16",
+"vist": "2026-12-17",
 "primer": "2026-12-15",
 "_font_nom": "CIDO contractació"
 },
@@ -785,7 +785,7 @@
 "tc": "Serveis",
 "proc": "Obert",
 "estatFont": "Termini obert",
-"vist": "2026-12-16",
+"vist": "2026-12-17",
 "primer": "2026-12-13",
 "_font_nom": "CIDO contractació"
 },
@@ -816,7 +816,7 @@
 "tc": "Serveis",
 "proc": "Obert simplificat abreujat",
 "estatFont": "Termini obert",
-"vist": "2026-12-16",
+"vist": "2026-12-17",
 "primer": "2026-12-15",
 "_font_nom": "CIDO contractació"
 },
@@ -847,7 +847,7 @@
 "tc": "Serveis",
 "proc": "Obert Simplificat",
 "estatFont": "Termini obert",
-"vist": "2026-12-16",
+"vist": "2026-12-17",
 "primer": "2026-12-16",
 "_font_nom": "CIDO contractació"
 },
@@ -873,8 +873,36 @@
 ],
 "url": "https://ted.europa.eu/es/notice/-/detail/832225-2026",
 "exp": "832225-2026",
-"vist": "2026-12-16",
+"vist": "2026-12-17",
 "primer": "2026-12-13",
+"_font_nom": "TED"
+},
+{
+"id": "ted-876679-2026",
+"tip": "Licitació pública",
+"tit": "S899 - Suministro de una autobomba forestal pesada (BFP) de cabina doble.",
+"org": "Presidencia del Consorcio para el Servicio de Prevención y Extinción de Incendios y de Salvamento de la Provincia de Valencia",
+"amb": "Estat",
+"pais": "ESP",
+"tem": [
+"Equipament de bombers i EPI",
+"Incendis forestals i interfície"
+],
+"dest": [
+"Fabricants i distribuïdors"
+],
+"imp": null,
+"pub": "2026-12-17",
+"tanca": "2026-12-31",
+"font": "TED",
+"cpv": [
+"34144200",
+"35110000"
+],
+"url": "https://ted.europa.eu/es/notice/-/detail/876679-2026",
+"exp": "876679-2026",
+"vist": "2026-12-17",
+"primer": "2026-12-17",
 "_font_nom": "TED"
 },
 {
@@ -899,7 +927,7 @@
 "tc": "Obres",
 "proc": "Obert",
 "estatFont": "Termini obert",
-"vist": "2026-12-16",
+"vist": "2026-12-17",
 "primer": "2026-12-13",
 "_font_nom": "CIDO contractació"
 },
@@ -927,7 +955,7 @@
 "tc": "Obres",
 "proc": "Obert",
 "estatFont": "Termini obert",
-"vist": "2026-12-16",
+"vist": "2026-12-17",
 "primer": "2026-12-13",
 "_font_nom": "CIDO contractació"
 },
@@ -953,7 +981,7 @@
 "tc": "Obres",
 "proc": "Obert",
 "estatFont": "Termini obert",
-"vist": "2026-12-16",
+"vist": "2026-12-17",
 "primer": "2026-12-13",
 "_font_nom": "CIDO contractació"
 },
@@ -979,7 +1007,7 @@
 "tc": "Obres",
 "proc": "Obert",
 "estatFont": "Termini obert",
-"vist": "2026-12-16",
+"vist": "2026-12-17",
 "primer": "2026-12-13",
 "_font_nom": "CIDO contractació"
 },
@@ -1005,7 +1033,7 @@
 "tc": "Obres",
 "proc": "Obert",
 "estatFont": "Termini obert",
-"vist": "2026-12-16",
+"vist": "2026-12-17",
 "primer": "2026-12-13",
 "_font_nom": "CIDO contractació"
 },
@@ -1033,7 +1061,7 @@
 ],
 "url": "https://ted.europa.eu/es/notice/-/detail/845620-2026",
 "exp": "845620-2026",
-"vist": "2026-12-16",
+"vist": "2026-12-17",
 "primer": "2026-12-13",
 "_font_nom": "TED"
 },
@@ -1065,7 +1093,7 @@
 ],
 "url": "https://ted.europa.eu/es/notice/-/detail/834246-2026",
 "exp": "834246-2026",
-"vist": "2026-12-16",
+"vist": "2026-12-17",
 "primer": "2026-12-13",
 "_font_nom": "TED"
 },
@@ -1094,7 +1122,7 @@
 "tc": "Obres",
 "proc": "Obert",
 "estatFont": "Termini obert",
-"vist": "2026-12-16",
+"vist": "2026-12-17",
 "primer": "2026-12-13",
 "_font_nom": "CIDO contractació"
 },
@@ -1123,7 +1151,7 @@
 ],
 "url": "https://ted.europa.eu/es/notice/-/detail/820634-2026",
 "exp": "820634-2026",
-"vist": "2026-12-16",
+"vist": "2026-12-17",
 "primer": "2026-12-13",
 "_font_nom": "TED"
 },
@@ -1152,7 +1180,7 @@
 ],
 "url": "https://ted.europa.eu/es/notice/-/detail/851323-2026",
 "exp": "851323-2026",
-"vist": "2026-12-16",
+"vist": "2026-12-17",
 "primer": "2026-12-13",
 "_font_nom": "TED"
 },
@@ -1188,7 +1216,7 @@
 ],
 "url": "https://ted.europa.eu/es/notice/-/detail/832621-2026",
 "exp": "832621-2026",
-"vist": "2026-12-16",
+"vist": "2026-12-17",
 "primer": "2026-12-13",
 "_font_nom": "TED"
 },
@@ -1214,7 +1242,7 @@
 ],
 "url": "https://ted.europa.eu/es/notice/-/detail/836439-2026",
 "exp": "836439-2026",
-"vist": "2026-12-16",
+"vist": "2026-12-17",
 "primer": "2026-12-13",
 "_font_nom": "TED"
 },
@@ -1240,7 +1268,7 @@
 ],
 "url": "https://ted.europa.eu/es/notice/-/detail/850451-2026",
 "exp": "850451-2026",
-"vist": "2026-12-16",
+"vist": "2026-12-17",
 "primer": "2026-12-13",
 "_font_nom": "TED"
 },
@@ -1268,7 +1296,7 @@
 ],
 "url": "https://ted.europa.eu/es/notice/-/detail/860979-2026",
 "exp": "860979-2026",
-"vist": "2026-12-16",
+"vist": "2026-12-17",
 "primer": "2026-12-13",
 "_font_nom": "TED"
 },
@@ -1294,7 +1322,7 @@
 ],
 "url": "https://ted.europa.eu/es/notice/-/detail/850158-2026",
 "exp": "850158-2026",
-"vist": "2026-12-16",
+"vist": "2026-12-17",
 "primer": "2026-12-13",
 "_font_nom": "TED"
 },
@@ -1324,7 +1352,7 @@
 "tc": "Serveis",
 "proc": "Obert",
 "estatFont": "Termini obert",
-"vist": "2026-12-16",
+"vist": "2026-12-17",
 "primer": "2026-12-13",
 "_font_nom": "CIDO contractació"
 },
@@ -1351,8 +1379,34 @@
 ],
 "url": "https://ted.europa.eu/es/notice/-/detail/859446-2026",
 "exp": "859446-2026",
-"vist": "2026-12-16",
+"vist": "2026-12-17",
 "primer": "2026-12-13",
+"_font_nom": "TED"
+},
+{
+"id": "ted-876901-2026",
+"tip": "Licitació pública",
+"tit": "AQUISIÇÃO DE VEICULO FLORESTAL DE COMBATE A INCÊNDIOS (VFCI) PARA A ASSOCIAÇÃO HUMANITÁRIA DOS BOMBEIROS VOLUNTÁRIOS DE ANADIA",
+"org": "Associação Humanitária dos Bombeiros Voluntários de Anadia",
+"amb": "Unió Europea",
+"pais": "PRT",
+"tem": [
+"Internacionalització"
+],
+"dest": [
+"Qualsevol empresa o pime"
+],
+"imp": null,
+"pub": "2026-12-17",
+"tanca": "2027-01-13",
+"font": "TED",
+"cpv": [
+"34144210"
+],
+"url": "https://ted.europa.eu/es/notice/-/detail/876901-2026",
+"exp": "876901-2026",
+"vist": "2026-12-17",
+"primer": "2026-12-17",
 "_font_nom": "TED"
 },
 {
@@ -1375,8 +1429,74 @@
 ],
 "url": "https://ted.europa.eu/es/notice/-/detail/872333-2026",
 "exp": "872333-2026",
-"vist": "2026-12-16",
+"vist": "2026-12-17",
 "primer": "2026-12-16",
+"_font_nom": "TED"
+},
+{
+"id": "ted-878150-2026",
+"tip": "Licitació pública",
+"tit": "El objeto de este contrato es el servicio de mantenimiento integral de los edificios e instalaciones de Bilbao Bizkaia Museoak",
+"org": "Bilbao Bizkaia Museoak, SL - Bilbao Bizkaia Museoak, SL",
+"amb": "Estat",
+"pais": "ESP",
+"tem": [
+"Manteniment i inspecció (RIPCI)"
+],
+"dest": [
+"Instal·ladores i mantenidores"
+],
+"imp": null,
+"pub": "2026-12-17",
+"tanca": "2027-01-14",
+"font": "TED",
+"cpv": [
+"50000000",
+"50324200",
+"50413200",
+"50610000",
+"50700000",
+"50710000",
+"50720000",
+"50730000",
+"50750000",
+"50800000",
+"90922000"
+],
+"url": "https://ted.europa.eu/es/notice/-/detail/878150-2026",
+"exp": "878150-2026",
+"vist": "2026-12-17",
+"primer": "2026-12-17",
+"_font_nom": "TED"
+},
+{
+"id": "ted-879736-2026",
+"tip": "Licitació pública",
+"tit": "Contrato de suministro e instalación de sistemas de seguridad en emplazamientos municipales de Molina de Segura, incluido en el PAI edil “Molina conserva xti”, cofinanciado por la Unión Europea a trav",
+"org": "Junta de Gobierno del Ayuntamiento de Molina de Segura",
+"amb": "Estat",
+"pais": "ESP",
+"tem": [],
+"dest": [
+"Fabricants i distribuïdors",
+"Instal·ladores i mantenidores"
+],
+"imp": null,
+"pub": "2026-12-17",
+"tanca": "2027-01-14",
+"font": "TED",
+"cpv": [
+"31625300",
+"35120000",
+"35125300",
+"45312200",
+"50610000",
+"79711000"
+],
+"url": "https://ted.europa.eu/es/notice/-/detail/879736-2026",
+"exp": "879736-2026",
+"vist": "2026-12-17",
+"primer": "2026-12-17",
 "_font_nom": "TED"
 },
 {
@@ -1402,7 +1522,7 @@
 "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NATURE-2027-02-03",
 "exp": "HORIZON-NATURE-2027-02-03",
 "tc": "Convocatòria europea",
-"vist": "2026-12-16",
+"vist": "2026-12-17",
 "primer": "2026-12-13",
 "_font_nom": "F&T (programes UE)"
 },
@@ -1429,7 +1549,7 @@
 "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NATURE-2027-02-02",
 "exp": "HORIZON-NATURE-2027-02-02",
 "tc": "Convocatòria europea",
-"vist": "2026-12-16",
+"vist": "2026-12-17",
 "primer": "2026-12-13",
 "_font_nom": "F&T (programes UE)"
 },
@@ -1458,7 +1578,7 @@
 ],
 "url": "https://ted.europa.eu/es/notice/-/detail/851297-2026",
 "exp": "851297-2026",
-"vist": "2026-12-16",
+"vist": "2026-12-17",
 "primer": "2026-12-13",
 "_font_nom": "TED"
 },
@@ -1484,8 +1604,64 @@
 ],
 "url": "https://ted.europa.eu/es/notice/-/detail/873273-2026",
 "exp": "873273-2026",
-"vist": "2026-12-16",
+"vist": "2026-12-17",
 "primer": "2026-12-16",
+"_font_nom": "TED"
+},
+{
+"id": "ted-878014-2026",
+"tip": "Licitació pública",
+"tit": "SUMINISTRO EN LA MODALIDAD DE ADQUISICIÓN DE 17 VEHÍCULOS AUTOBOMBAS CATEGORÍA 3, CONTRA INCENDIOS FORESTALES PARA LA AGENCIA DE EMERGENCIAS DE ANDALUCIA. PLAN INFOCA",
+"org": "AGENCIA DE EMERGENCIAS DE ANDALUCIA",
+"amb": "Estat",
+"pais": "ESP",
+"tem": [
+"Autoprotecció i emergències",
+"Equipament de bombers i EPI",
+"Incendis forestals i interfície"
+],
+"dest": [
+"Fabricants i distribuïdors"
+],
+"imp": 7024740.0,
+"pub": "2026-12-17",
+"tanca": "2027-01-15",
+"font": "TED",
+"cpv": [
+"34144212"
+],
+"url": "https://ted.europa.eu/es/notice/-/detail/878014-2026",
+"exp": "878014-2026",
+"vist": "2026-12-17",
+"primer": "2026-12-17",
+"_font_nom": "TED"
+},
+{
+"id": "ted-879261-2026",
+"tip": "Licitació pública",
+"tit": "SUMINISTRO EN LA MODALIDAD DE ADQUISICIÓN DE 2 VEHÍCULOS AUTOBOMBAS NODRIZA, CONTRA INCENDIOS FORESTALES PARA LA AGENCIA DE EMERGENCIAS DE ANDALUCIA. PLAN INFOCA.",
+"org": "AGENCIA DE EMERGENCIAS DE ANDALUCIA",
+"amb": "Estat",
+"pais": "ESP",
+"tem": [
+"Autoprotecció i emergències",
+"Equipament de bombers i EPI",
+"Incendis forestals i interfície"
+],
+"dest": [
+"Fabricants i distribuïdors"
+],
+"imp": 1340000.0,
+"pub": "2026-12-17",
+"tanca": "2027-01-15",
+"font": "TED",
+"cpv": [
+"34144212"
+],
+"url": "https://ted.europa.eu/es/notice/-/detail/879261-2026",
+"exp": "879261-2026",
+"vist": "2026-12-17",
+"primer": "2026-12-17",
 "_font_nom": "TED"
 },
 {
@@ -1539,8 +1715,35 @@
 ],
 "url": "https://ted.europa.eu/es/notice/-/detail/796607-2026",
 "exp": "796607-2026",
-"vist": "2026-12-16",
+"vist": "2026-12-17",
 "primer": "2026-12-13",
+"_font_nom": "TED"
+},
+{
+"id": "ted-878845-2026",
+"tip": "Licitació pública",
+"tit": "Suministro de ocho (8) vehículos motobomba equipados para la prevención y defensa contra los incendios forestales, cofinanciados por la Unión Europea en un 60% del gasto elegible en el marco del Programa Galicia FEDER 2021-2027",
+"org": "Consellería del Medio Rural",
+"amb": "Estat",
+"pais": "ESP",
+"tem": [
+"Equipament de bombers i EPI",
+"Incendis forestals i interfície"
+],
+"dest": [
+"Fabricants i distribuïdors"
+],
+"imp": 2892560.0,
+"pub": "2026-12-17",
+"tanca": "2027-01-20",
+"font": "TED",
+"cpv": [
+"34144210"
+],
+"url": "https://ted.europa.eu/es/notice/-/detail/878845-2026",
+"exp": "878845-2026",
+"vist": "2026-12-17",
+"primer": "2026-12-17",
 "_font_nom": "TED"
 },
 {
@@ -1566,7 +1769,7 @@
 ],
 "url": "https://ted.europa.eu/es/notice/-/detail/874366-2026",
 "exp": "874366-2026",
-"vist": "2026-12-16",
+"vist": "2026-12-17",
 "primer": "2026-12-16",
 "_font_nom": "TED"
 },
@@ -1590,7 +1793,7 @@
 ],
 "url": "https://ted.europa.eu/es/notice/-/detail/832211-2026",
 "exp": "832211-2026",
-"vist": "2026-12-16",
+"vist": "2026-12-17",
 "primer": "2026-12-13",
 "_font_nom": "TED"
 },
@@ -1616,7 +1819,7 @@
 ],
 "url": "https://ted.europa.eu/es/notice/-/detail/834540-2026",
 "exp": "834540-2026",
-"vist": "2026-12-16",
+"vist": "2026-12-17",
 "primer": "2026-12-13",
 "_font_nom": "TED"
 },
@@ -1644,7 +1847,7 @@
 "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-03-D5-06",
 "exp": "HORIZON-CL5-2027-03-D5-06",
 "tc": "Convocatòria europea",
-"vist": "2026-12-16",
+"vist": "2026-12-17",
 "primer": "2026-12-13",
 "_font_nom": "F&T (programes UE)"
 },
@@ -1672,7 +1875,7 @@
 "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48213468",
 "exp": "HORIZON-CL6-2025-01-CIRCBIO-15",
 "tc": "Convocatòria europea",
-"vist": "2026-12-16",
+"vist": "2026-12-17",
 "primer": "2026-12-13",
 "_font_nom": "F&T (programes UE)"
 },
@@ -1696,7 +1899,7 @@
 "url": "https://cido.diba.cat/subvencions/22222274",
 "exp": "20260923S2",
 "estatFont": "Termini obert",
-"vist": "2026-12-16",
+"vist": "2026-12-17",
 "primer": "2026-12-13",
 "_font_nom": "CIDO subvencions"
 },
@@ -1725,7 +1928,7 @@
 "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL3-2027-01-DRS-01",
 "exp": "HORIZON-CL3-2027-01-DRS-01",
 "tc": "Convocatòria europea (encara no oberta)",
-"vist": "2026-12-16",
+"vist": "2026-12-17",
 "primer": "2026-12-13",
 "_font_nom": "F&T (programes UE)"
 },
@@ -1753,7 +1956,7 @@
 "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL3-2027-01-DRS-04",
 "exp": "HORIZON-CL3-2027-01-DRS-04",
 "tc": "Convocatòria europea (encara no oberta)",
-"vist": "2026-12-16",
+"vist": "2026-12-17",
 "primer": "2026-12-13",
 "_font_nom": "F&T (programes UE)"
 },
@@ -1781,7 +1984,7 @@
 "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL3-2027-01-DRS-02",
 "exp": "HORIZON-CL3-2027-01-DRS-02",
 "tc": "Convocatòria europea (encara no oberta)",
-"vist": "2026-12-16",
+"vist": "2026-12-17",
 "primer": "2026-12-13",
 "_font_nom": "F&T (programes UE)"
 },
@@ -1809,7 +2012,7 @@
 "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL3-2027-01-DRS-03",
 "exp": "HORIZON-CL3-2027-01-DRS-03",
 "tc": "Convocatòria europea (encara no oberta)",
-"vist": "2026-12-16",
+"vist": "2026-12-17",
 "primer": "2026-12-13",
 "_font_nom": "F&T (programes UE)"
 },
@@ -1833,7 +2036,7 @@
 "tc": "",
 "proc": "",
 "estatFont": "Pendent de termini",
-"vist": "2026-12-16",
+"vist": "2026-12-17",
 "primer": "2026-12-13",
 "_font_nom": "CIDO contractació"
 },
@@ -1930,7 +2133,7 @@
 ],
 "url": "https://ted.europa.eu/es/notice/-/detail/732301-2026",
 "exp": "732301-2026",
-"vist": "2026-12-16",
+"vist": "2026-12-17",
 "primer": "2026-12-13",
 "_font_nom": "TED"
 },
@@ -1956,7 +2159,7 @@
 ],
 "url": "https://ted.europa.eu/es/notice/-/detail/737058-2026",
 "exp": "737058-2026",
-"vist": "2026-12-16",
+"vist": "2026-12-17",
 "primer": "2026-12-13",
 "_font_nom": "TED"
 },
@@ -1977,7 +2180,7 @@
 "cpv": [],
 "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948287",
 "exp": "948287",
-"vist": "2026-12-16",
+"vist": "2026-12-17",
 "primer": "2026-12-15",
 "_font_nom": "BDNS"
 }
