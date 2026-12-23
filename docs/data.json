@@ -1,9 +1,9 @@
 {
-"actualitzat": "2026-12-22T07:48+00:00",
+"actualitzat": "2026-12-23T07:48+00:00",
 "fonts": {
 "CIDO contractació": {
 "ok": true,
-"n": 20
+"n": 22
 },
 "CIDO subvencions": {
 "ok": true,
@@ -11,7 +11,7 @@
 },
 "TED": {
 "ok": true,
-"n": 34
+"n": 33
 },
 "BDNS": {
 "ok": true,
@@ -615,7 +615,7 @@
 ],
 "url": "https://ted.europa.eu/es/notice/-/detail/821616-2026",
 "exp": "821616-2026",
-"vist": "2026-12-22",
+"vist": "2026-12-23",
 "primer": "2026-12-13",
 "_font_nom": "TED"
 },
@@ -647,7 +647,7 @@
 "tc": "Subministraments",
 "proc": "Obert",
 "estatFont": "Termini obert",
-"vist": "2026-12-22",
+"vist": "2026-12-23",
 "primer": "2026-12-13",
 "_font_nom": "CIDO contractació"
 },
@@ -675,7 +675,7 @@
 "tc": "",
 "proc": "",
 "estatFont": "Termini obert",
-"vist": "2026-12-22",
+"vist": "2026-12-23",
 "primer": "2026-12-13",
 "_font_nom": "CIDO contractació"
 },
@@ -701,7 +701,7 @@
 ],
 "url": "https://ted.europa.eu/es/notice/-/detail/827064-2026",
 "exp": "827064-2026",
-"vist": "2026-12-22",
+"vist": "2026-12-23",
 "primer": "2026-12-13",
 "_font_nom": "TED"
 },
@@ -729,7 +729,7 @@
 "tc": "Obres",
 "proc": "Obert simplificat abreujat",
 "estatFont": "Termini obert",
-"vist": "2026-12-22",
+"vist": "2026-12-23",
 "primer": "2026-12-15",
 "_font_nom": "CIDO contractació"
 },
@@ -757,7 +757,7 @@
 "tc": "Serveis",
 "proc": "Obert",
 "estatFont": "Termini obert",
-"vist": "2026-12-22",
+"vist": "2026-12-23",
 "primer": "2026-12-13",
 "_font_nom": "CIDO contractació"
 },
@@ -788,7 +788,7 @@
 "tc": "Serveis",
 "proc": "Obert simplificat abreujat",
 "estatFont": "Termini obert",
-"vist": "2026-12-22",
+"vist": "2026-12-23",
 "primer": "2026-12-15",
 "_font_nom": "CIDO contractació"
 },
@@ -819,7 +819,7 @@
 "tc": "Serveis",
 "proc": "Obert Simplificat",
 "estatFont": "Termini obert",
-"vist": "2026-12-22",
+"vist": "2026-12-23",
 "primer": "2026-12-16",
 "_font_nom": "CIDO contractació"
 },
@@ -845,7 +845,7 @@
 ],
 "url": "https://ted.europa.eu/es/notice/-/detail/832225-2026",
 "exp": "832225-2026",
-"vist": "2026-12-22",
+"vist": "2026-12-23",
 "primer": "2026-12-13",
 "_font_nom": "TED"
 },
@@ -873,7 +873,7 @@
 ],
 "url": "https://ted.europa.eu/es/notice/-/detail/876679-2026",
 "exp": "876679-2026",
-"vist": "2026-12-22",
+"vist": "2026-12-23",
 "primer": "2026-12-17",
 "_font_nom": "TED"
 },
@@ -899,7 +899,7 @@
 "tc": "Obres",
 "proc": "Obert",
 "estatFont": "Termini obert",
-"vist": "2026-12-22",
+"vist": "2026-12-23",
 "primer": "2026-12-13",
 "_font_nom": "CIDO contractació"
 },
@@ -927,7 +927,7 @@
 "tc": "Obres",
 "proc": "Obert",
 "estatFont": "Termini obert",
-"vist": "2026-12-22",
+"vist": "2026-12-23",
 "primer": "2026-12-13",
 "_font_nom": "CIDO contractació"
 },
@@ -953,7 +953,7 @@
 "tc": "Obres",
 "proc": "Obert",
 "estatFont": "Termini obert",
-"vist": "2026-12-22",
+"vist": "2026-12-23",
 "primer": "2026-12-13",
 "_font_nom": "CIDO contractació"
 },
@@ -979,7 +979,7 @@
 "tc": "Obres",
 "proc": "Obert",
 "estatFont": "Termini obert",
-"vist": "2026-12-22",
+"vist": "2026-12-23",
 "primer": "2026-12-13",
 "_font_nom": "CIDO contractació"
 },
@@ -1005,7 +1005,7 @@
 "tc": "Obres",
 "proc": "Obert",
 "estatFont": "Termini obert",
-"vist": "2026-12-22",
+"vist": "2026-12-23",
 "primer": "2026-12-13",
 "_font_nom": "CIDO contractació"
 },
@@ -1033,7 +1033,7 @@
 ],
 "url": "https://ted.europa.eu/es/notice/-/detail/845620-2026",
 "exp": "845620-2026",
-"vist": "2026-12-22",
+"vist": "2026-12-23",
 "primer": "2026-12-13",
 "_font_nom": "TED"
 },
@@ -1065,7 +1065,7 @@
 ],
 "url": "https://ted.europa.eu/es/notice/-/detail/834246-2026",
 "exp": "834246-2026",
-"vist": "2026-12-22",
+"vist": "2026-12-23",
 "primer": "2026-12-13",
 "_font_nom": "TED"
 },
@@ -1094,7 +1094,7 @@
 "tc": "Obres",
 "proc": "Obert",
 "estatFont": "Termini obert",
-"vist": "2026-12-22",
+"vist": "2026-12-23",
 "primer": "2026-12-13",
 "_font_nom": "CIDO contractació"
 },
@@ -1122,7 +1122,7 @@
 "tc": "Subministraments",
 "proc": "Obert simplificat abreujat",
 "estatFont": "Termini obert",
-"vist": "2026-12-22",
+"vist": "2026-12-23",
 "primer": "2026-12-18",
 "_font_nom": "CIDO contractació"
 },
@@ -1151,7 +1151,7 @@
 ],
 "url": "https://ted.europa.eu/es/notice/-/detail/820634-2026",
 "exp": "820634-2026",
-"vist": "2026-12-22",
+"vist": "2026-12-23",
 "primer": "2026-12-13",
 "_font_nom": "TED"
 },
@@ -1180,7 +1180,7 @@
 ],
 "url": "https://ted.europa.eu/es/notice/-/detail/851323-2026",
 "exp": "851323-2026",
-"vist": "2026-12-22",
+"vist": "2026-12-23",
 "primer": "2026-12-13",
 "_font_nom": "TED"
 },
@@ -1208,7 +1208,7 @@
 "tc": "Subministraments",
 "proc": "Obert",
 "estatFont": "Termini obert",
-"vist": "2026-12-22",
+"vist": "2026-12-23",
 "primer": "2026-12-13",
 "_font_nom": "CIDO contractació"
 },
@@ -1244,7 +1244,7 @@
 ],
 "url": "https://ted.europa.eu/es/notice/-/detail/832621-2026",
 "exp": "832621-2026",
-"vist": "2026-12-22",
+"vist": "2026-12-23",
 "primer": "2026-12-13",
 "_font_nom": "TED"
 },
@@ -1270,7 +1270,7 @@
 ],
 "url": "https://ted.europa.eu/es/notice/-/detail/836439-2026",
 "exp": "836439-2026",
-"vist": "2026-12-22",
+"vist": "2026-12-23",
 "primer": "2026-12-13",
 "_font_nom": "TED"
 },
@@ -1296,7 +1296,7 @@
 ],
 "url": "https://ted.europa.eu/es/notice/-/detail/850451-2026",
 "exp": "850451-2026",
-"vist": "2026-12-22",
+"vist": "2026-12-23",
 "primer": "2026-12-13",
 "_font_nom": "TED"
 },
@@ -1324,9 +1324,40 @@
 ],
 "url": "https://ted.europa.eu/es/notice/-/detail/860979-2026",
 "exp": "860979-2026",
-"vist": "2026-12-22",
+"vist": "2026-12-23",
 "primer": "2026-12-13",
 "_font_nom": "TED"
+},
+{
+"id": "cido-c-22697290",
+"tip": "Licitació pública",
+"tit": "Concessió de les obres del Projecte per la formació de passos d'aigua i serveis, creuaments de la carretera Bv-5301, i sectorització de la xarxa d'aigua municipal",
+"org": "Ajuntament de Montseny",
+"amb": "Local",
+"tem": [
+"Protecció passiva",
+"Enginyeria i projectes PCI",
+"Formació i capacitació"
+],
+"dest": [
+"Centres formatius",
+"Enginyeries i consultories"
+],
+"imp": 82740.91,
+"pub": null,
+"tanca": "2027-01-11T23:59",
+"font": "CIDO",
+"cpv": [
+"45232100"
+],
+"url": "https://cido.diba.cat/contractacio/22697290",
+"exp": "X2026000642- LOT 2",
+"tc": "Concessió d'obres",
+"proc": "Obert Simplificat",
+"estatFont": "Termini obert",
+"vist": "2026-12-23",
+"primer": "2026-12-23",
+"_font_nom": "CIDO contractació"
 },
 {
 "id": "ted-850158-2026",
@@ -1350,7 +1381,7 @@
 ],
 "url": "https://ted.europa.eu/es/notice/-/detail/850158-2026",
 "exp": "850158-2026",
-"vist": "2026-12-22",
+"vist": "2026-12-23",
 "primer": "2026-12-13",
 "_font_nom": "TED"
 },
@@ -1380,7 +1411,7 @@
 "tc": "Serveis",
 "proc": "Obert",
 "estatFont": "Termini obert",
-"vist": "2026-12-22",
+"vist": "2026-12-23",
 "primer": "2026-12-13",
 "_font_nom": "CIDO contractació"
 },
@@ -1408,7 +1439,7 @@
 "tc": "Obres",
 "proc": "Contracte menor",
 "estatFont": "Termini obert",
-"vist": "2026-12-22",
+"vist": "2026-12-23",
 "primer": "2026-12-21",
 "_font_nom": "CIDO contractació"
 },
@@ -1435,7 +1466,7 @@
 ],
 "url": "https://ted.europa.eu/es/notice/-/detail/859446-2026",
 "exp": "859446-2026",
-"vist": "2026-12-22",
+"vist": "2026-12-23",
 "primer": "2026-12-13",
 "_font_nom": "TED"
 },
@@ -1461,7 +1492,7 @@
 ],
 "url": "https://ted.europa.eu/es/notice/-/detail/876901-2026",
 "exp": "876901-2026",
-"vist": "2026-12-22",
+"vist": "2026-12-23",
 "primer": "2026-12-17",
 "_font_nom": "TED"
 },
@@ -1489,33 +1520,9 @@
 "tc": "Serveis",
 "proc": "Obert",
 "estatFont": "Termini obert",
-"vist": "2026-12-22",
+"vist": "2026-12-23",
 "primer": "2026-12-21",
 "_font_nom": "CIDO contractació"
-},
-{
-"id": "ted-872333-2026",
-"tip": "Licitació pública",
-"tit": "Suministro de dos bombas nodrizas pesadas (BNP) para el Servicio Provincial de Extinción de Incendios de la Diputación Provincial de Zaragoza.",
-"org": "Presidencia de la Diputación Provincial de Zaragoza",
-"amb": "Estat",
-"pais": "ESP",
-"tem": [],
-"dest": [
-"Fabricants i distribuïdors"
-],
-"imp": null,
-"pub": "2026-12-16",
-"tanca": "2027-01-14",
-"font": "TED",
-"cpv": [
-"34144212"
-],
-"url": "https://ted.europa.eu/es/notice/-/detail/872333-2026",
-"exp": "872333-2026",
-"vist": "2026-12-22",
-"primer": "2026-12-16",
-"_font_nom": "TED"
 },
 {
 "id": "ted-878150-2026",
@@ -1549,7 +1556,7 @@
 ],
 "url": "https://ted.europa.eu/es/notice/-/detail/878150-2026",
 "exp": "878150-2026",
-"vist": "2026-12-22",
+"vist": "2026-12-23",
 "primer": "2026-12-17",
 "_font_nom": "TED"
 },
@@ -1579,8 +1586,32 @@
 ],
 "url": "https://ted.europa.eu/es/notice/-/detail/879736-2026",
 "exp": "879736-2026",
-"vist": "2026-12-22",
+"vist": "2026-12-23",
 "primer": "2026-12-17",
+"_font_nom": "TED"
+},
+{
+"id": "ted-897772-2026",
+"tip": "Licitació pública",
+"tit": "Suministro de dos bombas nodrizas pesadas (BNP) para el Servicio Provincial de Extinción de Incendios de la Diputación Provincial de Zaragoza.",
+"org": "Presidencia de la Diputación Provincial de Zaragoza",
+"amb": "Estat",
+"pais": "ESP",
+"tem": [],
+"dest": [
+"Fabricants i distribuïdors"
+],
+"imp": null,
+"pub": "2026-12-23",
+"tanca": "2027-01-14",
+"font": "TED",
+"cpv": [
+"34144212"
+],
+"url": "https://ted.europa.eu/es/notice/-/detail/897772-2026",
+"exp": "897772-2026",
+"vist": "2026-12-23",
+"primer": "2026-12-23",
 "_font_nom": "TED"
 },
 {
@@ -1606,7 +1637,7 @@
 "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NATURE-2027-02-03",
 "exp": "HORIZON-NATURE-2027-02-03",
 "tc": "Convocatòria europea",
-"vist": "2026-12-22",
+"vist": "2026-12-23",
 "primer": "2026-12-13",
 "_font_nom": "F&T (programes UE)"
 },
@@ -1633,9 +1664,33 @@
 "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NATURE-2027-02-02",
 "exp": "HORIZON-NATURE-2027-02-02",
 "tc": "Convocatòria europea",
-"vist": "2026-12-22",
+"vist": "2026-12-23",
 "primer": "2026-12-13",
 "_font_nom": "F&T (programes UE)"
+},
+{
+"id": "ted-872333-2026",
+"tip": "Licitació pública",
+"tit": "Suministro de dos bombas nodrizas pesadas (BNP) para el Servicio Provincial de Extinción de Incendios de la Diputación Provincial de Zaragoza.",
+"org": "Presidencia de la Diputación Provincial de Zaragoza",
+"amb": "Estat",
+"pais": "ESP",
+"tem": [],
+"dest": [
+"Fabricants i distribuïdors"
+],
+"imp": null,
+"pub": "2026-12-16",
+"tanca": "2027-01-14",
+"font": "TED",
+"cpv": [
+"34144212"
+],
+"url": "https://ted.europa.eu/es/notice/-/detail/872333-2026",
+"exp": "872333-2026",
+"vist": "2026-12-22",
+"primer": "2026-12-16",
+"_font_nom": "TED"
 },
 {
 "id": "ted-851297-2026",
@@ -1662,7 +1717,7 @@
 ],
 "url": "https://ted.europa.eu/es/notice/-/detail/851297-2026",
 "exp": "851297-2026",
-"vist": "2026-12-22",
+"vist": "2026-12-23",
 "primer": "2026-12-13",
 "_font_nom": "TED"
 },
@@ -1688,7 +1743,7 @@
 ],
 "url": "https://ted.europa.eu/es/notice/-/detail/873273-2026",
 "exp": "873273-2026",
-"vist": "2026-12-22",
+"vist": "2026-12-23",
 "primer": "2026-12-16",
 "_font_nom": "TED"
 },
@@ -1716,7 +1771,7 @@
 ],
 "url": "https://ted.europa.eu/es/notice/-/detail/878014-2026",
 "exp": "878014-2026",
-"vist": "2026-12-22",
+"vist": "2026-12-23",
 "primer": "2026-12-17",
 "_font_nom": "TED"
 },
@@ -1772,7 +1827,7 @@
 "tc": "Subministraments",
 "proc": "Obert",
 "estatFont": "Termini obert",
-"vist": "2026-12-22",
+"vist": "2026-12-23",
 "primer": "2026-12-21",
 "_font_nom": "CIDO contractació"
 },
@@ -1798,7 +1853,7 @@
 ],
 "url": "https://ted.europa.eu/es/notice/-/detail/884986-2026",
 "exp": "884986-2026",
-"vist": "2026-12-22",
+"vist": "2026-12-23",
 "primer": "2026-12-21",
 "_font_nom": "TED"
 },
@@ -1853,7 +1908,7 @@
 ],
 "url": "https://ted.europa.eu/es/notice/-/detail/796607-2026",
 "exp": "796607-2026",
-"vist": "2026-12-22",
+"vist": "2026-12-23",
 "primer": "2026-12-13",
 "_font_nom": "TED"
 },
@@ -1880,7 +1935,7 @@
 ],
 "url": "https://ted.europa.eu/es/notice/-/detail/878845-2026",
 "exp": "878845-2026",
-"vist": "2026-12-22",
+"vist": "2026-12-23",
 "primer": "2026-12-17",
 "_font_nom": "TED"
 },
@@ -1907,8 +1962,37 @@
 ],
 "url": "https://ted.europa.eu/es/notice/-/detail/893139-2026",
 "exp": "893139-2026",
-"vist": "2026-12-22",
+"vist": "2026-12-23",
 "primer": "2026-12-22",
+"_font_nom": "TED"
+},
+{
+"id": "ted-897199-2026",
+"tip": "Licitació pública",
+"tit": "Servicio de mantenimiento de las instalaciones de la Junta de Extremadura en el Edificio administrativo de Servicios Múltiples, de Cáceres.",
+"org": "Consejería de Educación, Ciencia y Formación Profesional",
+"amb": "Estat",
+"pais": "ESP",
+"tem": [
+"Manteniment i inspecció (RIPCI)"
+],
+"dest": [
+"Instal·ladores i mantenidores"
+],
+"imp": null,
+"pub": "2026-12-23",
+"tanca": "2027-01-21",
+"font": "TED",
+"cpv": [
+"50413200",
+"50700000",
+"50711000",
+"50730000"
+],
+"url": "https://ted.europa.eu/es/notice/-/detail/897199-2026",
+"exp": "897199-2026",
+"vist": "2026-12-23",
+"primer": "2026-12-23",
 "_font_nom": "TED"
 },
 {
@@ -1934,8 +2018,36 @@
 ],
 "url": "https://ted.europa.eu/es/notice/-/detail/886623-2026",
 "exp": "886623-2026",
-"vist": "2026-12-22",
+"vist": "2026-12-23",
 "primer": "2026-12-21",
+"_font_nom": "TED"
+},
+{
+"id": "ted-895177-2026",
+"tip": "Licitació pública",
+"tit": "SUMINISTRO EN LA MODALIDAD DE ADQUISICIÓN DE 2 VEHÍCULOS AUTOBOMBAS NODRIZA, CONTRA INCENDIOS FORESTALES PARA LA AGENCIA DE EMERGENCIAS DE ANDALUCIA. PLAN INFOCA.",
+"org": "AGENCIA DE EMERGENCIAS DE ANDALUCIA",
+"amb": "Estat",
+"pais": "ESP",
+"tem": [
+"Autoprotecció i emergències",
+"Equipament de bombers i EPI",
+"Incendis forestals i interfície"
+],
+"dest": [
+"Fabricants i distribuïdors"
+],
+"imp": 1340000.0,
+"pub": "2026-12-23",
+"tanca": "2027-01-22",
+"font": "TED",
+"cpv": [
+"34144212"
+],
+"url": "https://ted.europa.eu/es/notice/-/detail/895177-2026",
+"exp": "895177-2026",
+"vist": "2026-12-23",
+"primer": "2026-12-23",
 "_font_nom": "TED"
 },
 {
@@ -1961,7 +2073,7 @@
 ],
 "url": "https://ted.europa.eu/es/notice/-/detail/874366-2026",
 "exp": "874366-2026",
-"vist": "2026-12-22",
+"vist": "2026-12-23",
 "primer": "2026-12-16",
 "_font_nom": "TED"
 },
@@ -1990,8 +2102,36 @@
 "tc": "Serveis",
 "proc": "Obert",
 "estatFont": "Termini obert",
-"vist": "2026-12-22",
+"vist": "2026-12-23",
 "primer": "2026-12-18",
+"_font_nom": "CIDO contractació"
+},
+{
+"id": "cido-c-22697308",
+"tip": "Licitació pública",
+"tit": "Serveis de gestió, actualització i millora de l'equipament de l'Espai Bombers",
+"org": "Ajuntament de Barcelona",
+"amb": "Local",
+"tem": [
+"Equipament de bombers i EPI"
+],
+"dest": [
+"Qualsevol empresa o pime"
+],
+"imp": 564553.5,
+"pub": null,
+"tanca": "2027-01-28T13:00",
+"font": "CIDO",
+"cpv": [
+"92500000"
+],
+"url": "https://cido.diba.cat/contractacio/22697308",
+"exp": "001_26005618",
+"tc": "Serveis",
+"proc": "Obert",
+"estatFont": "Termini obert",
+"vist": "2026-12-23",
+"primer": "2026-12-23",
 "_font_nom": "CIDO contractació"
 },
 {
@@ -2014,7 +2154,7 @@
 ],
 "url": "https://ted.europa.eu/es/notice/-/detail/832211-2026",
 "exp": "832211-2026",
-"vist": "2026-12-22",
+"vist": "2026-12-23",
 "primer": "2026-12-13",
 "_font_nom": "TED"
 },
@@ -2043,7 +2183,7 @@
 ],
 "url": "https://ted.europa.eu/es/notice/-/detail/888179-2026",
 "exp": "888179-2026",
-"vist": "2026-12-22",
+"vist": "2026-12-23",
 "primer": "2026-12-21",
 "_font_nom": "TED"
 },
@@ -2069,7 +2209,7 @@
 ],
 "url": "https://ted.europa.eu/es/notice/-/detail/834540-2026",
 "exp": "834540-2026",
-"vist": "2026-12-22",
+"vist": "2026-12-23",
 "primer": "2026-12-13",
 "_font_nom": "TED"
 },
@@ -2097,7 +2237,7 @@
 "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-03-D5-06",
 "exp": "HORIZON-CL5-2027-03-D5-06",
 "tc": "Convocatòria europea",
-"vist": "2026-12-22",
+"vist": "2026-12-23",
 "primer": "2026-12-13",
 "_font_nom": "F&T (programes UE)"
 },
@@ -2125,7 +2265,7 @@
 "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48213468",
 "exp": "HORIZON-CL6-2025-01-CIRCBIO-15",
 "tc": "Convocatòria europea",
-"vist": "2026-12-22",
+"vist": "2026-12-23",
 "primer": "2026-12-13",
 "_font_nom": "F&T (programes UE)"
 },
@@ -2149,7 +2289,7 @@
 "url": "https://cido.diba.cat/subvencions/22222274",
 "exp": "20260923S2",
 "estatFont": "Termini obert",
-"vist": "2026-12-22",
+"vist": "2026-12-23",
 "primer": "2026-12-13",
 "_font_nom": "CIDO subvencions"
 },
@@ -2178,7 +2318,7 @@
 "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL3-2027-01-DRS-01",
 "exp": "HORIZON-CL3-2027-01-DRS-01",
 "tc": "Convocatòria europea (encara no oberta)",
-"vist": "2026-12-22",
+"vist": "2026-12-23",
 "primer": "2026-12-13",
 "_font_nom": "F&T (programes UE)"
 },
@@ -2206,7 +2346,7 @@
 "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL3-2027-01-DRS-04",
 "exp": "HORIZON-CL3-2027-01-DRS-04",
 "tc": "Convocatòria europea (encara no oberta)",
-"vist": "2026-12-22",
+"vist": "2026-12-23",
 "primer": "2026-12-13",
 "_font_nom": "F&T (programes UE)"
 },
@@ -2234,7 +2374,7 @@
 "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL3-2027-01-DRS-02",
 "exp": "HORIZON-CL3-2027-01-DRS-02",
 "tc": "Convocatòria europea (encara no oberta)",
-"vist": "2026-12-22",
+"vist": "2026-12-23",
 "primer": "2026-12-13",
 "_font_nom": "F&T (programes UE)"
 },
@@ -2262,7 +2402,7 @@
 "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL3-2027-01-DRS-03",
 "exp": "HORIZON-CL3-2027-01-DRS-03",
 "tc": "Convocatòria europea (encara no oberta)",
-"vist": "2026-12-22",
+"vist": "2026-12-23",
 "primer": "2026-12-13",
 "_font_nom": "F&T (programes UE)"
 },
@@ -2286,35 +2426,9 @@
 "tc": "",
 "proc": "",
 "estatFont": "Pendent de termini",
-"vist": "2026-12-22",
+"vist": "2026-12-23",
 "primer": "2026-12-13",
 "_font_nom": "CIDO contractació"
-},
-{
-"id": "ted-737058-2026",
-"tip": "Licitació pública",
-"tit": "HA_HCT_202674_AC Extincteurs",
-"org": "SOCIETE HYDROELECTRIQUE DU MIDI (SHEM)",
-"amb": "Unió Europea",
-"pais": "FRA",
-"tem": [
-"Internacionalització"
-],
-"dest": [
-"Qualsevol empresa o pime"
-],
-"imp": null,
-"pub": "2026-10-23",
-"tanca": null,
-"font": "TED",
-"cpv": [
-"35110000"
-],
-"url": "https://ted.europa.eu/es/notice/-/detail/737058-2026",
-"exp": "737058-2026",
-"vist": "2026-12-22",
-"primer": "2026-12-13",
-"_font_nom": "TED"
 },
 {
 "id": "ted-881050-2026",
@@ -2343,7 +2457,7 @@
 ],
 "url": "https://ted.europa.eu/es/notice/-/detail/881050-2026",
 "exp": "881050-2026",
-"vist": "2026-12-22",
+"vist": "2026-12-23",
 "primer": "2026-12-18",
 "_font_nom": "TED"
 },
@@ -2364,9 +2478,35 @@
 "cpv": [],
 "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948287",
 "exp": "948287",
-"vist": "2026-12-22",
+"vist": "2026-12-23",
 "primer": "2026-12-15",
 "_font_nom": "BDNS"
+},
+{
+"id": "ted-737058-2026",
+"tip": "Licitació pública",
+"tit": "HA_HCT_202674_AC Extincteurs",
+"org": "SOCIETE HYDROELECTRIQUE DU MIDI (SHEM)",
+"amb": "Unió Europea",
+"pais": "FRA",
+"tem": [
+"Internacionalització"
+],
+"dest": [
+"Qualsevol empresa o pime"
+],
+"imp": null,
+"pub": "2026-10-23",
+"tanca": null,
+"font": "TED",
+"cpv": [
+"35110000"
+],
+"url": "https://ted.europa.eu/es/notice/-/detail/737058-2026",
+"exp": "737058-2026",
+"vist": "2026-12-22",
+"primer": "2026-12-13",
+"_font_nom": "TED"
 },
 {
 "id": "ted-732301-2026",
