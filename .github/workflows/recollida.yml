@@ -3,6 +3,7 @@ name: Recollida diària de convocatòries
 on:
   schedule:
     - cron: "40 6 * * 1-5"   # de dilluns a divendres, 7.40 a l'hivern (hora de Barcelona)
+    - cron: "40 10 * * 1-5"  # segona recollida: només repeteix les fonts que han fallat al matí
   workflow_dispatch: {}       # permet executar-la a mà des de la pestanya Actions
 
 permissions:
@@ -22,7 +23,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Recollir convocatòries
-        run: python collector/collect.py
+        run: python collector/collect.py ${{ github.event.schedule == '40 10 * * 1-5' && '--reintent' || '' }}
       - name: Desar les dades
         run: |
           git config user.name "CLUSIC recollida"
@@ -31,6 +32,8 @@ jobs:
           git diff --cached --quiet || git commit -m "Dades actualitzades $(date -u +%Y-%m-%d)"
           git push
       - name: Comprovar les fonts
+        # al matí no avisa: si alguna font falla, primer es reintenta a la segona recollida
+        if: github.event.schedule != '40 6 * * 1-5'
         run: |
           python - <<'EOF'
           import json, sys
