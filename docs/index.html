@@ -115,6 +115,8 @@ aside{align-self:start;position:sticky;top:16px;max-height:calc(100vh - 32px);ov
 .ref{font-size:12px;color:#999}
 .empty{text-align:center;padding:50px 20px;background:var(--bg2);border-radius:4px}
 .empty h3{margin:0 0 6px}
+.avis{max-width:860px;margin:16px auto 24px;background:#fff5f2;border-left:4px solid var(--red);border-radius:3px;padding:12px 16px;font-size:14px;color:var(--ink)}
+.avis[hidden]{display:none}
 /* fonts */
 .sources{background:var(--bg2);clip-path:polygon(0 46px,100% 0,100% 100%,0 100%);padding:96px 0 60px}
 .sources h2{font-size:clamp(24px,3vw,32px);letter-spacing:3px;text-transform:uppercase;margin:0 0 8px}
@@ -181,6 +183,7 @@ footer b{color:#fff;font-family:Montserrat;letter-spacing:2px}
 <div class="wrap">
  <div class="stats" id="stats"></div>
  <p class="demo"><strong>Prova pilot.</strong> <span id="upd"></span> Recollida automàtica de fonts oficials i classificació orientativa: comprova sempre l'anunci original.</p>
+ <p class="avis" id="avis" role="status" hidden></p>
 </div>
 
 <div class="wrap main">
@@ -334,7 +337,10 @@ function openCard(id){const x=D.find(z=>z.id===id);if(!x)return;
 function closeCard(){$('ov').classList.remove('on')}
 
 $('quick').innerHTML=[['Manteniment','tem',6],['Detecció i alarma','tem',0],['Extinció automàtica','tem',1],['Incendis forestals','tem',9],['Subvencions','tip',1],['Tanquen aviat','term','15']].map(([l,k,v])=>`<button type="button" data-qk="${k}" data-qv="${v}">${esc(l)}</button>`).join('');
-function renderSources(){$('srcRows').innerHTML=SRC.map(s=>{const f=Object.entries(META.fonts||{}).filter(([k])=>k.startsWith(s[0]));const st=f.length?f.map(([k,v])=>v.ok?`${esc(k)}: ${v.n}`:`${esc(k)}: error`).join('<br>'):esc(s[5]);return `<tr><td><a href="${s[2]}" target="_blank" rel="noopener">${esc(s[0])}</a><br>${esc(s[1])}</td><td>${esc(s[3])}</td><td>${esc(s[4])}</td><td>${st}</td></tr>`}).join('')}
+const fdia=d=>new Date(d+'T12:00:00').toLocaleDateString('ca-ES',{day:'numeric',month:'long'});
+function renderAvis(){const g={};for(const [k,v] of Object.entries(META.fonts||{}))if(!v.ok){const n=k.startsWith('CIDO')?'CIDO':k.startsWith('F&T')?'Funding & Tenders':k;if(!(n in g)||(v.darrera||'')<g[n])g[n]=v.darrera||''}
+ const e=Object.entries(g);$('avis').hidden=!e.length;if(e.length)$('avis').innerHTML='<strong>Fonts que no han respost a l\'última recollida:</strong> '+e.map(([n,d])=>esc(n)+(d?' (dades del '+esc(fdia(d))+')':'')).join(', ')+'. Les convocatòries que ja hi havia es mantenen, però en poden faltar de noves.'}
+function renderSources(){$('srcRows').innerHTML=SRC.map(s=>{const f=Object.entries(META.fonts||{}).filter(([k])=>k.startsWith(s[0]));const st=f.length?f.map(([k,v])=>v.ok?`${esc(k)}: ${v.n}`:`${esc(k)}: sense resposta${v.darrera?' (dades del '+esc(fdia(v.darrera))+')':''}`).join('<br>'):esc(s[5]);return `<tr><td><a href="${s[2]}" target="_blank" rel="noopener">${esc(s[0])}</a><br>${esc(s[1])}</td><td>${esc(s[3])}</td><td>${esc(s[4])}</td><td>${st}</td></tr>`}).join('')}
 
 $('sform').addEventListener('submit',e=>{e.preventDefault();S.q=$('q').value.trim();if(S.q){S.sort='rel';$('sort').value='rel'}render();document.querySelector('.main').scrollIntoView({behavior:'smooth'})});
 $('q').addEventListener('input',()=>{S.q=$('q').value.trim();render()});
@@ -364,7 +370,7 @@ const DATA_URL=(window.CLUSIC_CONV_DATA||'data.json');
 renderAlerts();$('list').innerHTML='<div class="empty"><h3>Carregant convocatòries…</h3></div>';
 fetch(DATA_URL,{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(js=>{META=js;prep(js.items||[]);
  const up=js.actualitzat?new Date(js.actualitzat):null;$('upd').textContent=up?'Dades actualitzades el '+up.toLocaleDateString('ca-ES',{day:'numeric',month:'long',year:'numeric'})+' a les '+up.toLocaleTimeString('ca-ES',{hour:'2-digit',minute:'2-digit'})+'.':'';
- renderStats();renderSources();render()}).catch(err=>{prep([]);renderSources();render();$('list').innerHTML='<div class="empty"><h3>No s\'han pogut carregar les dades</h3><p>Torna-ho a provar d\'aquí a una estona.</p></div>'});
+ renderStats();renderAvis();renderSources();render()}).catch(err=>{prep([]);renderSources();render();$('list').innerHTML='<div class="empty"><h3>No s\'han pogut carregar les dades</h3><p>Torna-ho a provar d\'aquí a una estona.</p></div>'});
 }
 </script>
 </body>
