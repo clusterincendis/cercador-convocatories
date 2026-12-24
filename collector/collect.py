@@ -29,11 +29,11 @@ TEM = {t: [norm(k) for k in ks] for t, ks in CFG["tematiques"].items()}
 CPV = CFG["cpv_sector"]
 
 
-def http(url, data=None, headers=None, tries=3):
+def http(url, data=None, headers=None, tries=3, cos=None):
     h = {"User-Agent": UA, "Accept": "application/json"}
     h.update(headers or {})
-    body = json.dumps(data).encode() if data is not None else None
-    if body is not None:
+    body = cos if cos is not None else (json.dumps(data).encode() if data is not None else None)
+    if data is not None:
         h["Content-Type"] = "application/json"
     last = None
     for i in range(tries):
@@ -410,9 +410,7 @@ def funding_tenders():
     for t in cerques:
         body, ctype = multipart({"query": query, "languages": ["en"]})
         url = FT + "?" + urllib.parse.urlencode({"apiKey": "SEDIA", "text": t, "pageSize": 100, "pageNumber": 1})
-        req = urllib.request.Request(url, data=body, headers={"User-Agent": UA, "Content-Type": ctype, "Accept": "application/json"}, method="POST")
-        with urllib.request.urlopen(req, timeout=60) as r:
-            js = json.loads(r.read().decode("utf-8"))
+        js = http(url, cos=body, headers={"Content-Type": ctype})
         for res in js.get("results", []):
             m = res.get("metadata", {})
             ident = (m.get("identifier") or [res.get("reference")])[0]
@@ -468,24 +466,50 @@ def vigent(it):
     return (it.get("pub") or TODAY.isoformat()) >= (TODAY - timedelta(days=60)).isoformat()
 
 
+def font_correcta(nom, f):
+    """La font ha respost bé. El CIDO de contractació sense cap resultat es considera una fallada."""
+    return bool(f.get("ok")) and not (nom == "CIDO contractació" and not f.get("n"))
+
+
 def main():
-    previ = {}
+    anterior = {}
     if OUT.exists():
         try:
-            previ = {i["id"]: i for i in json.loads(OUT.read_text(encoding="utf-8")).get("items", [])}
+            anterior = json.loads(OUT.read_text(encoding="utf-8"))
         except Exception:
-            previ = {}
+            anterior = {}
+    previ = {i["id"]: i for i in anterior.get("items", [])}
+    fonts_previ = anterior.get("fonts", {})
+    # «--reintent» (segona recollida del dia): només torna a consultar les fonts que avui han fallat
+    reintent = "--reintent" in sys.argv and str(anterior.get("actualitzat", ""))[:10] == TODAY.isoformat()
+    if reintent and fonts_previ and all(font_correcta(k, v) for k, v in fonts_previ.items()):
+        print("Totes les fonts ja han respost avui: no cal repetir la recollida")
+        return 0
+    if reintent and DIAG.exists():
+        try:
+            diag["fonts"] = json.loads(DIAG.read_text(encoding="utf-8")).get("fonts", {})
+        except Exception:
+            pass
     nous, estat = {}, {}
     for nom, fn in [("CIDO contractació", cido_contractes), ("CIDO subvencions", cido_subvencions), ("TED", ted), ("BDNS", bdns), ("F&T (programes UE)", funding_tenders)]:
+        if reintent and font_correcta(nom, fonts_previ.get(nom, {})):
+            estat[nom] = fonts_previ[nom]
+            for k, it in previ.items():
+                if it.get("_font_nom") == nom:
+                    nous.setdefault(k, it)
+            continue
         try:
             items = [it for it in fn() if vigent(it)]
-            estat[nom] = {"ok": True, "n": len(items)}
+            estat[nom] = {"ok": True, "n": len(items), "darrera": TODAY.isoformat()}
             for it in items:
                 it["vist"] = TODAY.isoformat()
                 it["primer"] = previ.get(it["id"], {}).get("primer") or TODAY.isoformat()
                 nous[it["id"]] = it
         except Exception as e:
-            estat[nom] = {"ok": False, "n": 0, "error": str(e)[:400]}
+            # darrer dia amb dades bones d'aquesta font (la pàgina ho mostra com a avís)
+            darrera = fonts_previ.get(nom, {}).get("darrera") or max(
+                (it.get("vist", "") for it in previ.values() if it.get("_font_nom") == nom), default="") or None
+            estat[nom] = {"ok": False, "n": 0, "error": str(e)[:400], "darrera": darrera}
             diag["fonts"].setdefault(nom, {})["error"] = str(e)[:2000]
             # si una font falla, es conserven les seves convocatòries anteriors
             for k, it in previ.items():
