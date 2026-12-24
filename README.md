@@ -9,7 +9,8 @@ Eina perquè els associats del Clúster de Seguretat Contra Incendis de Cataluny
 
 1. Cada matí feiner, GitHub executa `collector/collect.py` (pestanya **Actions** › «Recollida diària de convocatòries»).
 2. El programa consulta les fonts oficials:
-   - **CIDO** (Diputació de Barcelona): licitacions i subvencions de les administracions catalanes.
+   - **PSCP** (Generalitat de Catalunya, dades obertes): licitacions de tots els òrgans de contractació de Catalunya.
+   - **CIDO** (Diputació de Barcelona): font complementària. Si no respon, no s'envia cap avís per correu.
    - **TED** (Unió Europea): licitacions d'Espanya, Andorra, França i Portugal.
    - **BDNS** (Base de Dades Nacional de Subvencions).
 3. Es queda només amb les convocatòries del sector, segons els codis CPV i les paraules clau de `collector/config.json`, i les classifica per temàtica, destinatari i àmbit.
