@@ -1,25 +1,34 @@
 {
-"actualitzat": "2026-12-24T11:31+00:00",
+"actualitzat": "2026-12-24T12:38+00:00",
 "fonts": {
+"PSCP": {
+"ok": true,
+"n": 20,
+"darrera": "2026-12-24"
+},
 "CIDO contractació": {
 "ok": false,
 "n": 0,
 "error": "URLError(TimeoutError('timed out'))",
-"darrera": "2026-12-23"
+"darrera": "2026-12-23",
+"complementaria": true
 },
 "CIDO subvencions": {
 "ok": false,
 "n": 0,
 "error": "URLError(TimeoutError('timed out'))",
-"darrera": "2026-12-23"
+"darrera": "2026-12-23",
+"complementaria": true
 },
 "TED": {
 "ok": true,
-"n": 37
+"n": 37,
+"darrera": "2026-12-24"
 },
 "BDNS": {
 "ok": true,
-"n": 1
+"n": 1,
+"darrera": "2026-12-24"
 },
 "F&T (programes UE)": {
 "ok": true,
@@ -627,7 +636,7 @@
 {
 "id": "cido-c-22553958",
 "tip": "Licitació pública",
-"tit": "Subministrament d'un conjunt de 7 vehicles destinats a tasques de formació, suport logístic i manteniment del Servei de Protecció Civil, Extinció d'Incendis i Salvament de l'Ajuntament",
+"tit": "Suministro de un conjunto de 7 vehículos destinados a tareas de formación, apoyo logístico y mantenimiento del Servicio de Protección Civil, Extinción de Incendios y Salvamento del Ayuntamiento de Barcelona",
 "org": "Ajuntament de Barcelona",
 "amb": "Local",
 "tem": [
@@ -641,20 +650,19 @@
 "Instal·ladores i mantenidores"
 ],
 "imp": 413223.14,
-"pub": null,
+"pub": "2026-11-24",
 "tanca": "2026-12-24T13:00",
-"font": "CIDO",
+"font": "PSCP",
 "cpv": [
 "34100000"
 ],
-"url": "https://cido.diba.cat/contractacio/22553958",
+"url": "https://contractaciopublica.cat/ca/detall-publicacio/4458cf3d-628b-41a1-a173-872863d42681/300947570",
 "exp": "001_26004189",
 "tc": "Subministraments",
 "proc": "Obert",
-"estatFont": "Termini obert",
-"vist": "2026-12-23",
+"vist": "2026-12-24",
 "primer": "2026-12-13",
-"_font_nom": "CIDO contractació"
+"_font_nom": "PSCP"
 },
 {
 "id": "cido-c-22601526",
@@ -723,20 +731,53 @@
 "Instal·ladores i mantenidores"
 ],
 "imp": 26515.37,
-"pub": null,
+"pub": "2026-12-22",
 "tanca": "2026-12-28T14:00",
-"font": "CIDO",
+"font": "PSCP",
 "cpv": [
-"45111200"
+"45111200",
+"77211500"
 ],
-"url": "https://cido.diba.cat/contractacio/22646789",
+"url": "https://contractaciopublica.cat/ca/detall-publicacio/cae2ddc4-923d-4d85-b3f6-9c3b6004aa55/300978669",
 "exp": "2548/2026",
 "tc": "Obres",
 "proc": "Obert simplificat abreujat",
-"estatFont": "Termini obert",
-"vist": "2026-12-23",
+"vist": "2026-12-24",
 "primer": "2026-12-15",
-"_font_nom": "CIDO contractació"
+"_font_nom": "PSCP"
+},
+{
+"id": "cido-c-22654479",
+"tip": "Licitació pública",
+"tit": "CONTRACTE DEL SERVEI DE MANTENIMENT DE LES FRANGES PERIMETRALS DE PREVENCIÓ D’INCENDIS FORESTALS ALS BARRIS DE MUNTANYA DEL MUNICIPI DE MOLINS DE REI, I DE LA DIRECCIÓ FACULTATIVA I LA COORDINACIÓ DE SEGURETAT I SALUT D’AQUESTS TREBALLS ANY 2027",
+"org": "MOLIVERS SOCIETAT MUNICIPAL, SL",
+"amb": "Local",
+"tem": [
+"Manteniment i inspecció (RIPCI)",
+"Incendis forestals i interfície"
+],
+"dest": [
+"Enginyeries i consultories",
+"Instal·ladores i mantenidores"
+],
+"imp": 37913.9,
+"pub": "2026-12-13",
+"tanca": "2026-12-28T23:59",
+"font": "PSCP",
+"cpv": [
+"77231000",
+"71317200",
+"77230000",
+"77340000",
+"71000000"
+],
+"url": "https://contractaciopublica.cat/ca/detall-publicacio/65345ee1-8060-4edc-ae1f-8ebd348d058d/300968389",
+"exp": "AJ202603",
+"tc": "Serveis",
+"proc": "Obert simplificat abreujat",
+"vist": "2026-12-24",
+"primer": "2026-12-15",
+"_font_nom": "PSCP"
 },
 {
 "id": "cido-c-22570992",
@@ -751,51 +792,21 @@
 "Instal·ladores i mantenidores"
 ],
 "imp": 143512.25,
-"pub": null,
+"pub": "2026-11-26",
 "tanca": "2026-12-28T23:59",
-"font": "CIDO",
+"font": "PSCP",
 "cpv": [
-"77200000"
+"77200000",
+"77211400",
+"77312000"
 ],
-"url": "https://cido.diba.cat/contractacio/22570992",
+"url": "https://contractaciopublica.cat/ca/detall-publicacio/b8af632a-794b-4614-985f-5c735cf6e3c2/300933126",
 "exp": "2026/009232",
 "tc": "Serveis",
 "proc": "Obert",
-"estatFont": "Termini obert",
-"vist": "2026-12-23",
+"vist": "2026-12-24",
 "primer": "2026-12-13",
-"_font_nom": "CIDO contractació"
-},
-{
-"id": "cido-c-22654479",
-"tip": "Licitació pública",
-"tit": "Servei de manteniment de les franges perimetrals de prevenció d'incendis forestals als barris de muntanya del municipi de Molins de Rei, i de la direcció facultativa i la coordinació de seguretat i salut d'aquests treballs any 2027",
-"org": "Ajuntament de Molins de Rei - Molivers Societat Municipal, SL",
-"amb": "Local",
-"tem": [
-"Manteniment i inspecció (RIPCI)",
-"Incendis forestals i interfície"
-],
-"dest": [
-"Enginyeries i consultories",
-"Instal·ladores i mantenidores"
-],
-"imp": 37913.9,
-"pub": null,
-"tanca": "2026-12-28T23:59",
-"font": "CIDO",
-"cpv": [
-"77231000",
-"71000000"
-],
-"url": "https://cido.diba.cat/contractacio/22654479",
-"exp": "AJ202603",
-"tc": "Serveis",
-"proc": "Obert simplificat abreujat",
-"estatFont": "Termini obert",
-"vist": "2026-12-23",
-"primer": "2026-12-15",
-"_font_nom": "CIDO contractació"
+"_font_nom": "PSCP"
 },
 {
 "id": "cido-c-22654891",
@@ -811,22 +822,21 @@
 "Instal·ladores i mantenidores"
 ],
 "imp": 29914.8,
-"pub": null,
+"pub": "2026-12-14",
 "tanca": "2026-12-29T15:00",
-"font": "CIDO",
+"font": "PSCP",
 "cpv": [
 "50413200",
 "50610000",
 "50711000"
 ],
-"url": "https://cido.diba.cat/contractacio/22654891",
+"url": "https://contractaciopublica.cat/ca/detall-publicacio/87014a72-2b34-408e-b09b-920f5c138e85/300966399",
 "exp": "e-02.08.04.1408 11/2026",
 "tc": "Serveis",
-"proc": "Obert Simplificat",
-"estatFont": "Termini obert",
-"vist": "2026-12-23",
+"proc": "Obert simplificat",
+"vist": "2026-12-24",
 "primer": "2026-12-16",
-"_font_nom": "CIDO contractació"
+"_font_nom": "PSCP"
 },
 {
 "id": "ted-832225-2026",
@@ -885,7 +895,7 @@
 {
 "id": "cido-c-22594908",
 "tip": "Licitació pública",
-"tit": "Obres de prevenció d'incendis i millora de l'hàbitat de la perdiu xerra a les rnc pirinenques (VP, AP, CAU, FS)",
+"tit": "PREVENCIÓ D'INCENDIS I MILLORA DE L'HÀBITAT DE LA PERDIU XERRA A LES RNC PIRINENQUES (VB, AP, CAU, FS)",
 "org": "Forestal Catalana, SA",
 "amb": "Catalunya",
 "tem": [],
@@ -893,25 +903,24 @@
 "Qualsevol empresa o pime"
 ],
 "imp": 90909.08,
-"pub": null,
+"pub": "2026-12-01",
 "tanca": "2026-12-31T14:00",
-"font": "CIDO",
+"font": "PSCP",
 "cpv": [
 "45200000"
 ],
-"url": "https://cido.diba.cat/contractacio/22594908",
+"url": "https://contractaciopublica.cat/ca/detall-publicacio/07dc6576-4bf5-475f-a154-06f32479fbfb/300956448",
 "exp": "ZCP-0533-22",
 "tc": "Obres",
 "proc": "Obert",
-"estatFont": "Termini obert",
-"vist": "2026-12-23",
+"vist": "2026-12-24",
 "primer": "2026-12-13",
-"_font_nom": "CIDO contractació"
+"_font_nom": "PSCP"
 },
 {
 "id": "cido-c-22594911",
 "tip": "Licitació pública",
-"tit": "Obres d'establiment d'infraestructures de prevenció d'incendis i maneig ramader a les forests publica de Mas Pluja, El Pujol i Colldejou (CUP G-108/109/79). fase 1 actuacions en xarxa viària",
+"tit": "ESTABLIMENT D'INFRAESTRUCTURES DE PREVENCIÓ D'INCENDIS I MANEIG RAMADER A LES FORESTS PUBLICA DE MAS PLUJA, EL PUJOL I COLLDEJOU (CUP G-108/109/79). FASE 1 ACTUACIONS EN XARXA VIÀRIA",
 "org": "Forestal Catalana, SA",
 "amb": "Catalunya",
 "tem": [
@@ -921,25 +930,24 @@
 "Qualsevol empresa o pime"
 ],
 "imp": 163754.9,
-"pub": null,
+"pub": "2026-12-01",
 "tanca": "2026-12-31T14:00",
-"font": "CIDO",
+"font": "PSCP",
 "cpv": [
 "45200000"
 ],
-"url": "https://cido.diba.cat/contractacio/22594911",
+"url": "https://contractaciopublica.cat/ca/detall-publicacio/12715926-f736-4fea-901c-3a2780c23a7d/300956561",
 "exp": "BGP-0491a-22",
 "tc": "Obres",
 "proc": "Obert",
-"estatFont": "Termini obert",
-"vist": "2026-12-23",
+"vist": "2026-12-24",
 "primer": "2026-12-13",
-"_font_nom": "CIDO contractació"
+"_font_nom": "PSCP"
 },
 {
 "id": "cido-c-22594914",
 "tip": "Licitació pública",
-"tit": "Obres de millora d'infraestructures de prevenció d'incendis a PPP de Baix Camp i Priorat",
+"tit": "MILLORA D'INFRAESTRUCTURES DE PREVENCIÓ D'INCENDIS A PPP DE BAIX CAMP I PRIORAT",
 "org": "Forestal Catalana, SA",
 "amb": "Catalunya",
 "tem": [],
@@ -947,25 +955,24 @@
 "Qualsevol empresa o pime"
 ],
 "imp": 101360.68,
-"pub": null,
+"pub": "2026-12-01",
 "tanca": "2026-12-31T14:00",
-"font": "CIDO",
+"font": "PSCP",
 "cpv": [
 "45200000"
 ],
-"url": "https://cido.diba.cat/contractacio/22594914",
+"url": "https://contractaciopublica.cat/ca/detall-publicacio/2042466e-dd35-418f-8b2a-51b7711253d3/300956476",
 "exp": "BTP-0512-22",
 "tc": "Obres",
 "proc": "Obert",
-"estatFont": "Termini obert",
-"vist": "2026-12-23",
+"vist": "2026-12-24",
 "primer": "2026-12-13",
-"_font_nom": "CIDO contractació"
+"_font_nom": "PSCP"
 },
 {
 "id": "cido-c-22594920",
 "tip": "Licitació pública",
-"tit": "Obres d'actuacions de prevenció d'incendis a les Garrigues (arranjament camins, franges FAT i AE)",
+"tit": "ACTUACIONS DE PREVENCIÓ D'INCENDIS A LES GARRIGUES (ARRANJAMENT CAMINS, FRANGES FAT I AE)",
 "org": "Forestal Catalana, SA",
 "amb": "Catalunya",
 "tem": [],
@@ -973,25 +980,24 @@
 "Qualsevol empresa o pime"
 ],
 "imp": 83464.53,
-"pub": null,
+"pub": "2026-12-01",
 "tanca": "2026-12-31T14:00",
-"font": "CIDO",
+"font": "PSCP",
 "cpv": [
 "45200000"
 ],
-"url": "https://cido.diba.cat/contractacio/22594920",
+"url": "https://contractaciopublica.cat/ca/detall-publicacio/6a3b781d-33a0-47c1-8406-907f2fefb532/300956520",
 "exp": "BLP-0445-22",
 "tc": "Obres",
 "proc": "Obert",
-"estatFont": "Termini obert",
-"vist": "2026-12-23",
+"vist": "2026-12-24",
 "primer": "2026-12-13",
-"_font_nom": "CIDO contractació"
+"_font_nom": "PSCP"
 },
 {
 "id": "cido-c-22594926",
 "tip": "Licitació pública",
-"tit": "Obres de prevenció d'incendis i millora d'hàbitat a la zona de caça controlada del Montgrí",
+"tit": "PREVENCIÓ D'INCENDIS I MILLORA D'HÀBITAT A LA ZONA DE CAÇA CONTROLADA DEL MONTGRÍ",
 "org": "Forestal Catalana, SA",
 "amb": "Catalunya",
 "tem": [],
@@ -999,20 +1005,19 @@
 "Organismes de control"
 ],
 "imp": 132231.4,
-"pub": null,
+"pub": "2026-12-01",
 "tanca": "2026-12-31T14:00",
-"font": "CIDO",
+"font": "PSCP",
 "cpv": [
 "45200000"
 ],
-"url": "https://cido.diba.cat/contractacio/22594926",
+"url": "https://contractaciopublica.cat/ca/detall-publicacio/8db98311-184c-4dce-8ace-46eed531d33b/300956338",
 "exp": "ZCP-0535-22",
 "tc": "Obres",
 "proc": "Obert",
-"estatFont": "Termini obert",
-"vist": "2026-12-23",
+"vist": "2026-12-24",
 "primer": "2026-12-13",
-"_font_nom": "CIDO contractació"
+"_font_nom": "PSCP"
 },
 {
 "id": "ted-845620-2026",
@@ -1077,8 +1082,8 @@
 {
 "id": "cido-c-22457154",
 "tip": "Licitació pública",
-"tit": "Obres i redacció del projecte bàsic, el projecte executiu, i la posterior obres del nou parc de bombers de Vall d'Aro. Clau: PGG-25372",
-"org": "Generalitat de Catalunya - Infraestructures de la Generalitat de Catalunya, SAU",
+"tit": "Contracte per a la redacció del projecte bàsic, el projecte executiu, i la posterior execució de les obres del nou parc de bombers de Vall d'Aro. Clau: PGG-25372",
+"org": "Infraestructures de la Generalitat de Catalunya, SAU",
 "amb": "Catalunya",
 "tem": [
 "Enginyeria i projectes PCI",
@@ -1088,26 +1093,26 @@
 "Enginyeries i consultories"
 ],
 "imp": 4252418.46,
-"pub": null,
+"pub": "2026-12-03",
 "tanca": "2027-01-07T13:00",
-"font": "CIDO",
+"font": "PSCP",
 "cpv": [
-"45210000"
+"45210000",
+"71242000"
 ],
-"url": "https://cido.diba.cat/contractacio/22457154",
+"url": "https://contractaciopublica.cat/ca/detall-publicacio/a00f3e7c-c87a-43a4-bd0f-671273949f93/300959592",
 "exp": "PE+OP. PGG-25372",
 "tc": "Obres",
 "proc": "Obert",
-"estatFont": "Termini obert",
-"vist": "2026-12-23",
+"vist": "2026-12-24",
 "primer": "2026-12-13",
-"_font_nom": "CIDO contractació"
+"_font_nom": "PSCP"
 },
 {
 "id": "cido-c-22671722",
 "tip": "Licitació pública",
-"tit": "Subministrament d'aigua mineral pels bombers",
-"org": "Generalitat de Catalunya - Departament d'Interior i Seguretat Pública",
+"tit": "Subministrament d'aigua mineral pels Bombers DGPEIS",
+"org": "Departament d'Interior i Seguretat Pública",
 "amb": "Catalunya",
 "tem": [
 "Equipament de bombers i EPI"
@@ -1116,20 +1121,19 @@
 "Fabricants i distribuïdors"
 ],
 "imp": 29930.0,
-"pub": null,
+"pub": "2026-12-16",
 "tanca": "2027-01-07T14:00",
-"font": "CIDO",
+"font": "PSCP",
 "cpv": [
 "15981100"
 ],
-"url": "https://cido.diba.cat/contractacio/22671722",
+"url": "https://contractaciopublica.cat/ca/detall-publicacio/5b62e30e-9260-410e-a6c2-4907e297a13c/300970870",
 "exp": "IT-2027-99",
 "tc": "Subministraments",
 "proc": "Obert simplificat abreujat",
-"estatFont": "Termini obert",
-"vist": "2026-12-23",
+"vist": "2026-12-24",
 "primer": "2026-12-18",
-"_font_nom": "CIDO contractació"
+"_font_nom": "PSCP"
 },
 {
 "id": "ted-820634-2026",
@@ -1192,8 +1196,8 @@
 {
 "id": "cido-c-22571094",
 "tip": "Licitació pública",
-"tit": "Acord marc subjecte a regulació no harmonitzada per al subministrament de material de recanvi dels sistemes d'autoextinció d'incendis DAFO, pels Centres, Departaments i Tallers",
-"org": "Àrea Metropolitana de Barcelona (AMB) - Transports de Barcelona, SA",
+"tit": "Acord marc subjecte a regulació no harmonitzada per al subministrament de material de recanvi dels sistemes d’autoextinció d’incendis DAFO, pels Centres, Departaments i Tallers de Transports De Barcelona, S.A.",
+"org": "Transports de Barcelona, SA",
 "amb": "Local",
 "tem": [
 "Extinció automàtica"
@@ -1201,21 +1205,20 @@
 "dest": [
 "Fabricants i distribuïdors"
 ],
-"imp": 0.0,
-"pub": null,
+"imp": null,
+"pub": "2026-12-18",
 "tanca": "2027-01-08T15:00",
-"font": "CIDO",
+"font": "PSCP",
 "cpv": [
 "35110000"
 ],
-"url": "https://cido.diba.cat/contractacio/22571094",
+"url": "https://contractaciopublica.cat/ca/detall-publicacio/135cdcec-2b42-4900-9b48-f2f86ddb01cf/300975469",
 "exp": "12000807",
 "tc": "Subministraments",
 "proc": "Obert",
-"estatFont": "Termini obert",
-"vist": "2026-12-23",
+"vist": "2026-12-24",
 "primer": "2026-12-13",
-"_font_nom": "CIDO contractació"
+"_font_nom": "PSCP"
 },
 {
 "id": "ted-832621-2026",
@@ -1336,7 +1339,7 @@
 {
 "id": "cido-c-22697290",
 "tip": "Licitació pública",
-"tit": "Concessió de les obres del Projecte per la formació de passos d'aigua i serveis, creuaments de la carretera Bv-5301, i sectorització de la xarxa d'aigua municipal",
+"tit": "lot 2 Contracte d’obres “Projecte per la formació de passos d’aigua i serveis, creuaments de la carretera bv-5301, i sectorització de la xarxa d’aigua municipal”",
 "org": "Ajuntament de Montseny",
 "amb": "Local",
 "tem": [
@@ -1349,20 +1352,19 @@
 "Enginyeries i consultories"
 ],
 "imp": 82740.91,
-"pub": null,
+"pub": "2026-12-21",
 "tanca": "2027-01-11T23:59",
-"font": "CIDO",
+"font": "PSCP",
 "cpv": [
 "45232100"
 ],
-"url": "https://cido.diba.cat/contractacio/22697290",
+"url": "https://contractaciopublica.cat/ca/detall-publicacio/545eaa09-c92f-4439-bb74-e0437e61f348/300976870",
 "exp": "X2026000642- LOT 2",
 "tc": "Concessió d'obres",
-"proc": "Obert Simplificat",
-"estatFont": "Termini obert",
-"vist": "2026-12-23",
+"proc": "Obert simplificat",
+"vist": "2026-12-24",
 "primer": "2026-12-23",
-"_font_nom": "CIDO contractació"
+"_font_nom": "PSCP"
 },
 {
 "id": "ted-850158-2026",
@@ -1423,8 +1425,8 @@
 {
 "id": "cido-c-22686658",
 "tip": "Licitació pública",
-"tit": "Obres del mur divisori de compartimentació de la part de la nau",
-"org": "Ajuntament de Sant Quirze del Vallès - Serveis Municipals Sant Quirze, S.R.L.",
+"tit": "Execució de les obres del mur divisori de compartimentació de la part de la nau de l’Ajuntament de Sant Quirze del Vallès i la de Serveis Municipals Sant Quirze SLU – SQVaigua.",
+"org": "Serveis Municipals Sant Quirze, SL",
 "amb": "Local",
 "tem": [
 "Protecció passiva"
@@ -1433,20 +1435,21 @@
 "Qualsevol empresa o pime"
 ],
 "imp": 10248.54,
-"pub": null,
+"pub": "2026-12-18",
 "tanca": "2027-01-12T23:59",
-"font": "CIDO",
+"font": "PSCP",
 "cpv": [
-"45262520"
+"45262520",
+"45342000",
+"45421131"
 ],
-"url": "https://cido.diba.cat/contractacio/22686658",
+"url": "https://contractaciopublica.cat/ca/detall-publicacio/a7d7f335-611e-4545-8ba3-710c58fbed61/300975625",
 "exp": "104/2026/SMSQV/CO",
 "tc": "Obres",
 "proc": "Contracte menor",
-"estatFont": "Termini obert",
-"vist": "2026-12-23",
+"vist": "2026-12-24",
 "primer": "2026-12-21",
-"_font_nom": "CIDO contractació"
+"_font_nom": "PSCP"
 },
 {
 "id": "ted-859446-2026",
@@ -1504,9 +1507,9 @@
 {
 "id": "cido-c-22679350",
 "tip": "Licitació pública",
-"tit": "Servei de manteniment normatiu, preventiu i correctiu de les instal·lacions de protecció contra incendis de diversos equipaments",
-"org": "SUMAR, Serveis Públics d'Acció Social de Catalunya, SL",
-"amb": "Catalunya",
+"tit": "Servei de manteniment normatiu, preventiu i correctiu de les instal·lacions de protecció contra incendis de diversos equipaments gestionats per SUMAR",
+"org": "Sumar, serveis públics d'acció social de Catalunya, MP, SL",
+"amb": "Local",
 "tem": [
 "Manteniment i inspecció (RIPCI)"
 ],
@@ -1514,20 +1517,21 @@
 "Instal·ladores i mantenidores"
 ],
 "imp": 51151.65,
-"pub": null,
+"pub": "2026-12-18",
 "tanca": "2027-01-13T10:00",
-"font": "CIDO",
+"font": "PSCP",
 "cpv": [
-"50413200"
+"50413200",
+"35111200",
+"75251110"
 ],
-"url": "https://cido.diba.cat/contractacio/22679350",
+"url": "https://contractaciopublica.cat/ca/detall-publicacio/e1aad9b0-4247-4eb0-80f2-c7ee6152943f/300967770",
 "exp": "352/2026",
 "tc": "Serveis",
 "proc": "Obert",
-"estatFont": "Termini obert",
-"vist": "2026-12-23",
+"vist": "2026-12-24",
 "primer": "2026-12-21",
-"_font_nom": "CIDO contractació"
+"_font_nom": "PSCP"
 },
 {
 "id": "ted-878150-2026",
@@ -1620,30 +1624,6 @@
 "_font_nom": "TED"
 },
 {
-"id": "ted-872333-2026",
-"tip": "Licitació pública",
-"tit": "Suministro de dos bombas nodrizas pesadas (BNP) para el Servicio Provincial de Extinción de Incendios de la Diputación Provincial de Zaragoza.",
-"org": "Presidencia de la Diputación Provincial de Zaragoza",
-"amb": "Estat",
-"pais": "ESP",
-"tem": [],
-"dest": [
-"Fabricants i distribuïdors"
-],
-"imp": null,
-"pub": "2026-12-16",
-"tanca": "2027-01-14",
-"font": "TED",
-"cpv": [
-"34144212"
-],
-"url": "https://ted.europa.eu/es/notice/-/detail/872333-2026",
-"exp": "872333-2026",
-"vist": "2026-12-22",
-"primer": "2026-12-16",
-"_font_nom": "TED"
-},
-{
 "id": "ft-HORIZON-NATURE-2027-02-03",
 "tip": "Projecte col·laboratiu (R+D+i)",
 "tit": "Networking to scale up living labs for nature restoration solutions and to address bottlenecks to implementation",
@@ -1696,6 +1676,30 @@
 "vist": "2026-12-24",
 "primer": "2026-12-13",
 "_font_nom": "F&T (programes UE)"
+},
+{
+"id": "ted-872333-2026",
+"tip": "Licitació pública",
+"tit": "Suministro de dos bombas nodrizas pesadas (BNP) para el Servicio Provincial de Extinción de Incendios de la Diputación Provincial de Zaragoza.",
+"org": "Presidencia de la Diputación Provincial de Zaragoza",
+"amb": "Estat",
+"pais": "ESP",
+"tem": [],
+"dest": [
+"Fabricants i distribuïdors"
+],
+"imp": null,
+"pub": "2026-12-16",
+"tanca": "2027-01-14",
+"font": "TED",
+"cpv": [
+"34144212"
+],
+"url": "https://ted.europa.eu/es/notice/-/detail/872333-2026",
+"exp": "872333-2026",
+"vist": "2026-12-22",
+"primer": "2026-12-16",
+"_font_nom": "TED"
 },
 {
 "id": "ted-851297-2026",
@@ -1811,8 +1815,8 @@
 {
 "id": "cido-c-22679231",
 "tip": "Licitació pública",
-"tit": "Subministrament de material ignífug",
-"org": "Generalitat de Catalunya - Departament d'Interior i Seguretat Pública",
+"tit": "Subministrament de material ignífug DGAR",
+"org": "Departament d'Interior i Seguretat Pública",
 "amb": "Catalunya",
 "tem": [
 "Protecció passiva"
@@ -1821,20 +1825,19 @@
 "Fabricants i distribuïdors"
 ],
 "imp": 209999.49,
-"pub": null,
+"pub": "2026-12-17",
 "tanca": "2027-01-15T14:00",
-"font": "CIDO",
+"font": "PSCP",
 "cpv": [
 "18100000"
 ],
-"url": "https://cido.diba.cat/contractacio/22679231",
+"url": "https://contractaciopublica.cat/ca/detall-publicacio/5a50d712-90e7-4746-af72-5ee1f3ca97f6/300967109",
 "exp": "IT-2027-102",
 "tc": "Subministraments",
 "proc": "Obert",
-"estatFont": "Termini obert",
-"vist": "2026-12-23",
+"vist": "2026-12-24",
 "primer": "2026-12-21",
-"_font_nom": "CIDO contractació"
+"_font_nom": "PSCP"
 },
 {
 "id": "ted-884986-2026",
@@ -1999,6 +2002,34 @@
 "vist": "2026-12-24",
 "primer": "2026-12-23",
 "_font_nom": "TED"
+},
+{
+"id": "pscp-70187619-2a23-4434-b1ea-66bb999e7c03",
+"tip": "Licitació pública",
+"tit": "Subministrament d'escumogen per al Cos de Bombers DGPEIS",
+"org": "Departament d'Interior i Seguretat Pública",
+"amb": "Catalunya",
+"tem": [
+"Sostenibilitat i agents extintors",
+"Equipament de bombers i EPI"
+],
+"dest": [
+"Fabricants i distribuïdors"
+],
+"imp": 308755.0,
+"pub": "2026-12-22",
+"tanca": "2027-01-21T14:00",
+"font": "PSCP",
+"cpv": [
+"35111520"
+],
+"url": "https://contractaciopublica.cat/ca/detall-publicacio/70187619-2a23-4434-b1ea-66bb999e7c03/300977974",
+"exp": "IT-2027-72",
+"tc": "Subministraments",
+"proc": "Obert",
+"vist": "2026-12-24",
+"primer": "2026-12-24",
+"_font_nom": "PSCP"
 },
 {
 "id": "ted-886623-2026",
@@ -2201,7 +2232,7 @@
 "id": "cido-c-22671713",
 "tip": "Licitació pública",
 "tit": "Servei de manteniment integral de l'aeroport de Lleida- Alguaire, l'aeroport d'Andorra-La Seu d'Urgell i les oficines centrals d'Aeroports de Catalunya",
-"org": "Aeroports Públics de Catalunya, SL",
+"org": "Aeroports Públics de Catalunya, SLU",
 "amb": "Catalunya",
 "tem": [
 "Manteniment i inspecció (RIPCI)"
@@ -2210,21 +2241,20 @@
 "Instal·ladores i mantenidores"
 ],
 "imp": 1584939.86,
-"pub": null,
+"pub": "2026-12-16",
 "tanca": "2027-01-26T11:00",
-"font": "CIDO",
+"font": "PSCP",
 "cpv": [
 "50000000",
 "50413200"
 ],
-"url": "https://cido.diba.cat/contractacio/22671713",
+"url": "https://contractaciopublica.cat/ca/detall-publicacio/580b1a3f-482f-481c-842e-ed7a7d84fc67/300969941",
 "exp": "2026 APC CPUB SER 20",
 "tc": "Serveis",
 "proc": "Obert",
-"estatFont": "Termini obert",
-"vist": "2026-12-23",
+"vist": "2026-12-24",
 "primer": "2026-12-18",
-"_font_nom": "CIDO contractació"
+"_font_nom": "PSCP"
 },
 {
 "id": "cido-c-22697308",
@@ -2239,20 +2269,19 @@
 "Qualsevol empresa o pime"
 ],
 "imp": 564553.5,
-"pub": null,
+"pub": "2026-12-21",
 "tanca": "2027-01-28T13:00",
-"font": "CIDO",
+"font": "PSCP",
 "cpv": [
 "92500000"
 ],
-"url": "https://cido.diba.cat/contractacio/22697308",
+"url": "https://contractaciopublica.cat/ca/detall-publicacio/3d992bc7-070b-41f9-8994-54df7fb7d050/300975032",
 "exp": "001_26005618",
 "tc": "Serveis",
 "proc": "Obert",
-"estatFont": "Termini obert",
-"vist": "2026-12-23",
+"vist": "2026-12-24",
 "primer": "2026-12-23",
-"_font_nom": "CIDO contractació"
+"_font_nom": "PSCP"
 },
 {
 "id": "ted-832211-2026",
@@ -2611,6 +2640,27 @@
 "_font_nom": "TED"
 },
 {
+"id": "bdns-948287",
+"tip": "Subvenció o ajut",
+"tit": "Ayudas para apoyar a titulares de pólizas contratadas en el marco del sistema de seguros agrarios combinados por los daños producidos- sobre la actividad agraria por los incendios en 2026",
+"org": "ESTADO · MINISTERIO DE AGRICULTURA, PESCA Y ALIMENTACIÓN · SUBSECRETARÍA DE AGRICULTURA, PESCA Y ALIMENTACIÓN",
+"amb": "Estat",
+"tem": [],
+"dest": [
+"Qualsevol empresa o pime"
+],
+"imp": 6000000.0,
+"pub": "2026-12-14",
+"tanca": null,
+"font": "BDNS",
+"cpv": [],
+"url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948287",
+"exp": "948287",
+"vist": "2026-12-24",
+"primer": "2026-12-15",
+"_font_nom": "BDNS"
+},
+{
 "id": "ted-737058-2026",
 "tip": "Licitació pública",
 "tit": "HA_HCT_202674_AC Extincteurs",
@@ -2732,27 +2782,6 @@
 "vist": "2026-12-21",
 "primer": "2026-12-13",
 "_font_nom": "TED"
-},
-{
-"id": "bdns-948287",
-"tip": "Subvenció o ajut",
-"tit": "Ayudas para apoyar a titulares de pólizas contratadas en el marco del sistema de seguros agrarios combinados por los daños producidos- sobre la actividad agraria por los incendios en 2026",
-"org": "ESTADO · MINISTERIO DE AGRICULTURA, PESCA Y ALIMENTACIÓN · SUBSECRETARÍA DE AGRICULTURA, PESCA Y ALIMENTACIÓN",
-"amb": "Estat",
-"tem": [],
-"dest": [
-"Qualsevol empresa o pime"
-],
-"imp": 6000000.0,
-"pub": "2026-12-14",
-"tanca": null,
-"font": "BDNS",
-"cpv": [],
-"url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948287",
-"exp": "948287",
-"vist": "2026-12-24",
-"primer": "2026-12-15",
-"_font_nom": "BDNS"
 }
 ]
 }

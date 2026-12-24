@@ -1,6 +1,42 @@
 {
- "execucio": "2026-12-24T11:24:56+00:00",
+ "execucio": "2026-12-24T12:36:50+00:00",
  "fonts": {
+  "PSCP": {
+   "rebuts": 2437,
+   "mostra": [
+    {
+     "id_intern": "00740600-0cc1-4450-b0fc-e04b1b9299fb",
+     "codi_expedient": "X2024000476",
+     "nom_ambit": "Entitats de l'administració local",
+     "nom_organ": "Ajuntament d'Aitona",
+     "denominacio": "Manteniment general, especialment elèctric de l’Ajuntament d’Aitona, mitjançant sistema dinàmic d’adquisició",
+     "codi_cpv": "50532000-3",
+     "tipus_contracte": "Serveis",
+     "procediment": "Restringit",
+     "data_publicacio_anunci": "2024-07-31T09:30:00.000",
+     "termini_presentacio_ofertes": "2027-07-31T23:59:00.000",
+     "enllac_publicacio": {
+      "url": "https://contractaciopublica.cat/ca/detall-publicacio/00740600-0cc1-4450-b0fc-e04b1b9299fb/300216278"
+     }
+    },
+    {
+     "id_intern": "0076f028-2a28-43b2-adb4-345cbc273299",
+     "codi_expedient": "CONTRACTACIO-SERV/2026000068",
+     "nom_ambit": "Entitats de l'administració local",
+     "nom_organ": "Ajuntament de Castelldefels",
+     "denominacio": "SERVEI DE MANTENIMENT I NETEJA DE FONTS ORNAMENTS DE CASTELLDEFELS",
+     "codi_cpv": "50000000-5",
+     "tipus_contracte": "Serveis",
+     "procediment": "Obert",
+     "data_publicacio_anunci": "2026-12-10T04:16:00.000",
+     "termini_presentacio_ofertes": "2027-01-07T23:59:00.000",
+     "pressupost_licitacio_sense_1": "212000",
+     "enllac_publicacio": {
+      "url": "https://contractaciopublica.cat/ca/detall-publicacio/0076f028-2a28-43b2-adb4-345cbc273299/300964647"
+     }
+    }
+   ]
+  },
   "CIDO contractació": {
    "error": "URLError(TimeoutError('timed out'))"
   },
