@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Recollida diària de convocatòries de seguretat contra incendis per al CLÚSIC.
 
-Fonts: CIDO (Diputació de Barcelona: contractació i subvencions de tot Catalunya),
+Fonts: PSCP (Generalitat: licitacions de tot Catalunya), CIDO (Diputació de Barcelona, complementària),
 TED (Unió Europea) i BDNS (Base de Dades Nacional de Subvencions).
 Només fa servir la biblioteca estàndard de Python. Escriu docs/data.json i docs/diagnostic.json.
 """
@@ -29,7 +29,7 @@ TEM = {t: [norm(k) for k in ks] for t, ks in CFG["tematiques"].items()}
 CPV = CFG["cpv_sector"]
 
 
-def http(url, data=None, headers=None, tries=3, cos=None):
+def http(url, data=None, headers=None, tries=3, cos=None, espera=60):
     h = {"User-Agent": UA, "Accept": "application/json"}
     h.update(headers or {})
     body = cos if cos is not None else (json.dumps(data).encode() if data is not None else None)
@@ -39,7 +39,7 @@ def http(url, data=None, headers=None, tries=3, cos=None):
     for i in range(tries):
         try:
             req = urllib.request.Request(url, data=body, headers=h, method="POST" if body else "GET")
-            with urllib.request.urlopen(req, timeout=60) as r:
+            with urllib.request.urlopen(req, timeout=espera) as r:
                 return json.loads(r.read().decode("utf-8"))
         except urllib.error.HTTPError as e:
             last = f"HTTP {e.code}: {e.read()[:300]!r}"
@@ -175,7 +175,7 @@ def cido_contractes():
     rows, offset = [], 0
     while True:
         url = CIDO + "contractacions?" + urllib.parse.urlencode({"filter[idEstat]": "2,3", "page[limit]": 2000, "page[offset]": offset})
-        js = http(url)
+        js = http(url, tries=1, espera=30)
         batch = attrs_list(js)
         rows += batch
         if len(batch) < 2000 or offset > 20000:
@@ -218,7 +218,7 @@ def cido_subvencions():
     rows, offset = [], 0
     while True:
         url = CIDO + "subvencions?" + urllib.parse.urlencode({"filter[idEstat]": "2,3", "page[limit]": 2000, "page[offset]": offset})
-        js = http(url)
+        js = http(url, tries=1, espera=30)
         batch = attrs_list(js)
         rows += batch
         if len(batch) < 2000 or offset > 20000:
@@ -251,6 +251,62 @@ def cido_subvencions():
             "estatFont": r.get("estat") or "",
         })
     return out
+
+
+# ---------------------------------------------------------------- PSCP (Generalitat de Catalunya)
+PSCP = "https://analisi.transparenciacatalunya.cat/resource/ybgg-dgi6.json"
+PSCP_CAMPS = ["id_intern", "codi_expedient", "nom_ambit", "nom_departament_ens", "nom_organ", "denominacio", "codi_cpv",
+              "tipus_contracte", "procediment", "data_publicacio_anunci", "termini_presentacio_ofertes",
+              "pressupost_licitacio_sense_1", "enllac_publicacio"]
+
+
+def pscp():
+    """Licitacions obertes de tots els òrgans de contractació de Catalunya (dades obertes de la Generalitat)."""
+    rows = http(PSCP + "?" + urllib.parse.urlencode({
+        "$select": ",".join(PSCP_CAMPS), "$order": "id_intern", "$limit": 50000,
+        "$where": f"termini_presentacio_ofertes>='{TODAY.isoformat()}T00:00:00' and fase_publicacio='Anunci de licitació'"}))
+    diag["fonts"]["PSCP"] = {"rebuts": len(rows), "mostra": rows[:2]}
+    grups = {}
+    for r in rows:  # una fila per lot: s'agrupen per expedient
+        g = grups.setdefault(str(r.get("id_intern") or "").split("_")[0] or r.get("codi_expedient"), dict(r, cpvs=[]))
+        g["cpvs"] += [c for c in cpv_list(r.get("codi_cpv")) if c not in g["cpvs"]]
+        g["termini_presentacio_ofertes"] = max(g["termini_presentacio_ofertes"], r["termini_presentacio_ofertes"])
+    out = []
+    for k, r in grups.items():
+        tit = (r.get("denominacio") or "").strip()
+        if not relevant(tit, r["cpvs"]):
+            continue
+        org = r.get("nom_organ") or r.get("nom_departament_ens") or ""
+        if "diputacio" in norm(org + " " + (r.get("nom_departament_ens") or "")):
+            amb = "Provincial (Diputació)"
+        else:
+            amb = "Local" if "local" in norm(r.get("nom_ambit")) else "Catalunya"
+        tc = r.get("tipus_contracte") or ""
+        out.append({
+            "id": f"pscp-{k}",
+            "tip": "Licitació pública",
+            "tit": tit,
+            "org": org,
+            "amb": amb,
+            "tem": tematiques(tit),
+            "dest": destinataris(tit, "Licitació pública", tc),
+            "imp": money(r.get("pressupost_licitacio_sense_1")),
+            "pub": iso_date(r.get("data_publicacio_anunci")),
+            "tanca": r["termini_presentacio_ofertes"][:16],
+            "font": "PSCP",
+            "cpv": r["cpvs"],
+            "url": (r.get("enllac_publicacio") or {}).get("url") or "https://contractaciopublica.cat",
+            "exp": r.get("codi_expedient") or "",
+            "tc": tc,
+            "proc": r.get("procediment") or "",
+        })
+    return out
+
+
+def clau(it):
+    """Mateix expedient i mateix dia de termini: és la mateixa licitació, vingui del PSCP o del CIDO."""
+    e = re.sub(r"[^a-z0-9]", "", norm(it.get("exp")))
+    return (e, it["tanca"][:10]) if len(e) >= 4 and it.get("tanca") else None
 
 
 # ---------------------------------------------------------------- TED
@@ -466,9 +522,17 @@ def vigent(it):
     return (it.get("pub") or TODAY.isoformat()) >= (TODAY - timedelta(days=60)).isoformat()
 
 
+# El CIDO és complementari: les licitacions ja arriben de la PSCP. Si no respon, no es reintenta ni s'avisa per correu.
+FONTS = [("PSCP", pscp), ("CIDO contractació", cido_contractes), ("CIDO subvencions", cido_subvencions), ("TED", ted),
+         ("BDNS", bdns), ("F&T (programes UE)", funding_tenders)]
+COMPLEMENTARIES = {"CIDO contractació", "CIDO subvencions"}
+
+
 def font_correcta(nom, f):
-    """La font ha respost bé. El CIDO de contractació sense cap resultat es considera una fallada."""
-    return bool(f.get("ok")) and not (nom == "CIDO contractació" and not f.get("n"))
+    """La font ha respost bé (o és complementària). La PSCP sense cap resultat es considera una fallada."""
+    if nom in COMPLEMENTARIES:
+        return bool(f)
+    return bool(f.get("ok")) and not (nom == "PSCP" and not f.get("n"))
 
 
 def main():
@@ -482,7 +546,7 @@ def main():
     fonts_previ = anterior.get("fonts", {})
     # «--reintent» (segona recollida del dia): només torna a consultar les fonts que avui han fallat
     reintent = "--reintent" in sys.argv and str(anterior.get("actualitzat", ""))[:10] == TODAY.isoformat()
-    if reintent and fonts_previ and all(font_correcta(k, v) for k, v in fonts_previ.items()):
+    if reintent and all(font_correcta(nom, fonts_previ.get(nom, {})) for nom, _ in FONTS):
         print("Totes les fonts ja han respost avui: no cal repetir la recollida")
         return 0
     if reintent and DIAG.exists():
@@ -491,15 +555,24 @@ def main():
         except Exception:
             pass
     nous, estat = {}, {}
-    for nom, fn in [("CIDO contractació", cido_contractes), ("CIDO subvencions", cido_subvencions), ("TED", ted), ("BDNS", bdns), ("F&T (programes UE)", funding_tenders)]:
+    ids_previs = {clau(it): k for k, it in previ.items() if it.get("font") in ("PSCP", "CIDO") and clau(it)}
+    for nom, fn in FONTS:
         if reintent and font_correcta(nom, fonts_previ.get(nom, {})):
-            estat[nom] = fonts_previ[nom]
+            estat[nom] = dict(fonts_previ[nom])
+            if nom in COMPLEMENTARIES:
+                estat[nom]["complementaria"] = True
             for k, it in previ.items():
                 if it.get("_font_nom") == nom:
                     nous.setdefault(k, it)
             continue
         try:
             items = [it for it in fn() if vigent(it)]
+            if nom == "PSCP":  # si ja la teníem pel CIDO, conserva l'identificador (i les «Desades» dels usuaris)
+                for it in items:
+                    it["id"] = ids_previs.pop(clau(it), it["id"])
+            elif nom == "CIDO contractació":  # només hi afegeix el que no és a la PSCP
+                ja_hi_son = {clau(it) for it in nous.values()} - {None}
+                items = [it for it in items if clau(it) not in ja_hi_son]
             estat[nom] = {"ok": True, "n": len(items), "darrera": TODAY.isoformat()}
             for it in items:
                 it["vist"] = TODAY.isoformat()
@@ -510,6 +583,8 @@ def main():
             darrera = fonts_previ.get(nom, {}).get("darrera") or max(
                 (it.get("vist", "") for it in previ.values() if it.get("_font_nom") == nom), default="") or None
             estat[nom] = {"ok": False, "n": 0, "error": str(e)[:400], "darrera": darrera}
+            if nom in COMPLEMENTARIES:
+                estat[nom]["complementaria"] = True
             diag["fonts"].setdefault(nom, {})["error"] = str(e)[:2000]
             # si una font falla, es conserven les seves convocatòries anteriors
             for k, it in previ.items():
