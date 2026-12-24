@@ -1,143 +1,15 @@
 {
- "execucio": "2026-12-23T07:47:32+00:00",
+ "execucio": "2026-12-24T07:47:47+00:00",
  "fonts": {
   "CIDO contractació": {
-   "rebuts": 1302,
-   "mostra": [
-    {
-     "institucioDesenvolupat": "Diputació de Barcelona - Servei de Teixit Productiu",
-     "latitud": 41.395588,
-     "longitud": 2.1575982,
-     "urlGoogleMaps": "http://maps.google.es/?q=41.395588%202.1575982",
-     "titol": "Selecció d'activitats per formar part del Recull d'activitats de suport al teixit empresarial",
-     "identificador": "20201130L109",
-     "expedient": "2020/17265",
-     "dataInici": null,
-     "dataFinalitzacio": null,
-     "horaFinalitzacio": null,
-     "observacionsTermini": "El període de recepció de les noves propostes és de l'1 de maig al 30 de juny, de cada any, ambdós inclosos",
-     "idTipusContracte": 8,
-     "tipusContracte": "Serveis",
-     "idProcediment": 7,
-     "procediment": "Contracte menor",
-     "simplificat": false,
-     "simplificatAbreujat": false,
-     "importIvaExclos": 0.0,
-     "importIvaInclos": 0.0,
-     "observacionsImport": null,
-     "durada": null,
-     "prorroga": false,
-     "observacionsProrroga": null,
-     "reservaSocial": false,
-     "cet": false,
-     "clausulesAmbientals": false,
-     "cpv": null,
-     "observacions": "La present normativa té per objecte regular les condicions de selecció d'activitats per formar part del \"Recull d'activitats de suport al teixit empresarial\". El procés de contractació de l'activitat es portarà a terme pels ens locals de la província de Barcelona.",
-     "urlWeb": "https://www.diba.cat/es/web/economieslocals/recull-d-activitats-empresarials",
-     "accesTramit": null,
-     "idEstat": 2,
-     "estat": "Pendent de termini",
-     "urlCido": "https://cido.diba.cat/contractacio/11372306",
-     "urlSubscripcio": "https://cido.diba.cat/seguir-entrada/CONTRACTACIO/20201130L109",
-     "maxDataPublicacioDocument": "2020-11-30",
-     "_id": "11372306"
-    },
-    {
-     "institucioDesenvolupat": "Diputació de Barcelona - Servei del Mercat de Treball",
-     "latitud": 41.395588,
-     "longitud": 2.1575982,
-     "urlGoogleMaps": "http://maps.google.es/?q=41.395588%202.1575982",
-     "titol": "Selecció d'activitats per formar part del Recull d'activitats per als Serveis Locals d'Ocupació: Persones i Empreses",
-     "identificador": "20200825L46",
-     "expedient": "2020/12959",
-     "dataInici": null,
-     "dataFinalitzacio": null,
-     "horaFinalitzacio": null,
-     "observacionsTermini": "Les empreses consultores interessades en presentar activitats per formar part de la borsa del Recull hauran de presentar noves propostes o modificacions d'activitats ja seeccionades, durant el període de l'1 de maig al 30 de juny, ambdós inclosos, de cada any",
-     "idTipusContracte": 8,
-     "tipusContracte": "Serveis",
-     "idProcediment": 7,
-     "procediment": "Contracte menor",
-     "simplificat": false,
-     "simplificatAbreujat": false,
-     "importIvaExclos": 0.0,
-     "importIvaInclos": 0.0,
-     "observacionsImport": null,
-     "durada": null,
-     "prorroga": false,
-     "observacionsProrroga": null,
-     "reservaSocial": false,
-     "cet": false,
-     "clausulesAmbientals": false,
-     "cpv": null,
-     "observacions": "La present normativa té per objecte regular les condicions de selecció d'activitats per formar part del Recull. El procés de contractació de l'activitat es portarà a terme pels ens locals de la província de Barcelona.",
-     "urlWeb": "https://www.diba.cat/es/web/economieslocals/recull-d-activitats-per-als-serveis-locals-d-ocupacio-slo-persones-i-empreses",
-     "accesTramit": null,
-     "idEstat": 2,
-     "estat": "Pendent de termini",
-     "urlCido": "https://cido.diba.cat/contractacio/11452618",
-     "urlSubscripcio": "https://cido.diba.cat/seguir-entrada/CONTRACTACIO/20200825L46",
-     "maxDataPublicacioDocument": "2020-08-25",
-     "_id": "11452618"
-    }
-   ]
+   "error": "URLError(TimeoutError('timed out'))"
   },
   "CIDO subvencions": {
-   "rebuts": 1295,
-   "mostra": [
-    {
-     "institucioDesenvolupat": "Ajuntament de Torroella de Montgrí",
-     "latitud": 42.0411682,
-     "longitud": 3.1262314,
-     "urlGoogleMaps": "http://maps.google.es/?q=42.0411682%203.1262314",
-     "titol": "Ajuts per al foment d'activitats econòmiques i de rehabilitació d'edificis situats en llocs d'interès Històric-Patrimonial",
-     "identificador": "20020129S6",
-     "expedient": null,
-     "dataInici": null,
-     "dataFinalitzacio": "2900-01-01",
-     "horaFinalitzacio": null,
-     "observacionsTermini": "Les sol·licituds es formularan en el mateix moment de la sol·licitud de la corresponent llicència",
-     "idTipusSubvencio": 23,
-     "tipusSubvencio": "Ajut",
-     "observacions": null,
-     "urlWeb": null,
-     "accesTramit": null,
-     "idEstat": 3,
-     "estat": "Termini obert",
-     "urlCido": "https://cido.diba.cat/subvencions/579",
-     "urlSubscripcio": "https://cido.diba.cat/seguir-entrada/SUBVENCIO/20020129S6",
-     "maxDataPublicacioDocument": "2002-01-29",
-     "_id": "579"
-    },
-    {
-     "institucioDesenvolupat": "Ajuntament de Palau-saverdera",
-     "latitud": 42.3074896,
-     "longitud": 3.1468756,
-     "urlGoogleMaps": "http://maps.google.es/?q=42.3074896%203.1468756",
-     "titol": "Subvencions per a la rehabilitació de façanes",
-     "identificador": "20020122S4",
-     "expedient": null,
-     "dataInici": null,
-     "dataFinalitzacio": "2900-01-01",
-     "horaFinalitzacio": null,
-     "observacionsTermini": "La sol·licitud d'ajut es farà en sol·licitar la llicència corresponent",
-     "idTipusSubvencio": 21,
-     "tipusSubvencio": "Subvenció",
-     "observacions": null,
-     "urlWeb": null,
-     "accesTramit": null,
-     "idEstat": 3,
-     "estat": "Termini obert",
-     "urlCido": "https://cido.diba.cat/subvencions/621",
-     "urlSubscripcio": "https://cido.diba.cat/seguir-entrada/SUBVENCIO/20020122S4",
-     "maxDataPublicacioDocument": "2002-01-31",
-     "_id": "621"
-    }
-   ]
+   "error": "URLError(TimeoutError('timed out'))"
   },
   "TED": {
-   "consulta": "classification-cpv IN (50413200 35111* 35110000 31625* 44480000 44482* 45343* 45312100 71317100 34144210) AND buyer-country IN (ESP AND PRT FRA) AND publication-date>=20261024",
-   "rebuts": 390,
+   "consulta": "classification-cpv IN (50413200 35111* 35110000 31625* 44480000 44482* 45343* 45312100 71317100 34144210) AND buyer-country IN (ESP AND PRT FRA) AND publication-date>=20261025",
+   "rebuts": 403,
    "mostra": [
     {
      "place-of-performance": [
@@ -618,53 +490,7 @@
    ]
   },
   "F&T (programes UE)": {
-   "rebuts": 14,
-   "mostra": [
-    {
-     "identifier": [
-      "HORIZON-CL5-2027-03-D5-06"
-     ],
-     "title": [
-      "Fire prevention and mitigation for EVs in confined areas (2ZERO Partnership)"
-     ],
-     "deadlineDate": [
-      "2027-04-14T00:00:00.000+0000"
-     ],
-     "startDate": [
-      "2026-12-15T00:00:00.000+0000"
-     ],
-     "status": [
-      "31094502"
-     ],
-     "type": [
-      "1"
-     ],
-     "callTitle": [
-      "MOBILITY"
-     ]
-    },
-    {
-     "identifier": [
-      "HORIZON-CL4-2024-HUMAN-01-61"
-     ],
-     "title": [
-      "Facilitate the engagement in global ICT standardisation development (CSA)"
-     ],
-     "deadlineDate": [
-      "2024-03-19T17:00:00.000+0000"
-     ],
-     "startDate": [
-      "2023-11-15T00:00:00.000+0000"
-     ],
-     "status": [
-      "31094501"
-     ],
-     "type": [
-      "1"
-     ],
-     "callTitle": null
-    }
-   ]
+   "error": "HTTP Error 504: Gateway Timeout"
   }
  }
 }
