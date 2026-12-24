@@ -17,6 +17,8 @@ Eina perquè els associats del Clúster de Seguretat Contra Incendis de Cataluny
 
 No hi ha cap servidor ni cap base de dades: tot funciona amb els serveis gratuïts de GitHub.
 
+Si alguna font no respon al matí, una segona recollida (cap al migdia) torna a consultar només les que han fallat. Si continuen sense respondre, GitHub envia un correu «Run failed». Mentrestant es conserven les dades anteriors i la pàgina mostra un avís.
+
 ## Tasques habituals
 
 - **Afegir o treure paraules clau, codis CPV o temàtiques:** edita `collector/config.json` directament a GitHub (icona del llapis) i desa. S'aplica a la recollida següent.
