@@ -1,5 +1,5 @@
 {
- "execucio": "2026-12-24T07:47:47+00:00",
+ "execucio": "2026-12-24T11:24:56+00:00",
  "fonts": {
   "CIDO contractació": {
    "error": "URLError(TimeoutError('timed out'))"
@@ -490,7 +490,53 @@
    ]
   },
   "F&T (programes UE)": {
-   "error": "HTTP Error 504: Gateway Timeout"
+   "rebuts": 14,
+   "mostra": [
+    {
+     "identifier": [
+      "HORIZON-CL5-2027-03-D5-06"
+     ],
+     "title": [
+      "Fire prevention and mitigation for EVs in confined areas (2ZERO Partnership)"
+     ],
+     "deadlineDate": [
+      "2027-04-14T00:00:00.000+0000"
+     ],
+     "startDate": [
+      "2026-12-15T00:00:00.000+0000"
+     ],
+     "status": [
+      "31094502"
+     ],
+     "type": [
+      "1"
+     ],
+     "callTitle": [
+      "MOBILITY"
+     ]
+    },
+    {
+     "identifier": [
+      "HORIZON-CL4-2024-HUMAN-01-61"
+     ],
+     "title": [
+      "Facilitate the engagement in global ICT standardisation development (CSA)"
+     ],
+     "deadlineDate": [
+      "2024-03-19T17:00:00.000+0000"
+     ],
+     "startDate": [
+      "2023-11-15T00:00:00.000+0000"
+     ],
+     "status": [
+      "31094501"
+     ],
+     "type": [
+      "1"
+     ],
+     "callTitle": null
+    }
+   ]
   }
  }
 }

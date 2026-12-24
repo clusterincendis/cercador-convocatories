@@ -1,15 +1,17 @@
 {
-"actualitzat": "2026-12-24T07:55+00:00",
+"actualitzat": "2026-12-24T11:31+00:00",
 "fonts": {
 "CIDO contractació": {
 "ok": false,
 "n": 0,
-"error": "URLError(TimeoutError('timed out'))"
+"error": "URLError(TimeoutError('timed out'))",
+"darrera": "2026-12-23"
 },
 "CIDO subvencions": {
 "ok": false,
 "n": 0,
-"error": "URLError(TimeoutError('timed out'))"
+"error": "URLError(TimeoutError('timed out'))",
+"darrera": "2026-12-23"
 },
 "TED": {
 "ok": true,
@@ -20,9 +22,9 @@
 "n": 1
 },
 "F&T (programes UE)": {
-"ok": false,
-"n": 0,
-"error": "HTTP Error 504: Gateway Timeout"
+"ok": true,
+"n": 8,
+"darrera": "2026-12-24"
 }
 },
 "items": [
@@ -1618,6 +1620,30 @@
 "_font_nom": "TED"
 },
 {
+"id": "ted-872333-2026",
+"tip": "Licitació pública",
+"tit": "Suministro de dos bombas nodrizas pesadas (BNP) para el Servicio Provincial de Extinción de Incendios de la Diputación Provincial de Zaragoza.",
+"org": "Presidencia de la Diputación Provincial de Zaragoza",
+"amb": "Estat",
+"pais": "ESP",
+"tem": [],
+"dest": [
+"Fabricants i distribuïdors"
+],
+"imp": null,
+"pub": "2026-12-16",
+"tanca": "2027-01-14",
+"font": "TED",
+"cpv": [
+"34144212"
+],
+"url": "https://ted.europa.eu/es/notice/-/detail/872333-2026",
+"exp": "872333-2026",
+"vist": "2026-12-22",
+"primer": "2026-12-16",
+"_font_nom": "TED"
+},
+{
 "id": "ft-HORIZON-NATURE-2027-02-03",
 "tip": "Projecte col·laboratiu (R+D+i)",
 "tit": "Networking to scale up living labs for nature restoration solutions and to address bottlenecks to implementation",
@@ -1640,7 +1666,7 @@
 "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NATURE-2027-02-03",
 "exp": "HORIZON-NATURE-2027-02-03",
 "tc": "Convocatòria europea",
-"vist": "2026-12-23",
+"vist": "2026-12-24",
 "primer": "2026-12-13",
 "_font_nom": "F&T (programes UE)"
 },
@@ -1667,33 +1693,9 @@
 "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-NATURE-2027-02-02",
 "exp": "HORIZON-NATURE-2027-02-02",
 "tc": "Convocatòria europea",
-"vist": "2026-12-23",
+"vist": "2026-12-24",
 "primer": "2026-12-13",
 "_font_nom": "F&T (programes UE)"
-},
-{
-"id": "ted-872333-2026",
-"tip": "Licitació pública",
-"tit": "Suministro de dos bombas nodrizas pesadas (BNP) para el Servicio Provincial de Extinción de Incendios de la Diputación Provincial de Zaragoza.",
-"org": "Presidencia de la Diputación Provincial de Zaragoza",
-"amb": "Estat",
-"pais": "ESP",
-"tem": [],
-"dest": [
-"Fabricants i distribuïdors"
-],
-"imp": null,
-"pub": "2026-12-16",
-"tanca": "2027-01-14",
-"font": "TED",
-"cpv": [
-"34144212"
-],
-"url": "https://ted.europa.eu/es/notice/-/detail/872333-2026",
-"exp": "872333-2026",
-"vist": "2026-12-22",
-"primer": "2026-12-16",
-"_font_nom": "TED"
 },
 {
 "id": "ted-851297-2026",
@@ -2384,7 +2386,7 @@
 "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-03-D5-06",
 "exp": "HORIZON-CL5-2027-03-D5-06",
 "tc": "Convocatòria europea",
-"vist": "2026-12-23",
+"vist": "2026-12-24",
 "primer": "2026-12-13",
 "_font_nom": "F&T (programes UE)"
 },
@@ -2412,7 +2414,7 @@
 "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48213468",
 "exp": "HORIZON-CL6-2025-01-CIRCBIO-15",
 "tc": "Convocatòria europea",
-"vist": "2026-12-23",
+"vist": "2026-12-24",
 "primer": "2026-12-13",
 "_font_nom": "F&T (programes UE)"
 },
@@ -2465,7 +2467,7 @@
 "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL3-2027-01-DRS-01",
 "exp": "HORIZON-CL3-2027-01-DRS-01",
 "tc": "Convocatòria europea (encara no oberta)",
-"vist": "2026-12-23",
+"vist": "2026-12-24",
 "primer": "2026-12-13",
 "_font_nom": "F&T (programes UE)"
 },
@@ -2493,7 +2495,7 @@
 "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL3-2027-01-DRS-04",
 "exp": "HORIZON-CL3-2027-01-DRS-04",
 "tc": "Convocatòria europea (encara no oberta)",
-"vist": "2026-12-23",
+"vist": "2026-12-24",
 "primer": "2026-12-13",
 "_font_nom": "F&T (programes UE)"
 },
@@ -2521,7 +2523,7 @@
 "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL3-2027-01-DRS-02",
 "exp": "HORIZON-CL3-2027-01-DRS-02",
 "tc": "Convocatòria europea (encara no oberta)",
-"vist": "2026-12-23",
+"vist": "2026-12-24",
 "primer": "2026-12-13",
 "_font_nom": "F&T (programes UE)"
 },
@@ -2549,7 +2551,7 @@
 "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL3-2027-01-DRS-03",
 "exp": "HORIZON-CL3-2027-01-DRS-03",
 "tc": "Convocatòria europea (encara no oberta)",
-"vist": "2026-12-23",
+"vist": "2026-12-24",
 "primer": "2026-12-13",
 "_font_nom": "F&T (programes UE)"
 },
@@ -2607,27 +2609,6 @@
 "vist": "2026-12-24",
 "primer": "2026-12-18",
 "_font_nom": "TED"
-},
-{
-"id": "bdns-948287",
-"tip": "Subvenció o ajut",
-"tit": "Ayudas para apoyar a titulares de pólizas contratadas en el marco del sistema de seguros agrarios combinados por los daños producidos- sobre la actividad agraria por los incendios en 2026",
-"org": "ESTADO · MINISTERIO DE AGRICULTURA, PESCA Y ALIMENTACIÓN · SUBSECRETARÍA DE AGRICULTURA, PESCA Y ALIMENTACIÓN",
-"amb": "Estat",
-"tem": [],
-"dest": [
-"Qualsevol empresa o pime"
-],
-"imp": 6000000.0,
-"pub": "2026-12-14",
-"tanca": null,
-"font": "BDNS",
-"cpv": [],
-"url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948287",
-"exp": "948287",
-"vist": "2026-12-24",
-"primer": "2026-12-15",
-"_font_nom": "BDNS"
 },
 {
 "id": "ted-737058-2026",
@@ -2751,6 +2732,27 @@
 "vist": "2026-12-21",
 "primer": "2026-12-13",
 "_font_nom": "TED"
+},
+{
+"id": "bdns-948287",
+"tip": "Subvenció o ajut",
+"tit": "Ayudas para apoyar a titulares de pólizas contratadas en el marco del sistema de seguros agrarios combinados por los daños producidos- sobre la actividad agraria por los incendios en 2026",
+"org": "ESTADO · MINISTERIO DE AGRICULTURA, PESCA Y ALIMENTACIÓN · SUBSECRETARÍA DE AGRICULTURA, PESCA Y ALIMENTACIÓN",
+"amb": "Estat",
+"tem": [],
+"dest": [
+"Qualsevol empresa o pime"
+],
+"imp": 6000000.0,
+"pub": "2026-12-14",
+"tanca": null,
+"font": "BDNS",
+"cpv": [],
+"url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948287",
+"exp": "948287",
+"vist": "2026-12-24",
+"primer": "2026-12-15",
+"_font_nom": "BDNS"
 }
 ]
 }
