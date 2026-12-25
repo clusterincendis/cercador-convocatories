@@ -1,10 +1,10 @@
 {
-"actualitzat": "2026-12-24T12:38+00:00",
+"actualitzat": "2026-12-25T07:52+00:00",
 "fonts": {
 "PSCP": {
 "ok": true,
-"n": 20,
-"darrera": "2026-12-24"
+"n": 21,
+"darrera": "2026-12-25"
 },
 "CIDO contractació": {
 "ok": false,
@@ -22,17 +22,18 @@
 },
 "TED": {
 "ok": true,
-"n": 37,
-"darrera": "2026-12-24"
+"n": 36,
+"darrera": "2026-12-25"
 },
 "BDNS": {
 "ok": true,
 "n": 1,
-"darrera": "2026-12-24"
+"darrera": "2026-12-25"
 },
 "F&T (programes UE)": {
-"ok": true,
-"n": 8,
+"ok": false,
+"n": 0,
+"error": "TimeoutError('The read operation timed out')",
 "darrera": "2026-12-24"
 }
 },
@@ -714,7 +715,7 @@
 ],
 "url": "https://ted.europa.eu/es/notice/-/detail/827064-2026",
 "exp": "827064-2026",
-"vist": "2026-12-24",
+"vist": "2026-12-25",
 "primer": "2026-12-13",
 "_font_nom": "TED"
 },
@@ -742,7 +743,7 @@
 "exp": "2548/2026",
 "tc": "Obres",
 "proc": "Obert simplificat abreujat",
-"vist": "2026-12-24",
+"vist": "2026-12-25",
 "primer": "2026-12-15",
 "_font_nom": "PSCP"
 },
@@ -775,7 +776,7 @@
 "exp": "AJ202603",
 "tc": "Serveis",
 "proc": "Obert simplificat abreujat",
-"vist": "2026-12-24",
+"vist": "2026-12-25",
 "primer": "2026-12-15",
 "_font_nom": "PSCP"
 },
@@ -804,7 +805,7 @@
 "exp": "2026/009232",
 "tc": "Serveis",
 "proc": "Obert",
-"vist": "2026-12-24",
+"vist": "2026-12-25",
 "primer": "2026-12-13",
 "_font_nom": "PSCP"
 },
@@ -834,7 +835,7 @@
 "exp": "e-02.08.04.1408 11/2026",
 "tc": "Serveis",
 "proc": "Obert simplificat",
-"vist": "2026-12-24",
+"vist": "2026-12-25",
 "primer": "2026-12-16",
 "_font_nom": "PSCP"
 },
@@ -860,7 +861,7 @@
 ],
 "url": "https://ted.europa.eu/es/notice/-/detail/832225-2026",
 "exp": "832225-2026",
-"vist": "2026-12-24",
+"vist": "2026-12-25",
 "primer": "2026-12-13",
 "_font_nom": "TED"
 },
@@ -888,7 +889,7 @@
 ],
 "url": "https://ted.europa.eu/es/notice/-/detail/876679-2026",
 "exp": "876679-2026",
-"vist": "2026-12-24",
+"vist": "2026-12-25",
 "primer": "2026-12-17",
 "_font_nom": "TED"
 },
@@ -913,7 +914,7 @@
 "exp": "ZCP-0533-22",
 "tc": "Obres",
 "proc": "Obert",
-"vist": "2026-12-24",
+"vist": "2026-12-25",
 "primer": "2026-12-13",
 "_font_nom": "PSCP"
 },
@@ -940,7 +941,7 @@
 "exp": "BGP-0491a-22",
 "tc": "Obres",
 "proc": "Obert",
-"vist": "2026-12-24",
+"vist": "2026-12-25",
 "primer": "2026-12-13",
 "_font_nom": "PSCP"
 },
@@ -965,7 +966,7 @@
 "exp": "BTP-0512-22",
 "tc": "Obres",
 "proc": "Obert",
-"vist": "2026-12-24",
+"vist": "2026-12-25",
 "primer": "2026-12-13",
 "_font_nom": "PSCP"
 },
@@ -990,7 +991,7 @@
 "exp": "BLP-0445-22",
 "tc": "Obres",
 "proc": "Obert",
-"vist": "2026-12-24",
+"vist": "2026-12-25",
 "primer": "2026-12-13",
 "_font_nom": "PSCP"
 },
@@ -1015,7 +1016,7 @@
 "exp": "ZCP-0535-22",
 "tc": "Obres",
 "proc": "Obert",
-"vist": "2026-12-24",
+"vist": "2026-12-25",
 "primer": "2026-12-13",
 "_font_nom": "PSCP"
 },
@@ -1043,7 +1044,7 @@
 ],
 "url": "https://ted.europa.eu/es/notice/-/detail/845620-2026",
 "exp": "845620-2026",
-"vist": "2026-12-24",
+"vist": "2026-12-25",
 "primer": "2026-12-13",
 "_font_nom": "TED"
 },
@@ -1075,7 +1076,7 @@
 ],
 "url": "https://ted.europa.eu/es/notice/-/detail/834246-2026",
 "exp": "834246-2026",
-"vist": "2026-12-24",
+"vist": "2026-12-25",
 "primer": "2026-12-13",
 "_font_nom": "TED"
 },
@@ -1104,7 +1105,7 @@
 "exp": "PE+OP. PGG-25372",
 "tc": "Obres",
 "proc": "Obert",
-"vist": "2026-12-24",
+"vist": "2026-12-25",
 "primer": "2026-12-13",
 "_font_nom": "PSCP"
 },
@@ -1131,7 +1132,7 @@
 "exp": "IT-2027-99",
 "tc": "Subministraments",
 "proc": "Obert simplificat abreujat",
-"vist": "2026-12-24",
+"vist": "2026-12-25",
 "primer": "2026-12-18",
 "_font_nom": "PSCP"
 },
@@ -1160,7 +1161,7 @@
 ],
 "url": "https://ted.europa.eu/es/notice/-/detail/820634-2026",
 "exp": "820634-2026",
-"vist": "2026-12-24",
+"vist": "2026-12-25",
 "primer": "2026-12-13",
 "_font_nom": "TED"
 },
@@ -1189,7 +1190,7 @@
 ],
 "url": "https://ted.europa.eu/es/notice/-/detail/851323-2026",
 "exp": "851323-2026",
-"vist": "2026-12-24",
+"vist": "2026-12-25",
 "primer": "2026-12-13",
 "_font_nom": "TED"
 },
@@ -1216,8 +1217,36 @@
 "exp": "12000807",
 "tc": "Subministraments",
 "proc": "Obert",
-"vist": "2026-12-24",
+"vist": "2026-12-25",
 "primer": "2026-12-13",
+"_font_nom": "PSCP"
+},
+{
+"id": "pscp-b847b908-85f5-4529-9425-d0d9a0ba1a2f",
+"tip": "Licitació pública",
+"tit": "Serveis d’execució dels treballs d’obertura i gestió forestal de les franges perimetrals de prevenció d’incendis forestals entre els 25 i els 50 metres de les urbanitzacions de Sant Miquel d’Aro i VallRepòs a Santa Cristina d’Aro",
+"org": "Ajuntament de Santa Cristina d'Aro",
+"amb": "Local",
+"tem": [
+"Incendis forestals i interfície"
+],
+"dest": [
+"Qualsevol empresa o pime"
+],
+"imp": 114619.34,
+"pub": "2026-12-23",
+"tanca": "2027-01-08T23:59",
+"font": "PSCP",
+"cpv": [
+"77312000",
+"77341000"
+],
+"url": "https://contractaciopublica.cat/ca/detall-publicacio/b847b908-85f5-4529-9425-d0d9a0ba1a2f/300975355",
+"exp": "4497/2026",
+"tc": "Serveis",
+"proc": "Obert",
+"vist": "2026-12-25",
+"primer": "2026-12-25",
 "_font_nom": "PSCP"
 },
 {
@@ -1252,7 +1281,7 @@
 ],
 "url": "https://ted.europa.eu/es/notice/-/detail/832621-2026",
 "exp": "832621-2026",
-"vist": "2026-12-24",
+"vist": "2026-12-25",
 "primer": "2026-12-13",
 "_font_nom": "TED"
 },
@@ -1278,7 +1307,7 @@
 ],
 "url": "https://ted.europa.eu/es/notice/-/detail/836439-2026",
 "exp": "836439-2026",
-"vist": "2026-12-24",
+"vist": "2026-12-25",
 "primer": "2026-12-13",
 "_font_nom": "TED"
 },
@@ -1304,7 +1333,7 @@
 ],
 "url": "https://ted.europa.eu/es/notice/-/detail/850451-2026",
 "exp": "850451-2026",
-"vist": "2026-12-24",
+"vist": "2026-12-25",
 "primer": "2026-12-13",
 "_font_nom": "TED"
 },
@@ -1332,7 +1361,7 @@
 ],
 "url": "https://ted.europa.eu/es/notice/-/detail/860979-2026",
 "exp": "860979-2026",
-"vist": "2026-12-24",
+"vist": "2026-12-25",
 "primer": "2026-12-13",
 "_font_nom": "TED"
 },
@@ -1362,7 +1391,7 @@
 "exp": "X2026000642- LOT 2",
 "tc": "Concessió d'obres",
 "proc": "Obert simplificat",
-"vist": "2026-12-24",
+"vist": "2026-12-25",
 "primer": "2026-12-23",
 "_font_nom": "PSCP"
 },
@@ -1388,7 +1417,7 @@
 ],
 "url": "https://ted.europa.eu/es/notice/-/detail/850158-2026",
 "exp": "850158-2026",
-"vist": "2026-12-24",
+"vist": "2026-12-25",
 "primer": "2026-12-13",
 "_font_nom": "TED"
 },
@@ -1447,7 +1476,7 @@
 "exp": "104/2026/SMSQV/CO",
 "tc": "Obres",
 "proc": "Contracte menor",
-"vist": "2026-12-24",
+"vist": "2026-12-25",
 "primer": "2026-12-21",
 "_font_nom": "PSCP"
 },
@@ -1474,7 +1503,7 @@
 ],
 "url": "https://ted.europa.eu/es/notice/-/detail/859446-2026",
 "exp": "859446-2026",
-"vist": "2026-12-24",
+"vist": "2026-12-25",
 "primer": "2026-12-13",
 "_font_nom": "TED"
 },
@@ -1500,7 +1529,7 @@
 ],
 "url": "https://ted.europa.eu/es/notice/-/detail/876901-2026",
 "exp": "876901-2026",
-"vist": "2026-12-24",
+"vist": "2026-12-25",
 "primer": "2026-12-17",
 "_font_nom": "TED"
 },
@@ -1529,7 +1558,7 @@
 "exp": "352/2026",
 "tc": "Serveis",
 "proc": "Obert",
-"vist": "2026-12-24",
+"vist": "2026-12-25",
 "primer": "2026-12-21",
 "_font_nom": "PSCP"
 },
@@ -1565,7 +1594,7 @@
 ],
 "url": "https://ted.europa.eu/es/notice/-/detail/878150-2026",
 "exp": "878150-2026",
-"vist": "2026-12-24",
+"vist": "2026-12-25",
 "primer": "2026-12-17",
 "_font_nom": "TED"
 },
@@ -1595,7 +1624,7 @@
 ],
 "url": "https://ted.europa.eu/es/notice/-/detail/879736-2026",
 "exp": "879736-2026",
-"vist": "2026-12-24",
+"vist": "2026-12-25",
 "primer": "2026-12-17",
 "_font_nom": "TED"
 },
@@ -1619,7 +1648,7 @@
 ],
 "url": "https://ted.europa.eu/es/notice/-/detail/897772-2026",
 "exp": "897772-2026",
-"vist": "2026-12-24",
+"vist": "2026-12-25",
 "primer": "2026-12-23",
 "_font_nom": "TED"
 },
@@ -1726,7 +1755,7 @@
 ],
 "url": "https://ted.europa.eu/es/notice/-/detail/851297-2026",
 "exp": "851297-2026",
-"vist": "2026-12-24",
+"vist": "2026-12-25",
 "primer": "2026-12-13",
 "_font_nom": "TED"
 },
@@ -1752,7 +1781,7 @@
 ],
 "url": "https://ted.europa.eu/es/notice/-/detail/873273-2026",
 "exp": "873273-2026",
-"vist": "2026-12-24",
+"vist": "2026-12-25",
 "primer": "2026-12-16",
 "_font_nom": "TED"
 },
@@ -1780,7 +1809,7 @@
 ],
 "url": "https://ted.europa.eu/es/notice/-/detail/878014-2026",
 "exp": "878014-2026",
-"vist": "2026-12-24",
+"vist": "2026-12-25",
 "primer": "2026-12-17",
 "_font_nom": "TED"
 },
@@ -1835,7 +1864,7 @@
 "exp": "IT-2027-102",
 "tc": "Subministraments",
 "proc": "Obert",
-"vist": "2026-12-24",
+"vist": "2026-12-25",
 "primer": "2026-12-21",
 "_font_nom": "PSCP"
 },
@@ -1861,7 +1890,7 @@
 ],
 "url": "https://ted.europa.eu/es/notice/-/detail/884986-2026",
 "exp": "884986-2026",
-"vist": "2026-12-24",
+"vist": "2026-12-25",
 "primer": "2026-12-21",
 "_font_nom": "TED"
 },
@@ -1916,7 +1945,7 @@
 ],
 "url": "https://ted.europa.eu/es/notice/-/detail/796607-2026",
 "exp": "796607-2026",
-"vist": "2026-12-24",
+"vist": "2026-12-25",
 "primer": "2026-12-13",
 "_font_nom": "TED"
 },
@@ -1943,7 +1972,7 @@
 ],
 "url": "https://ted.europa.eu/es/notice/-/detail/878845-2026",
 "exp": "878845-2026",
-"vist": "2026-12-24",
+"vist": "2026-12-25",
 "primer": "2026-12-17",
 "_font_nom": "TED"
 },
@@ -1970,7 +1999,7 @@
 ],
 "url": "https://ted.europa.eu/es/notice/-/detail/893139-2026",
 "exp": "893139-2026",
-"vist": "2026-12-24",
+"vist": "2026-12-25",
 "primer": "2026-12-22",
 "_font_nom": "TED"
 },
@@ -1999,7 +2028,7 @@
 ],
 "url": "https://ted.europa.eu/es/notice/-/detail/897199-2026",
 "exp": "897199-2026",
-"vist": "2026-12-24",
+"vist": "2026-12-25",
 "primer": "2026-12-23",
 "_font_nom": "TED"
 },
@@ -2027,7 +2056,7 @@
 "exp": "IT-2027-72",
 "tc": "Subministraments",
 "proc": "Obert",
-"vist": "2026-12-24",
+"vist": "2026-12-25",
 "primer": "2026-12-24",
 "_font_nom": "PSCP"
 },
@@ -2054,7 +2083,7 @@
 ],
 "url": "https://ted.europa.eu/es/notice/-/detail/886623-2026",
 "exp": "886623-2026",
-"vist": "2026-12-24",
+"vist": "2026-12-25",
 "primer": "2026-12-21",
 "_font_nom": "TED"
 },
@@ -2082,7 +2111,7 @@
 ],
 "url": "https://ted.europa.eu/es/notice/-/detail/895177-2026",
 "exp": "895177-2026",
-"vist": "2026-12-24",
+"vist": "2026-12-25",
 "primer": "2026-12-23",
 "_font_nom": "TED"
 },
@@ -2115,7 +2144,7 @@
 ],
 "url": "https://ted.europa.eu/es/notice/-/detail/900549-2026",
 "exp": "900549-2026",
-"vist": "2026-12-24",
+"vist": "2026-12-25",
 "primer": "2026-12-24",
 "_font_nom": "TED"
 },
@@ -2170,7 +2199,7 @@
 ],
 "url": "https://ted.europa.eu/es/notice/-/detail/900640-2026",
 "exp": "900640-2026",
-"vist": "2026-12-24",
+"vist": "2026-12-25",
 "primer": "2026-12-24",
 "_font_nom": "TED"
 },
@@ -2197,7 +2226,7 @@
 ],
 "url": "https://ted.europa.eu/es/notice/-/detail/903053-2026",
 "exp": "903053-2026",
-"vist": "2026-12-24",
+"vist": "2026-12-25",
 "primer": "2026-12-24",
 "_font_nom": "TED"
 },
@@ -2224,7 +2253,7 @@
 ],
 "url": "https://ted.europa.eu/es/notice/-/detail/874366-2026",
 "exp": "874366-2026",
-"vist": "2026-12-24",
+"vist": "2026-12-25",
 "primer": "2026-12-16",
 "_font_nom": "TED"
 },
@@ -2252,7 +2281,7 @@
 "exp": "2026 APC CPUB SER 20",
 "tc": "Serveis",
 "proc": "Obert",
-"vist": "2026-12-24",
+"vist": "2026-12-25",
 "primer": "2026-12-18",
 "_font_nom": "PSCP"
 },
@@ -2279,7 +2308,7 @@
 "exp": "001_26005618",
 "tc": "Serveis",
 "proc": "Obert",
-"vist": "2026-12-24",
+"vist": "2026-12-25",
 "primer": "2026-12-23",
 "_font_nom": "PSCP"
 },
@@ -2303,9 +2332,37 @@
 ],
 "url": "https://ted.europa.eu/es/notice/-/detail/832211-2026",
 "exp": "832211-2026",
-"vist": "2026-12-24",
+"vist": "2026-12-25",
 "primer": "2026-12-13",
 "_font_nom": "TED"
+},
+{
+"id": "pscp-c377b252-61e5-4441-81f1-28f4f1ab5ddc",
+"tip": "Licitació pública",
+"tit": "Redacció i lliurament de l’actualització de divuit (18) Plans municipals de Prevenció d'Incendis forestals (PPI) de municipis de la demarcació de Barcelona",
+"org": "Diputació de Barcelona",
+"amb": "Provincial (Diputació)",
+"tem": [
+"Enginyeria i projectes PCI",
+"Incendis forestals i interfície"
+],
+"dest": [
+"Enginyeries i consultories"
+],
+"imp": 62873.9,
+"pub": "2026-12-23",
+"tanca": "2027-02-01T14:00",
+"font": "PSCP",
+"cpv": [
+"71245000"
+],
+"url": "https://contractaciopublica.cat/ca/detall-publicacio/c377b252-61e5-4441-81f1-28f4f1ab5ddc/300979778",
+"exp": "2026/0011421",
+"tc": "Serveis",
+"proc": "Obert simplificat",
+"vist": "2026-12-25",
+"primer": "2026-12-25",
+"_font_nom": "PSCP"
 },
 {
 "id": "ted-888179-2026",
@@ -2332,7 +2389,7 @@
 ],
 "url": "https://ted.europa.eu/es/notice/-/detail/888179-2026",
 "exp": "888179-2026",
-"vist": "2026-12-24",
+"vist": "2026-12-25",
 "primer": "2026-12-21",
 "_font_nom": "TED"
 },
@@ -2358,7 +2415,7 @@
 ],
 "url": "https://ted.europa.eu/es/notice/-/detail/834540-2026",
 "exp": "834540-2026",
-"vist": "2026-12-24",
+"vist": "2026-12-25",
 "primer": "2026-12-13",
 "_font_nom": "TED"
 },
@@ -2387,7 +2444,7 @@
 ],
 "url": "https://ted.europa.eu/es/notice/-/detail/900166-2026",
 "exp": "900166-2026",
-"vist": "2026-12-24",
+"vist": "2026-12-25",
 "primer": "2026-12-24",
 "_font_nom": "TED"
 },
@@ -2635,7 +2692,7 @@
 ],
 "url": "https://ted.europa.eu/es/notice/-/detail/881050-2026",
 "exp": "881050-2026",
-"vist": "2026-12-24",
+"vist": "2026-12-25",
 "primer": "2026-12-18",
 "_font_nom": "TED"
 },
@@ -2656,7 +2713,7 @@
 "cpv": [],
 "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948287",
 "exp": "948287",
-"vist": "2026-12-24",
+"vist": "2026-12-25",
 "primer": "2026-12-15",
 "_font_nom": "BDNS"
 },
