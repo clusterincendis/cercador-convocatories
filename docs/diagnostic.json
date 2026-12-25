@@ -1,5 +1,5 @@
 {
- "execucio": "2026-12-25T07:47:42+00:00",
+ "execucio": "2026-12-25T11:19:11+00:00",
  "fonts": {
   "PSCP": {
    "rebuts": 2510,
@@ -526,7 +526,7 @@
    ]
   },
   "F&T (programes UE)": {
-   "error": "TimeoutError('The read operation timed out')"
+   "error": "HTTP 504: b'Gateway Timeout'"
   }
  }
 }

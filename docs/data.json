@@ -1,5 +1,5 @@
 {
-"actualitzat": "2026-12-25T07:52+00:00",
+"actualitzat": "2026-12-25T11:22+00:00",
 "fonts": {
 "PSCP": {
 "ok": true,
@@ -33,7 +33,7 @@
 "F&T (programes UE)": {
 "ok": false,
 "n": 0,
-"error": "TimeoutError('The read operation timed out')",
+"error": "HTTP 504: b'Gateway Timeout'",
 "darrera": "2026-12-24"
 }
 },
@@ -1653,6 +1653,30 @@
 "_font_nom": "TED"
 },
 {
+"id": "ted-872333-2026",
+"tip": "Licitació pública",
+"tit": "Suministro de dos bombas nodrizas pesadas (BNP) para el Servicio Provincial de Extinción de Incendios de la Diputación Provincial de Zaragoza.",
+"org": "Presidencia de la Diputación Provincial de Zaragoza",
+"amb": "Estat",
+"pais": "ESP",
+"tem": [],
+"dest": [
+"Fabricants i distribuïdors"
+],
+"imp": null,
+"pub": "2026-12-16",
+"tanca": "2027-01-14",
+"font": "TED",
+"cpv": [
+"34144212"
+],
+"url": "https://ted.europa.eu/es/notice/-/detail/872333-2026",
+"exp": "872333-2026",
+"vist": "2026-12-22",
+"primer": "2026-12-16",
+"_font_nom": "TED"
+},
+{
 "id": "ft-HORIZON-NATURE-2027-02-03",
 "tip": "Projecte col·laboratiu (R+D+i)",
 "tit": "Networking to scale up living labs for nature restoration solutions and to address bottlenecks to implementation",
@@ -1705,30 +1729,6 @@
 "vist": "2026-12-24",
 "primer": "2026-12-13",
 "_font_nom": "F&T (programes UE)"
-},
-{
-"id": "ted-872333-2026",
-"tip": "Licitació pública",
-"tit": "Suministro de dos bombas nodrizas pesadas (BNP) para el Servicio Provincial de Extinción de Incendios de la Diputación Provincial de Zaragoza.",
-"org": "Presidencia de la Diputación Provincial de Zaragoza",
-"amb": "Estat",
-"pais": "ESP",
-"tem": [],
-"dest": [
-"Fabricants i distribuïdors"
-],
-"imp": null,
-"pub": "2026-12-16",
-"tanca": "2027-01-14",
-"font": "TED",
-"cpv": [
-"34144212"
-],
-"url": "https://ted.europa.eu/es/notice/-/detail/872333-2026",
-"exp": "872333-2026",
-"vist": "2026-12-22",
-"primer": "2026-12-16",
-"_font_nom": "TED"
 },
 {
 "id": "ted-851297-2026",
@@ -2697,27 +2697,6 @@
 "_font_nom": "TED"
 },
 {
-"id": "bdns-948287",
-"tip": "Subvenció o ajut",
-"tit": "Ayudas para apoyar a titulares de pólizas contratadas en el marco del sistema de seguros agrarios combinados por los daños producidos- sobre la actividad agraria por los incendios en 2026",
-"org": "ESTADO · MINISTERIO DE AGRICULTURA, PESCA Y ALIMENTACIÓN · SUBSECRETARÍA DE AGRICULTURA, PESCA Y ALIMENTACIÓN",
-"amb": "Estat",
-"tem": [],
-"dest": [
-"Qualsevol empresa o pime"
-],
-"imp": 6000000.0,
-"pub": "2026-12-14",
-"tanca": null,
-"font": "BDNS",
-"cpv": [],
-"url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948287",
-"exp": "948287",
-"vist": "2026-12-25",
-"primer": "2026-12-15",
-"_font_nom": "BDNS"
-},
-{
 "id": "ted-737058-2026",
 "tip": "Licitació pública",
 "tit": "HA_HCT_202674_AC Extincteurs",
@@ -2839,6 +2818,27 @@
 "vist": "2026-12-21",
 "primer": "2026-12-13",
 "_font_nom": "TED"
+},
+{
+"id": "bdns-948287",
+"tip": "Subvenció o ajut",
+"tit": "Ayudas para apoyar a titulares de pólizas contratadas en el marco del sistema de seguros agrarios combinados por los daños producidos- sobre la actividad agraria por los incendios en 2026",
+"org": "ESTADO · MINISTERIO DE AGRICULTURA, PESCA Y ALIMENTACIÓN · SUBSECRETARÍA DE AGRICULTURA, PESCA Y ALIMENTACIÓN",
+"amb": "Estat",
+"tem": [],
+"dest": [
+"Qualsevol empresa o pime"
+],
+"imp": 6000000.0,
+"pub": "2026-12-14",
+"tanca": null,
+"font": "BDNS",
+"cpv": [],
+"url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948287",
+"exp": "948287",
+"vist": "2026-12-25",
+"primer": "2026-12-15",
+"_font_nom": "BDNS"
 }
 ]
 }
