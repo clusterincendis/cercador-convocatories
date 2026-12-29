@@ -525,7 +525,7 @@ def vigent(it):
     return (it.get("pub") or TODAY.isoformat()) >= (TODAY - timedelta(days=60)).isoformat()
 
 
-# El CIDO és complementari: les licitacions ja arriben de la PSCP. Si no respon, no es reintenta ni s'avisa per correu.
+# El CIDO és complementari: les licitacions ja arriben de la PSCP. Si no respon, no es reintenta; només s'avisa per correu al tercer dia laborable seguit (vegeu recollida.yml).
 FONTS = [("PSCP", pscp), ("CIDO contractació", cido_contractes), ("CIDO subvencions", cido_subvencions), ("TED", ted),
          ("BDNS", bdns), ("F&T (programes UE)", funding_tenders)]
 COMPLEMENTARIES = {"CIDO contractació", "CIDO subvencions"}
