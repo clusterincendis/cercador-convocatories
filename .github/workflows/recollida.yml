@@ -23,6 +23,8 @@ jobs:
         with:
           python-version: "3.12"
       - name: Recollir convocatòries
+        env:
+          CIDO_API_KEY: ${{ secrets.CIDO_API_KEY }}
         run: python collector/collect.py ${{ github.event.schedule == '40 10 * * 1-5' && '--reintent' || '' }}
       - name: Desar les dades
         run: |
