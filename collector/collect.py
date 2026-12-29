@@ -5,7 +5,7 @@ Fonts: PSCP (Generalitat: licitacions de tot Catalunya), CIDO (Diputació de Bar
 TED (Unió Europea) i BDNS (Base de Dades Nacional de Subvencions).
 Només fa servir la biblioteca estàndard de Python. Escriu docs/data.json i docs/diagnostic.json.
 """
-import json, re, sys, time, unicodedata, urllib.request, urllib.parse, urllib.error
+import json, os, re, sys, time, unicodedata, urllib.request, urllib.parse, urllib.error
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -165,6 +165,9 @@ def first_text(v, langs=("cat", "spa", "eng", "fra", "por")):
 
 # ---------------------------------------------------------------- CIDO
 CIDO = "https://api.diba.cat/dadesobertes/cido/v1/"
+# Clau d'identificació demanada pel CIDO (29/12/2026). Es desa com a secret de GitHub, mai al codi: el repositori és públic.
+CIDO_CLAU = os.environ.get("CIDO_API_KEY", "").strip()
+CIDO_H = {"API-Key": CIDO_CLAU} if CIDO_CLAU else {}
 
 
 def attrs_list(js):
@@ -175,7 +178,7 @@ def cido_contractes():
     rows, offset = [], 0
     while True:
         url = CIDO + "contractacions?" + urllib.parse.urlencode({"filter[idEstat]": "2,3", "page[limit]": 2000, "page[offset]": offset})
-        js = http(url, tries=1, espera=30)
+        js = http(url, headers=CIDO_H, tries=1, espera=30)
         batch = attrs_list(js)
         rows += batch
         if len(batch) < 2000 or offset > 20000:
@@ -218,7 +221,7 @@ def cido_subvencions():
     rows, offset = [], 0
     while True:
         url = CIDO + "subvencions?" + urllib.parse.urlencode({"filter[idEstat]": "2,3", "page[limit]": 2000, "page[offset]": offset})
-        js = http(url, tries=1, espera=30)
+        js = http(url, headers=CIDO_H, tries=1, espera=30)
         batch = attrs_list(js)
         rows += batch
         if len(batch) < 2000 or offset > 20000:
