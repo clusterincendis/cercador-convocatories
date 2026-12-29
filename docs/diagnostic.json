@@ -1,8 +1,8 @@
 {
- "execucio": "2026-12-29T07:54:40+00:00",
+ "execucio": "2026-12-29T15:40:41+00:00",
  "fonts": {
   "PSCP": {
-   "rebuts": 2456,
+   "rebuts": 2544,
    "mostra": [
     {
      "id_intern": "00740600-0cc1-4450-b0fc-e04b1b9299fb",
@@ -38,7 +38,7 @@
    ]
   },
   "CIDO contractació": {
-   "rebuts": 1364,
+   "rebuts": 1439,
    "mostra": [
     {
      "institucioDesenvolupat": "Diputació de Barcelona - Servei de Teixit Productiu",
@@ -119,7 +119,7 @@
    ]
   },
   "CIDO subvencions": {
-   "rebuts": 1332,
+   "rebuts": 1336,
    "mostra": [
     {
      "institucioDesenvolupat": "Ajuntament de Torroella de Montgrí",
