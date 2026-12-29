@@ -39,13 +39,30 @@ jobs:
         run: |
           python - <<'EOF'
           import json, sys
+          from datetime import date, timedelta
           d = json.load(open("docs/data.json", encoding="utf-8"))
           mal = [k for k, v in d["fonts"].items() if not v.get("ok") and not v.get("complementaria")]
           if mal:
               print("Fonts amb error:", ", ".join(mal))
               sys.exit(1)
+          # fonts complementàries (CIDO): avisa al tercer dia laborable seguit sense resposta i, si continua, cada cinc
+          avui = date.today()
+          def dies_sense(v):
+              if not v.get("darrera"):
+                  return 3
+              dia, n = date.fromisoformat(v["darrera"]), 0
+              while dia < avui:
+                  dia += timedelta(days=1)
+                  n += dia.weekday() < 5
+              return n
+          caigudes = {k: dies_sense(v) for k, v in d["fonts"].items() if not v.get("ok") and v.get("complementaria")}
+          for k, n in caigudes.items():
+              print(f"{k}: {n} dies laborables sense resposta")
+          if any(n >= 3 and (n - 3) % 5 == 0 for n in caigudes.values()):
+              print("AVÍS: una font complementària fa tres dies laborables o més que no respon")
+              sys.exit(1)
           if d["fonts"].get("PSCP", {}).get("n", 0) == 0:
               print("La PSCP no ha aportat cap convocatòria")
               sys.exit(1)
-          print("Totes les fonts han respost correctament")
+          print("Cap font requereix avís")
           EOF
