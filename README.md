@@ -14,8 +14,8 @@ Eina perquè els associats del Clúster de Seguretat Contra Incendis de Cataluny
    - **TED** (Unió Europea): licitacions d'Espanya, Andorra, França i Portugal.
    - **PLACSP** (Plataforma de Contratación del Sector Público): licitacions de l'Estat, les comunitats autònomes i els ens locals de fora de Catalunya. Es llegeix amb `collector/placsp.py`. El servidor és lent (uns 130 KB/s): cada dia només es baixen les novetats, fins a 15 minuts, i el que no hi cap es continua l'endemà. Avisa per correu amb el mateix criteri que el CIDO.
    - **BDNS** (Base de Dades Nacional de Subvencions).
-3. Es queda només amb les convocatòries del sector, segons els codis CPV i les paraules clau de `collector/config.json`, i les classifica per temàtica, destinatari i àmbit.
-   - **Entitats d'inspecció i control (OCA, ECI, EAC):** també hi entren els contractes d'inspecció reglamentària, però només si l'anunci esmenta incendis. A la PSCP, si el títol no ho diu, es consulta el fitxer oficial de l'anunci. Criteris: `inspeccio_control` a `collector/config.json`.
+3. Es queda només amb les convocatòries del sector i les classifica per temàtica, destinatari i àmbit. Compta **què es contracta, no qui ho contracta**: una compra d'un parc de bombers només hi entra si és de material contra incendis. Cada fitxa indica per què hi surt. El criteri és a `collector/criteri.py`; les paraules i els codis CPV, a `collector/config.json`.
+   - **Entitats d'inspecció i control (OCA, ECI, EAC):** també hi entren els contractes d'inspecció reglamentària, però només de l'Estat i si l'anunci esmenta instal·lacions contra incendis. A la PSCP, si el títol no ho diu, es consulta el fitxer oficial de l'anunci. Criteris: `inspeccio_control` a `collector/config.json`.
    - **Serveis coberts:** les 18 especialitats del cercador d'empreses associades del CLÚSIC. També hi entren les licitacions que tenen un lot o una part de contra incendis, encara que el títol no ho digui.
 4. Desa el resultat a `docs/data.json`. La pàgina `docs/index.html` el llegeix i mostra el cercador amb filtres.
 
