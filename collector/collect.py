@@ -143,6 +143,8 @@ def destinataris(text, tip, tipus_contracte=""):
         d.add("Centres formatius")
     if es_control(text):  # aquí el CPV no compta: molts contractes d'enginyeria el porten com a secundari
         d.add(CTRL_NOM)
+        if not re.search(r"manten|reparaci|obra|subministr|suministr", t):
+            d.discard("Instal·ladores i mantenidores")  # «inspecció de les instal·lacions» no és una feina d'instal·ladora
     return sorted(d) or ["Qualsevol empresa o pime"]
 
 
