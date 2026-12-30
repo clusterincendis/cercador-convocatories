@@ -10,7 +10,13 @@
     "45343",
     "45312100",
     "71317100",
-    "34144210"
+    "34144210",
+    "44221220",
+    "31518200",
+    "249512",
+    "39525400",
+    "51700000",
+    "752511"
   ],
   "paraules_clau": [
     "incendi",
@@ -48,18 +54,71 @@
     "fire",
     "franja de protecció",
     "franjas de protección",
-    "franges perimetrals"
+    "franges perimetrals",
+    "dgpeis",
+    "respiració autònoma",
+    "respiración autónoma",
+    "protecció passiva",
+    "protección pasiva",
+    "porta tallafoc",
+    "portes tallafoc",
+    "comporta tallafoc",
+    "comportes tallafoc",
+    "puerta cortafuego",
+    "puertas cortafuego",
+    "compuerta cortafuego",
+    "compuertas cortafuego",
+    "porte coupe-feu",
+    "portes coupe-feu",
+    "porta corta-fogo",
+    "portas corta-fogo",
+    "resistència al foc",
+    "resistencia al fuego",
+    "reacció al foc",
+    "reacción al fuego",
+    "contra el foc",
+    "contra el fuego",
+    "intumescent",
+    "columna seca",
+    "columnes seques",
+    "columnas secas",
+    "aigua nebulitzada",
+    "agua nebulizada",
+    "escumogen",
+    "espumógeno",
+    "exutori",
+    "detecció de fum",
+    "detección de humo",
+    "désenfumage",
+    "enllumenat d'emergència",
+    "alumbrado de emergencia",
+    "llums d'emergència",
+    "luces de emergencia",
+    "senyalització d'emergència",
+    "señalización de emergencia",
+    "senyalització d'evacuació",
+    "señalización de evacuación",
+    "vies d'evacuació",
+    "vías de evacuación",
+    "disseny prestacional",
+    "diseño prestacional"
   ],
   "exclusions": [
-    "assegurança",
-    "seguro de",
     "atenció telefònica",
     "asistencia telefónica",
     "trucades derivades del 112",
     "vestuari d'oficina",
     "ropa de trabajo",
     "vestuario laboral",
-    "vêtements de travail"
+    "vêtements de travail",
+    "mobiliari"
+  ],
+  "exclusions_si_no_incendis": [
+    "assegurança",
+    "seguro de",
+    "seguros de",
+    "póliza",
+    "pòlissa"
   ],
   "tematiques": {
     "Detecció i alarma": [
@@ -99,21 +158,35 @@
       "porta tallafoc",
       "puerta cortafuego",
       "segellat",
-      "sellado"
+      "sellado",
+      "tallafoc",
+      "cortafuego",
+      "coupe-feu",
+      "intumescent",
+      "resistència al foc",
+      "resistencia al fuego",
+      "reacció al foc",
+      "reacción al fuego",
+      "estructures metàl·liques",
+      "estructura metálica"
     ],
     "Control de fums i calor": [
       "fum",
       "humo",
       "smoke",
       "sobrepressi",
-      "sobrepresi"
+      "sobrepresi",
+      "exutori",
+      "désenfumage"
     ],
     "Senyalització i enllumenat d'emergència": [
       "senyalitzac",
       "señalizac",
       "enllumenat d'emergència",
       "alumbrado de emergencia",
-      "evacuaci"
+      "evacuaci",
+      "llums d'emergència",
+      "luces de emergencia"
     ],
     "Manteniment i inspecció (RIPCI)": [
       "manteniment",
@@ -207,9 +280,50 @@
       "vestuario",
       "remolc",
       "protective gear",
-      "firefighter"
+      "firefighter",
+      "dgpeis",
+      "camió",
+      "camions",
+      "camión",
+      "camiones",
+      "autoescala",
+      "motobomba",
+      "veículo",
+      "viatura"
     ],
-    "Internacionalització": []
+    "Internacionalització": [],
+    "Auditoria, certificació i control": [
+      "auditoria",
+      "auditories",
+      "auditorías",
+      "certificaci",
+      "legalitzaci",
+      "legalizaci",
+      "inspecci",
+      "organisme de control",
+      "organismes de control",
+      "organismo de control",
+      "organismos de control",
+      "oca",
+      "eci",
+      "eac"
+    ],
+    "Investigació d'incendis, sinistres i assegurances": [
+      "investigació d'incendi",
+      "investigación de incendio",
+      "perit",
+      "pericial",
+      "sinistr",
+      "siniestr",
+      "forense",
+      "assegurança",
+      "seguro",
+      "seguros"
+    ],
+    "BIM i disseny prestacional": [
+      "bim",
+      "prestacional"
+    ]
   },
   "inspeccio_control": {
     "cpv": [
@@ -330,7 +444,15 @@
       "incendie",
       "incêndio"
     ],
-    "_nota": "De França només es mostren les licitacions d'Occitània (codi NUTS FRJ)."
+    "_nota": "De França només es mostren les licitacions d'Occitània (codi NUTS FRJ).",
+    "titols": [
+      "incendios",
+      "incendis",
+      "incendie",
+      "incêndio",
+      "incêndios",
+      "autoprotección"
+    ]
   },
   "bdns": {
     "cerques": [

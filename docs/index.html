@@ -170,7 +170,7 @@ footer b{color:#fff;font-family:Montserrat;letter-spacing:2px}
 </div></header>
 
 <section class="hero"><div class="wrap">
- <span class="pill">Eina per a associats i entitats col·laboradores</span>
+ <span class="pill">Eina per a associats</span>
  <h1>Cercador de convocatòries</h1>
  <p>Licitacions, subvencions, projectes i altres oportunitats públiques en seguretat contra incendis, d'àmbit local, català, estatal i europeu, reunides en un sol lloc i filtrades pel que fa la teva empresa.</p>
  <form class="sbox" id="sform" role="search">
@@ -235,7 +235,7 @@ footer b{color:#fff;font-family:Montserrat;letter-spacing:2px}
 {
 const TIP=['Licitació pública','Subvenció o ajut','Projecte col·laboratiu (R+D+i)','Compra pública d\'innovació','Consulta preliminar de mercat','Consulta pública normativa','Premi o reconeixement'];
 const AMB=['Local','Provincial (Diputació)','Catalunya','Estat','Unió Europea','Transfronterer'];
-const TEM=['Detecció i alarma','Extinció automàtica','Extintors, BIE i hidrants','Protecció passiva','Control de fums i calor','Senyalització i enllumenat d\'emergència','Manteniment i inspecció (RIPCI)','Enginyeria i projectes PCI','Autoprotecció i emergències','Incendis forestals i interfície','Noves energies (bateries, VE, FV)','Digitalització i innovació','Sostenibilitat i agents extintors','Formació i capacitació','Equipament de bombers i EPI','Internacionalització'];
+const TEM=['Detecció i alarma','Extinció automàtica','Extintors, BIE i hidrants','Protecció passiva','Control de fums i calor','Senyalització i enllumenat d\'emergència','Manteniment i inspecció (RIPCI)','Enginyeria i projectes PCI','Autoprotecció i emergències','Incendis forestals i interfície','Noves energies (bateries, VE, FV)','Digitalització i innovació','Sostenibilitat i agents extintors','Formació i capacitació','Equipament de bombers i EPI','Internacionalització','Auditoria, certificació i control','Investigació d\'incendis, sinistres i assegurances','BIM i disseny prestacional'];
 const DEST=['Instal·ladores i mantenidores','Fabricants i distribuïdors','Enginyeries i consultories','Centres formatius','Entitats d\'inspecció i control (OCA, ECI, EAC)','Qualsevol empresa o pime','Ens locals (oportunitat indirecta)'];
 const EST=['Oberta','Propera','Tancada'];
 const CPV={'35110000':'Equip d\'extinció d\'incendis, salvament i seguretat','35111000':'Equip d\'extinció d\'incendis','35111300':'Extintors','35113400':'Roba de protecció i seguretat','31625200':'Sistemes d\'alarma contra incendis','31625100':'Sistemes de detecció d\'incendis','45312100':'Instal·lació d\'alarmes contra incendis','45343000':'Instal·lació de dispositius de prevenció d\'incendis','45343100':'Treballs d\'ignifugació','44480000':'Equip divers de protecció contra incendis','44482000':'Dispositius de protecció contra incendis','50413200':'Reparació i manteniment d\'instal·lacions contra incendis','71317100':'Consultoria en protecció i control d\'incendis','71630000':'Serveis d\'inspecció i assaig tècnics','71631000':'Serveis d\'inspecció tècnica','71631300':'Inspecció tècnica d\'edificis','71632000':'Serveis d\'assaigs tècnics','71730000':'Serveis d\'inspecció industrial','80550000':'Formació en matèria de seguretat','34144210':'Vehicles d\'extinció d\'incendis'};
@@ -244,7 +244,7 @@ const SRC=[
  ['CIDO','Cercador d\'Informació i Documentació Oficials (Diputació de Barcelona)','https://cido.diba.cat','Local, comarcal i Catalunya','Font complementària: subvencions de les administracions catalanes i licitacions que no són a la PSCP','Automàtica, cada dia'],
  ['TED','Tenders Electronic Daily (Unió Europea)','https://ted.europa.eu','Espanya, Andorra, França, Portugal','Licitacions per sobre dels llindars europeus','Automàtica, cada dia'],
  ['BDNS','Base de Dades Nacional de Subvencions','https://www.infosubvenciones.es','Estat, Catalunya i local','Convocatòries de subvencions de totes les administracions','Automàtica, cada dia'],
- ['PLACSP','Plataforma de Contratación del Sector Público','https://contrataciondelestado.es','Estat','Licitacions estatals per sota dels llindars europeus (les grans ja surten al TED)','No connectada encara'],
+ ['PLACSP','Plataforma de Contratación del Sector Público','https://contrataciondelestado.es','Estat, comunitats autònomes i ens locals','Licitacions obertes de fora de Catalunya, incloses les de les plataformes autonòmiques (les que ja surten al TED no es repeteixen)','Automàtica, cada dia'],
  ['F&T','Funding & Tenders Portal (Comissió Europea)','https://ec.europa.eu/info/funding-tenders/opportunities/portal','Unió Europea','Horizon Europe, LIFE i altres programes: convocatòries relacionades amb incendis, obertes o properes','Automàtica, cada dia'],
  ['ACCIÓ','Agència per la Competitivitat de l\'Empresa','https://www.accio.gencat.cat','Catalunya','Ajuts generals a la innovació, la digitalització i la internacionalització (no específics del sector)','No connectada: consulta-la directament'],
  ['CDTI','Centro para el Desarrollo Tecnológico y la Innovación','https://www.cdti.es','Estat','Finançament d\'R+D+i empresarial (no específic del sector)','No connectada: consulta-la directament']

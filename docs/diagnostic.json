@@ -1,5 +1,5 @@
 {
- "execucio": "2026-12-30T11:59:01+00:00",
+ "execucio": "2026-12-30T13:36:52+00:00",
  "fonts": {
   "PSCP": {
    "rebuts": 2570,
@@ -56,9 +56,154 @@
    "error": "URLError(TimeoutError('timed out'))"
   },
   "TED": {
-   "consulta": "classification-cpv IN (50413200 35111* 35110000 31625* 44480000 44482* 45343* 45312100 71317100 34144210) AND buyer-country IN (ESP AND PRT FRA) AND publication-date>=20261031",
-   "rebuts": 400,
+   "consulta": "(classification-cpv IN (50413200 35111* 35110000 31625* 44480000 44482* 45343* 45312100 71317100 34144210 44221220 31518200 249512* 39525400 51700000 752511*) OR notice-title ~ \"incendios\" OR notice-title ~ \"incendis\" OR notice-title ~ \"incendie\" OR notice-title ~ \"incêndio\" OR notice-title ~ \"incêndios\" OR notice-title ~ \"autoprotección\") AND buyer-country IN (ESP AND PRT FRA) AND publication-date>=20261031",
+   "rebuts": 603,
    "mostra": [
+    {
+     "place-of-performance": [
+      "FRK26",
+      "FRA",
+      "FRK26",
+      "FRA"
+     ],
+     "deadline-receipt-tender-date-lot": [
+      "2026-12-07+01:00"
+     ],
+     "notice-type": "cn-standard",
+     "publication-number": "756704-2026",
+     "classification-cpv": [
+      "50324200",
+      "50324200",
+      "50324200",
+      "50324200"
+     ],
+     "estimated-value-lot": [
+      "100000"
+     ],
+     "publication-date": "2026-11-02+01:00",
+     "buyer-name": {
+      "fra": [
+       "Ville de Lyon",
+       "Ville de Lyon (coordonnateur du groupement de commandes) et CCAS de Lyon"
+      ]
+     },
+     "links": {
+      "xml": {
+       "MUL": "https://ted.europa.eu/en/notice/756704-2026/xml"
+      },
+      "pdf": {
+       "BUL": "https://ted.europa.eu/bg/notice/756704-2026/pdf",
+       "SPA": "https://ted.europa.eu/es/notice/756704-2026/pdf",
+       "CES": "https://ted.europa.eu/cs/notice/756704-2026/pdf",
+       "DAN": "https://ted.europa.eu/da/notice/756704-2026/pdf",
+       "DEU": "https://ted.europa.eu/de/notice/756704-2026/pdf",
+       "EST": "https://ted.europa.eu/et/notice/756704-2026/pdf",
+       "ELL": "https://ted.europa.eu/el/notice/756704-2026/pdf",
+       "ENG": "https://ted.europa.eu/en/notice/756704-2026/pdf",
+       "FRA": "https://ted.europa.eu/fr/notice/756704-2026/pdf",
+       "GLE": "https://ted.europa.eu/ga/notice/756704-2026/pdf",
+       "HRV": "https://ted.europa.eu/hr/notice/756704-2026/pdf",
+       "ITA": "https://ted.europa.eu/it/notice/756704-2026/pdf",
+       "LAV": "https://ted.europa.eu/lv/notice/756704-2026/pdf",
+       "LIT": "https://ted.europa.eu/lt/notice/756704-2026/pdf",
+       "HUN": "https://ted.europa.eu/hu/notice/756704-2026/pdf",
+       "MLT": "https://ted.europa.eu/mt/notice/756704-2026/pdf",
+       "NLD": "https://ted.europa.eu/nl/notice/756704-2026/pdf",
+       "POL": "https://ted.europa.eu/pl/notice/756704-2026/pdf",
+       "POR": "https://ted.europa.eu/pt/notice/756704-2026/pdf",
+       "RON": "https://ted.europa.eu/ro/notice/756704-2026/pdf",
+       "SLK": "https://ted.europa.eu/sk/notice/756704-2026/pdf",
+       "SLV": "https://ted.europa.eu/sl/notice/756704-2026/pdf",
+       "FIN": "https://ted.europa.eu/fi/notice/756704-2026/pdf",
+       "SWE": "https://ted.europa.eu/sv/notice/756704-2026/pdf"
+      },
+      "pdfs": {
+       "FRA": "https://ted.europa.eu/fr/notice/756704-2026/pdfs"
+      },
+      "html": {
+       "BUL": "https://ted.europa.eu/bg/notice/-/detail/756704-2026",
+       "SPA": "https://ted.europa.eu/es/notice/-/detail/756704-2026",
+       "CES": "https://ted.europa.eu/cs/notice/-/detail/756704-2026",
+       "DAN": "https://ted.europa.eu/da/notice/-/detail/756704-2026",
+       "DEU": "https://ted.europa.eu/de/notice/-/detail/756704-2026",
+       "EST": "https://ted.europa.eu/et/notice/-/detail/756704-2026",
+       "ELL": "https://ted.europa.eu/el/notice/-/detail/756704-2026",
+       "ENG": "https://ted.europa.eu/en/notice/-/detail/756704-2026",
+       "FRA": "https://ted.europa.eu/fr/notice/-/detail/756704-2026",
+       "GLE": "https://ted.europa.eu/ga/notice/-/detail/756704-2026",
+       "HRV": "https://ted.europa.eu/hr/notice/-/detail/756704-2026",
+       "ITA": "https://ted.europa.eu/it/notice/-/detail/756704-2026",
+       "LAV": "https://ted.europa.eu/lv/notice/-/detail/756704-2026",
+       "LIT": "https://ted.europa.eu/lt/notice/-/detail/756704-2026",
+       "HUN": "https://ted.europa.eu/hu/notice/-/detail/756704-2026",
+       "MLT": "https://ted.europa.eu/mt/notice/-/detail/756704-2026",
+       "NLD": "https://ted.europa.eu/nl/notice/-/detail/756704-2026",
+       "POL": "https://ted.europa.eu/pl/notice/-/detail/756704-2026",
+       "POR": "https://ted.europa.eu/pt/notice/-/detail/756704-2026",
+       "RON": "https://ted.europa.eu/ro/notice/-/detail/756704-2026",
+       "SLK": "https://ted.europa.eu/sk/notice/-/detail/756704-2026",
+       "SLV": "https://ted.europa.eu/sl/notice/-/detail/756704-2026",
+       "FIN": "https://ted.europa.eu/fi/notice/-/detail/756704-2026",
+       "SWE": "https://ted.europa.eu/sv/notice/-/detail/756704-2026"
+      },
+      "htmlDirect": {
+       "BUL": "https://ted.europa.eu/bg/notice/756704-2026/html",
+       "SPA": "https://ted.europa.eu/es/notice/756704-2026/html",
+       "CES": "https://ted.europa.eu/cs/notice/756704-2026/html",
+       "DAN": "https://ted.europa.eu/da/notice/756704-2026/html",
+       "DEU": "https://ted.europa.eu/de/notice/756704-2026/html",
+       "EST": "https://ted.europa.eu/et/notice/756704-2026/html",
+       "ELL": "https://ted.europa.eu/el/notice/756704-2026/html",
+       "ENG": "https://ted.europa.eu/en/notice/756704-2026/html",
+       "FRA": "https://ted.europa.eu/fr/notice/756704-2026/html",
+       "GLE": "https://ted.europa.eu/ga/notice/756704-2026/html",
+       "HRV": "https://ted.europa.eu/hr/notice/756704-2026/html",
+       "ITA": "https://ted.europa.eu/it/notice/756704-2026/html",
+       "LAV": "https://ted.europa.eu/lv/notice/756704-2026/html",
+       "LIT": "https://ted.europa.eu/lt/notice/756704-2026/html",
+       "HUN": "https://ted.europa.eu/hu/notice/756704-2026/html",
+       "MLT": "https://ted.europa.eu/mt/notice/756704-2026/html",
+       "NLD": "https://ted.europa.eu/nl/notice/756704-2026/html",
+       "POL": "https://ted.europa.eu/pl/notice/756704-2026/html",
+       "POR": "https://ted.europa.eu/pt/notice/756704-2026/html",
+       "RON": "https://ted.europa.eu/ro/notice/756704-2026/html",
+       "SLK": "https://ted.europa.eu/sk/notice/756704-2026/html",
+       "SLV": "https://ted.europa.eu/sl/notice/756704-2026/html",
+       "FIN": "https://ted.europa.eu/fi/notice/756704-2026/html",
+       "SWE": "https://ted.europa.eu/sv/notice/756704-2026/html"
+      }
+     },
+     "notice-title": {
+      "hun": "Franciaország – Megelőző karbantartási szolgáltatások – Maintenance des installations de Robinets d'Incendie Armés, surpresseurs et colonnes sèches de la Ville de Lyon et du CCAS de Lyon",
+      "lav": "Francija – Profilaktiskie uzturēšanas pakalpojumi – Maintenance des installations de Robinets d'Incendie Armés, surpresseurs et colonnes sèches de la Ville de Lyon et du CCAS de Lyon",
+      "swe": "Frankrike – Förebyggande underhåll – Maintenance des installations de Robinets d'Incendie Armés, surpresseurs et colonnes sèches de la Ville de Lyon et du CCAS de Lyon",
+      "gle": "An Fhrainc – Preventive maintenance services – Maintenance des installations de Robinets d'Incendie Armés, surpresseurs et colonnes sèches de la Ville de Lyon et du CCAS de Lyon",
+      "ell": "Γαλλία – Υπηρεσίες προληπτικής συντήρησης – Maintenance des installations de Robinets d'Incendie Armés, surpresseurs et colonnes sèches de la Ville de Lyon et du CCAS de Lyon",
+      "spa": "Francia – Servicios de mantenimiento preventivo – Maintenance des installations de Robinets d'Incendie Armés, surpresseurs et colonnes sèches de la Ville de Lyon et du CCAS de Lyon",
+      "est": "Prantsusmaa – Ennetushooldusteenused – Maintenance des installations de Robinets d'Incendie Armés, surpresseurs et colonnes sèches de la Ville de Lyon et du CCAS de Lyon",
+      "nld": "Frankrijk – Diensten voor preventief onderhoud – Maintenance des installations de Robinets d'Incendie Armés, surpresseurs et colonnes sèches de la Ville de Lyon et du CCAS de Lyon",
+      "fin": "Ranska – Ennaltaehkäisevä huolto – Maintenance des installations de Robinets d'Incendie Armés, surpresseurs et colonnes sèches de la Ville de Lyon et du CCAS de Lyon",
+      "pol": "Francja – Zapobiegawcze usługi konserwacyjne – Maintenance des installations de Robinets d'Incendie Armés, surpresseurs et colonnes sèches de la Ville de Lyon et du CCAS de Lyon",
+      "hrv": "Francuska – Usluge preventivnog održavanja – Maintenance des installations de Robinets d'Incendie Armés, surpresseurs et colonnes sèches de la Ville de Lyon et du CCAS de Lyon",
+      "ces": "Francie – Preventivní údržba – Maintenance des installations de Robinets d'Incendie Armés, surpresseurs et colonnes sèches de la Ville de Lyon et du CCAS de Lyon",
+      "dan": "Frankrig – Forebyggende vedligeholdelse – Maintenance des installations de Robinets d'Incendie Armés, surpresseurs et colonnes sèches de la Ville de Lyon et du CCAS de Lyon",
+      "ron": "Franţa – Servicii de întreţinere preventivă – Maintenance des installations de Robinets d'Incendie Armés, surpresseurs et colonnes sèches de la Ville de Lyon et du CCAS de Lyon",
+      "por": "França – Serviços de manutenção preventiva – Maintenance des installations de Robinets d'Incendie Armés, surpresseurs et colonnes sèches de la Ville de Lyon et du CCAS de Lyon",
+      "slk": "Francúzsko – Preventívna údržba – Maintenance des installations de Robinets d'Incendie Armés, surpresseurs et colonnes sèches de la Ville de Lyon et du CCAS de Lyon",
+      "fra": "France – Services de maintenance préventive – Maintenance des installations de Robinets d'Incendie Armés, surpresseurs et colonnes sèches de la Ville de Lyon et du CCAS de Lyon",
+      "mlt": "Franza – Servizzi tal-manutenzjoni preventiva – Maintenance des installations de Robinets d'Incendie Armés, surpresseurs et colonnes sèches de la Ville de Lyon et du CCAS de Lyon",
+      "deu": "Frankreich – Vorbeugende Wartung – Maintenance des installations de Robinets d'Incendie Armés, surpresseurs et colonnes sèches de la Ville de Lyon et du CCAS de Lyon",
+      "lit": "Prancūzija – Profilaktinės priežiūros paslaugos – Maintenance des installations de Robinets d'Incendie Armés, surpresseurs et colonnes sèches de la Ville de Lyon et du CCAS de Lyon",
+      "ita": "Francia – Servizi di manutenzione preventiva – Maintenance des installations de Robinets d'Incendie Armés, surpresseurs et colonnes sèches de la Ville de Lyon et du CCAS de Lyon",
+      "bul": "Фpaнция – Услуги по профилактично поддържане на персонални компютри – Maintenance des installations de Robinets d'Incendie Armés, surpresseurs et colonnes sèches de la Ville de Lyon et du CCAS de Lyon",
+      "slv": "Francija – Storitve preventivnega vzdrževanja – Maintenance des installations de Robinets d'Incendie Armés, surpresseurs et colonnes sèches de la Ville de Lyon et du CCAS de Lyon",
+      "eng": "France – Preventive maintenance services – Maintenance des installations de Robinets d'Incendie Armés, surpresseurs et colonnes sèches de la Ville de Lyon et du CCAS de Lyon"
+     },
+     "buyer-country": [
+      "FRA",
+      "FRA"
+     ]
+    },
     {
      "place-of-performance": [
       "FRJ24",
@@ -279,151 +424,10 @@
      "buyer-country": [
       "FRA"
      ]
-    },
-    {
-     "place-of-performance": [
-      "FRE12",
-      "FRA",
-      "FRE12",
-      "FRE12",
-      "FRA",
-      "FRA"
-     ],
-     "notice-type": "can-standard",
-     "publication-number": "757671-2026",
-     "classification-cpv": [
-      "45454100",
-      "45454100",
-      "45454100",
-      "45454100",
-      "45421000",
-      "45312100"
-     ],
-     "publication-date": "2026-11-02+01:00",
-     "buyer-name": {
-      "fra": [
-       "Ville Liévin"
-      ]
-     },
-     "links": {
-      "xml": {
-       "MUL": "https://ted.europa.eu/en/notice/757671-2026/xml"
-      },
-      "pdf": {
-       "BUL": "https://ted.europa.eu/bg/notice/757671-2026/pdf",
-       "SPA": "https://ted.europa.eu/es/notice/757671-2026/pdf",
-       "CES": "https://ted.europa.eu/cs/notice/757671-2026/pdf",
-       "DAN": "https://ted.europa.eu/da/notice/757671-2026/pdf",
-       "DEU": "https://ted.europa.eu/de/notice/757671-2026/pdf",
-       "EST": "https://ted.europa.eu/et/notice/757671-2026/pdf",
-       "ELL": "https://ted.europa.eu/el/notice/757671-2026/pdf",
-       "ENG": "https://ted.europa.eu/en/notice/757671-2026/pdf",
-       "FRA": "https://ted.europa.eu/fr/notice/757671-2026/pdf",
-       "GLE": "https://ted.europa.eu/ga/notice/757671-2026/pdf",
-       "HRV": "https://ted.europa.eu/hr/notice/757671-2026/pdf",
-       "ITA": "https://ted.europa.eu/it/notice/757671-2026/pdf",
-       "LAV": "https://ted.europa.eu/lv/notice/757671-2026/pdf",
-       "LIT": "https://ted.europa.eu/lt/notice/757671-2026/pdf",
-       "HUN": "https://ted.europa.eu/hu/notice/757671-2026/pdf",
-       "MLT": "https://ted.europa.eu/mt/notice/757671-2026/pdf",
-       "NLD": "https://ted.europa.eu/nl/notice/757671-2026/pdf",
-       "POL": "https://ted.europa.eu/pl/notice/757671-2026/pdf",
-       "POR": "https://ted.europa.eu/pt/notice/757671-2026/pdf",
-       "RON": "https://ted.europa.eu/ro/notice/757671-2026/pdf",
-       "SLK": "https://ted.europa.eu/sk/notice/757671-2026/pdf",
-       "SLV": "https://ted.europa.eu/sl/notice/757671-2026/pdf",
-       "FIN": "https://ted.europa.eu/fi/notice/757671-2026/pdf",
-       "SWE": "https://ted.europa.eu/sv/notice/757671-2026/pdf"
-      },
-      "pdfs": {
-       "FRA": "https://ted.europa.eu/fr/notice/757671-2026/pdfs"
-      },
-      "html": {
-       "BUL": "https://ted.europa.eu/bg/notice/-/detail/757671-2026",
-       "SPA": "https://ted.europa.eu/es/notice/-/detail/757671-2026",
-       "CES": "https://ted.europa.eu/cs/notice/-/detail/757671-2026",
-       "DAN": "https://ted.europa.eu/da/notice/-/detail/757671-2026",
-       "DEU": "https://ted.europa.eu/de/notice/-/detail/757671-2026",
-       "EST": "https://ted.europa.eu/et/notice/-/detail/757671-2026",
-       "ELL": "https://ted.europa.eu/el/notice/-/detail/757671-2026",
-       "ENG": "https://ted.europa.eu/en/notice/-/detail/757671-2026",
-       "FRA": "https://ted.europa.eu/fr/notice/-/detail/757671-2026",
-       "GLE": "https://ted.europa.eu/ga/notice/-/detail/757671-2026",
-       "HRV": "https://ted.europa.eu/hr/notice/-/detail/757671-2026",
-       "ITA": "https://ted.europa.eu/it/notice/-/detail/757671-2026",
-       "LAV": "https://ted.europa.eu/lv/notice/-/detail/757671-2026",
-       "LIT": "https://ted.europa.eu/lt/notice/-/detail/757671-2026",
-       "HUN": "https://ted.europa.eu/hu/notice/-/detail/757671-2026",
-       "MLT": "https://ted.europa.eu/mt/notice/-/detail/757671-2026",
-       "NLD": "https://ted.europa.eu/nl/notice/-/detail/757671-2026",
-       "POL": "https://ted.europa.eu/pl/notice/-/detail/757671-2026",
-       "POR": "https://ted.europa.eu/pt/notice/-/detail/757671-2026",
-       "RON": "https://ted.europa.eu/ro/notice/-/detail/757671-2026",
-       "SLK": "https://ted.europa.eu/sk/notice/-/detail/757671-2026",
-       "SLV": "https://ted.europa.eu/sl/notice/-/detail/757671-2026",
-       "FIN": "https://ted.europa.eu/fi/notice/-/detail/757671-2026",
-       "SWE": "https://ted.europa.eu/sv/notice/-/detail/757671-2026"
-      },
-      "htmlDirect": {
-       "BUL": "https://ted.europa.eu/bg/notice/757671-2026/html",
-       "SPA": "https://ted.europa.eu/es/notice/757671-2026/html",
-       "CES": "https://ted.europa.eu/cs/notice/757671-2026/html",
-       "DAN": "https://ted.europa.eu/da/notice/757671-2026/html",
-       "DEU": "https://ted.europa.eu/de/notice/757671-2026/html",
-       "EST": "https://ted.europa.eu/et/notice/757671-2026/html",
-       "ELL": "https://ted.europa.eu/el/notice/757671-2026/html",
-       "ENG": "https://ted.europa.eu/en/notice/757671-2026/html",
-       "FRA": "https://ted.europa.eu/fr/notice/757671-2026/html",
-       "GLE": "https://ted.europa.eu/ga/notice/757671-2026/html",
-       "HRV": "https://ted.europa.eu/hr/notice/757671-2026/html",
-       "ITA": "https://ted.europa.eu/it/notice/757671-2026/html",
-       "LAV": "https://ted.europa.eu/lv/notice/757671-2026/html",
-       "LIT": "https://ted.europa.eu/lt/notice/757671-2026/html",
-       "HUN": "https://ted.europa.eu/hu/notice/757671-2026/html",
-       "MLT": "https://ted.europa.eu/mt/notice/757671-2026/html",
-       "NLD": "https://ted.europa.eu/nl/notice/757671-2026/html",
-       "POL": "https://ted.europa.eu/pl/notice/757671-2026/html",
-       "POR": "https://ted.europa.eu/pt/notice/757671-2026/html",
-       "RON": "https://ted.europa.eu/ro/notice/757671-2026/html",
-       "SLK": "https://ted.europa.eu/sk/notice/757671-2026/html",
-       "SLV": "https://ted.europa.eu/sl/notice/757671-2026/html",
-       "FIN": "https://ted.europa.eu/fi/notice/757671-2026/html",
-       "SWE": "https://ted.europa.eu/sv/notice/757671-2026/html"
-      }
-     },
-     "notice-title": {
-      "hun": "Franciaország – Helyreállítás – Travaux d'entretien et de réparation du patrimoine bâti. Groupement de commande entre la Ville de LIEVIN (coordonnateur du groupement) et le C.C.A.S. de LIEVIN. Lots 6 et 9 déclarés infructueux du marché 2026A006",
-      "lav": "Francija – Atjaunošanas pakalpojumi – Travaux d'entretien et de réparation du patrimoine bâti. Groupement de commande entre la Ville de LIEVIN (coordonnateur du groupement) et le C.C.A.S. de LIEVIN. Lots 6 et 9 déclarés infructueux du marché 2026A006",
-      "swe": "Frankrike – Restaureringsarbeten – Travaux d'entretien et de réparation du patrimoine bâti. Groupement de commande entre la Ville de LIEVIN (coordonnateur du groupement) et le C.C.A.S. de LIEVIN. Lots 6 et 9 déclarés infructueux du marché 2026A006",
-      "gle": "An Fhrainc – Restoration work – Travaux d'entretien et de réparation du patrimoine bâti. Groupement de commande entre la Ville de LIEVIN (coordonnateur du groupement) et le C.C.A.S. de LIEVIN. Lots 6 et 9 déclarés infructueux du marché 2026A006",
-      "ell": "Γαλλία – Εργασίες ανακαίνισης – Travaux d'entretien et de réparation du patrimoine bâti. Groupement de commande entre la Ville de LIEVIN (coordonnateur du groupement) et le C.C.A.S. de LIEVIN. Lots 6 et 9 déclarés infructueux du marché 2026A006",
-      "spa": "Francia – Trabajos de restauración – Travaux d'entretien et de réparation du patrimoine bâti. Groupement de commande entre la Ville de LIEVIN (coordonnateur du groupement) et le C.C.A.S. de LIEVIN. Lots 6 et 9 déclarés infructueux du marché 2026A006",
-      "est": "Prantsusmaa – Restaureerimistööd – Travaux d'entretien et de réparation du patrimoine bâti. Groupement de commande entre la Ville de LIEVIN (coordonnateur du groupement) et le C.C.A.S. de LIEVIN. Lots 6 et 9 déclarés infructueux du marché 2026A006",
-      "nld": "Frankrijk – Restauratiewerkzaamheden – Travaux d'entretien et de réparation du patrimoine bâti. Groupement de commande entre la Ville de LIEVIN (coordonnateur du groupement) et le C.C.A.S. de LIEVIN. Lots 6 et 9 déclarés infructueux du marché 2026A006",
-      "fin": "Ranska – Entisöintityöt – Travaux d'entretien et de réparation du patrimoine bâti. Groupement de commande entre la Ville de LIEVIN (coordonnateur du groupement) et le C.C.A.S. de LIEVIN. Lots 6 et 9 déclarés infructueux du marché 2026A006",
-      "pol": "Francja – Odnawianie – Travaux d'entretien et de réparation du patrimoine bâti. Groupement de commande entre la Ville de LIEVIN (coordonnateur du groupement) et le C.C.A.S. de LIEVIN. Lots 6 et 9 déclarés infructueux du marché 2026A006",
-      "hrv": "Francuska – Radovi na obnovi – Travaux d'entretien et de réparation du patrimoine bâti. Groupement de commande entre la Ville de LIEVIN (coordonnateur du groupement) et le C.C.A.S. de LIEVIN. Lots 6 et 9 déclarés infructueux du marché 2026A006",
-      "ces": "Francie – Rekonstrukce budov – Travaux d'entretien et de réparation du patrimoine bâti. Groupement de commande entre la Ville de LIEVIN (coordonnateur du groupement) et le C.C.A.S. de LIEVIN. Lots 6 et 9 déclarés infructueux du marché 2026A006",
-      "dan": "Frankrig – Restaurering – Travaux d'entretien et de réparation du patrimoine bâti. Groupement de commande entre la Ville de LIEVIN (coordonnateur du groupement) et le C.C.A.S. de LIEVIN. Lots 6 et 9 déclarés infructueux du marché 2026A006",
-      "ron": "Franţa – Lucrări de restaurare – Travaux d'entretien et de réparation du patrimoine bâti. Groupement de commande entre la Ville de LIEVIN (coordonnateur du groupement) et le C.C.A.S. de LIEVIN. Lots 6 et 9 déclarés infructueux du marché 2026A006",
-      "por": "França – Obras de restauro – Travaux d'entretien et de réparation du patrimoine bâti. Groupement de commande entre la Ville de LIEVIN (coordonnateur du groupement) et le C.C.A.S. de LIEVIN. Lots 6 et 9 déclarés infructueux du marché 2026A006",
-      "slk": "Francúzsko – Reštaurovanie – Travaux d'entretien et de réparation du patrimoine bâti. Groupement de commande entre la Ville de LIEVIN (coordonnateur du groupement) et le C.C.A.S. de LIEVIN. Lots 6 et 9 déclarés infructueux du marché 2026A006",
-      "fra": "France – Travaux de réfection – Travaux d'entretien et de réparation du patrimoine bâti. Groupement de commande entre la Ville de LIEVIN (coordonnateur du groupement) et le C.C.A.S. de LIEVIN. Lots 6 et 9 déclarés infructueux du marché 2026A006",
-      "mlt": "Franza – Xogħol ta’ restawr – Travaux d'entretien et de réparation du patrimoine bâti. Groupement de commande entre la Ville de LIEVIN (coordonnateur du groupement) et le C.C.A.S. de LIEVIN. Lots 6 et 9 déclarés infructueux du marché 2026A006",
-      "deu": "Frankreich – Mit Instandsetzungsarbeiten verbundene Arbeiten – Travaux d'entretien et de réparation du patrimoine bâti. Groupement de commande entre la Ville de LIEVIN (coordonnateur du groupement) et le C.C.A.S. de LIEVIN. Lots 6 et 9 déclarés infructueux du marché 2026A006",
-      "lit": "Prancūzija – Restauravimo darbai – Travaux d'entretien et de réparation du patrimoine bâti. Groupement de commande entre la Ville de LIEVIN (coordonnateur du groupement) et le C.C.A.S. de LIEVIN. Lots 6 et 9 déclarés infructueux du marché 2026A006",
-      "ita": "Francia – Lavori di restauro – Travaux d'entretien et de réparation du patrimoine bâti. Groupement de commande entre la Ville de LIEVIN (coordonnateur du groupement) et le C.C.A.S. de LIEVIN. Lots 6 et 9 déclarés infructueux du marché 2026A006",
-      "bul": "Фpaнция – Строителни работи по реставрация – Travaux d'entretien et de réparation du patrimoine bâti. Groupement de commande entre la Ville de LIEVIN (coordonnateur du groupement) et le C.C.A.S. de LIEVIN. Lots 6 et 9 déclarés infructueux du marché 2026A006",
-      "slv": "Francija – Restavratorska dela – Travaux d'entretien et de réparation du patrimoine bâti. Groupement de commande entre la Ville de LIEVIN (coordonnateur du groupement) et le C.C.A.S. de LIEVIN. Lots 6 et 9 déclarés infructueux du marché 2026A006",
-      "eng": "France – Restoration work – Travaux d'entretien et de réparation du patrimoine bâti. Groupement de commande entre la Ville de LIEVIN (coordonnateur du groupement) et le C.C.A.S. de LIEVIN. Lots 6 et 9 déclarés infructueux du marché 2026A006"
-     },
-     "buyer-country": [
-      "FRA"
-     ]
     }
    ],
    "consulta_control": "(classification-cpv IN (71630000 71631* 71632* 71730000) OR FT ~ \"organismo de control\" OR FT ~ \"organisme de control\" OR FT ~ \"inspecciones reglamentarias\" OR FT ~ \"inspeccions reglamentàries\" OR FT ~ \"inspecciones periódicas\" OR FT ~ \"vérifications périodiques\") AND (FT ~ \"incendios\" OR FT ~ \"incendis\" OR FT ~ \"incendie\" OR FT ~ \"incêndio\") AND buyer-country IN (ESP AND PRT FRA) AND publication-date>=20261031",
-   "rebuts_control": 22
+   "rebuts_control": 16
   },
   "BDNS": {
    "rebuts": 34,
@@ -439,79 +443,6 @@
      "nivel2": "MINISTERIO DE AGRICULTURA, PESCA Y ALIMENTACIÓN",
      "nivel3": "SUBSECRETARÍA DE AGRICULTURA, PESCA Y ALIMENTACIÓN",
      "codigoInvente": null
-    },
-    {
-     "detall": {
-      "id": 1149848,
-      "organo": {
-       "nivel1": "ESTADO",
-       "nivel2": "MINISTERIO DE AGRICULTURA, PESCA Y ALIMENTACIÓN",
-       "nivel3": "SUBSECRETARÍA DE AGRICULTURA, PESCA Y ALIMENTACIÓN"
-      },
-      "sedeElectronica": null,
-      "codigoBDNS": "948287",
-      "fechaRecepcion": "2026-12-14",
-      "instrumentos": [
-       {
-        "descripcion": "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN "
-       }
-      ],
-      "tipoConvocatoria": "Concesión directa - instrumental",
-      "presupuestoTotal": 6000000,
-      "mrr": false,
-      "descripcion": "Ayudas para apoyar a titulares de pólizas contratadas en el marco del sistema de seguros agrarios combinados por los daños producidos- sobre la actividad agraria por los incendios en 2026",
-      "descripcionLeng": null,
-      "tiposBeneficiarios": [
-       {
-        "descripcion": "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
-       }
-      ],
-      "sectores": [
-       {
-        "descripcion": "AGRICULTURA, GANADERÍA, SILVICULTURA Y PESCA",
-        "codigo": "A"
-       }
-      ],
-      "regiones": [
-       {
-        "descripcion": "ES - ESPAÑA "
-       }
-      ],
-      "descripcionFinalidad": "Agricultura, Pesca y Alimentación",
-      "descripcionBasesReguladoras": "Ayudas para apoyar a titulares de pólizas contratadas en el marco del sistema de seguros agrarios combinados por los daños producidos- sobre la actividad agraria por los incendios en 2026",
-      "urlBasesReguladoras": "https://www.boe.es/eli/es/rd/2026/10/21/849",
-      "sePublicaDiarioOficial": false,
-      "abierto": false,
-      "fechaInicioSolicitud": null,
-      "fechaFinSolicitud": null,
-      "textInicio": "Establecido en RD 649/2026",
-      "textFin": "Establecido en RD 649/2026",
-      "ayudaEstado": null,
-      "urlAyudaEstado": null,
-      "fondos": [],
-      "reglamento": {
-       "descripcion": "REG (UE) 1408/2013 de minimis, Agrícola",
-       "orden": null
-      },
-      "objetivos": [],
-      "sectoresProductos": [
-       {
-        "descripcion": "Todos"
-       }
-      ],
-      "documentos": [
-       {
-        "id": 1575332,
-        "descripcion": "Documento de la convocatoria en español",
-        "nombreFic": "RD 849.2026. BOE-A-2026-21948.pdf",
-        "long": 331961,
-        "datMod": "2026-12-14",
-        "datPublicacion": "2026-12-14"
-       }
-      ],
-      "anuncios": [],
-      "advertencia": "La reutilización de los datos del Sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas está sujeta a una serie de restricciones y consideraciones legales. Consulte el aviso legal en https://www.infosubvenciones.es/bdnstrans/GE/es/avisolegal.Además, el usuario debe ser consciente que la información presentada es de naturaleza dinámica, y que los datos pueden ser sometidos a correcciones, inserciones, modificaciones y eliminaciones en momentos posteriores a su extracción. Accesos al API del sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas. La Administración Presupuestaria, para salvaguardar la protección del acceso libre e irrestricto de los ciudadanos a este Portal y a su información podrá adoptar medidas restrictivas de acceso al API ante situaciones de manifiesto abuso del servicio, riesgos de seguridad, o uso fraudulento de la información descargada, de acuerdo con las buenas prácticas de gestión de datos abiertos (https://datos.gob.es/es/blog/limitaciones-la-consulta-de-una-api) establecidas por el Ministerio para la Transformación Digital y de la Función Pública."
-     }
     },
     {
      "detall": {
@@ -584,6 +515,83 @@
       "anuncios": [],
       "advertencia": "La reutilización de los datos del Sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas está sujeta a una serie de restricciones y consideraciones legales. Consulte el aviso legal en https://www.infosubvenciones.es/bdnstrans/GE/es/avisolegal.Además, el usuario debe ser consciente que la información presentada es de naturaleza dinámica, y que los datos pueden ser sometidos a correcciones, inserciones, modificaciones y eliminaciones en momentos posteriores a su extracción. Accesos al API del sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas. La Administración Presupuestaria, para salvaguardar la protección del acceso libre e irrestricto de los ciudadanos a este Portal y a su información podrá adoptar medidas restrictivas de acceso al API ante situaciones de manifiesto abuso del servicio, riesgos de seguridad, o uso fraudulento de la información descargada, de acuerdo con las buenas prácticas de gestión de datos abiertos (https://datos.gob.es/es/blog/limitaciones-la-consulta-de-una-api) establecidas por el Ministerio para la Transformación Digital y de la Función Pública."
      }
+    },
+    {
+     "detall": {
+      "id": 1129966,
+      "organo": {
+       "nivel1": "AUTONOMICA",
+       "nivel2": "CASTILLA-LA MANCHA",
+       "nivel3": "VICECONSEJERÍA DE MEDIO AMBIENTE"
+      },
+      "sedeElectronica": "www.jccm.es",
+      "codigoBDNS": "928405",
+      "fechaRecepcion": "2026-09-09",
+      "instrumentos": [
+       {
+        "descripcion": "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN "
+       }
+      ],
+      "tipoConvocatoria": "Concurrencia competitiva - canónica",
+      "presupuestoTotal": 360000,
+      "mrr": false,
+      "descripcion": "Resolución de la Viceconsejería de Medio Ambiente, por la que se realiza la convocatoria para el año 2026 de las ayudas para el mantenimiento de la Red de Áreas de Defensa (RAD) contra incendios                \nforestales mediante pastoreo controlado en C",
+      "descripcionLeng": null,
+      "tiposBeneficiarios": [
+       {
+        "descripcion": "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+       }
+      ],
+      "sectores": [
+       {
+        "descripcion": "Silvicultura y explotación forestal",
+        "codigo": "02"
+       }
+      ],
+      "regiones": [
+       {
+        "descripcion": "ES42 - CASTILLA LA MANCHA"
+       }
+      ],
+      "descripcionFinalidad": "Agricultura, Pesca y Alimentación",
+      "descripcionBasesReguladoras": "Orden 145/2024, de 16 de agosto, de la Consejería de Desarrollo Sostenible,por la que se establecen  las Bases reguladoras para la concesión de ayudas para el mantenimiento de la RAD contra incendios forestales mediante pastoreo controlado en CLM",
+      "urlBasesReguladoras": "https://docm.jccm.es/docm/descargarArchivo.do?ruta=2024/09/06/pdf/2024_7009.pdf&tipo=rutaDocm",
+      "sePublicaDiarioOficial": true,
+      "abierto": false,
+      "fechaInicioSolicitud": "2026-09-15",
+      "fechaFinSolicitud": "2026-10-14",
+      "textInicio": "Desde el día siguiente al de la publicación de resolución en DOCM",
+      "textFin": "un mes a contar desde el día siguiente al de la publicación en el DOCM",
+      "ayudaEstado": "SA.116000",
+      "urlAyudaEstado": "https://competition-cases.ec.europa.eu/cases/SA.116000",
+      "fondos": [
+       {
+        "descripcion": "FEADER - FONDO EUROPEO AGRÍCOLA DE DESARROLLO RURAL "
+       }
+      ],
+      "reglamento": {
+       "descripcion": "PRODUCCIÓN AGRÍCOLA PRIMARIA - REG (UE) 2022/2472, de 14 DE DICIEMBRE, de exención de notificación (vigente desde 01-01-2023)",
+       "orden": null
+      },
+      "objetivos": [
+       {
+        "descripcion": "ART. 43 AYUDAS DESTINADAS A LA PREVENCIÓN Y REPARACIÓN DE DAÑOS EN LOS BOSQUES"
+       }
+      ],
+      "sectoresProductos": [],
+      "documentos": [
+       {
+        "id": 1521433,
+        "descripcion": "Texto en castellano de la convocatoria",
+        "nombreFic": "01.CONVOCATORIA 2026_AYUDAS PASTOREO PREVENTIVO 6881.2_142507.PDF",
+        "long": 550559,
+        "datMod": "2026-09-15",
+        "datPublicacion": "2026-09-15"
+       }
+      ],
+      "anuncios": [],
+      "advertencia": "La reutilización de los datos del Sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas está sujeta a una serie de restricciones y consideraciones legales. Consulte el aviso legal en https://www.infosubvenciones.es/bdnstrans/GE/es/avisolegal.Además, el usuario debe ser consciente que la información presentada es de naturaleza dinámica, y que los datos pueden ser sometidos a correcciones, inserciones, modificaciones y eliminaciones en momentos posteriores a su extracción. Accesos al API del sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas. La Administración Presupuestaria, para salvaguardar la protección del acceso libre e irrestricto de los ciudadanos a este Portal y a su información podrá adoptar medidas restrictivas de acceso al API ante situaciones de manifiesto abuso del servicio, riesgos de seguridad, o uso fraudulento de la información descargada, de acuerdo con las buenas prácticas de gestión de datos abiertos (https://datos.gob.es/es/blog/limitaciones-la-consulta-de-una-api) establecidas por el Ministerio para la Transformación Digital y de la Función Pública."
+     }
     }
    ]
   },
@@ -635,6 +643,13 @@
      "callTitle": null
     }
    ]
+  },
+  "PLACSP": {
+   "fitxers": 11,
+   "expedients": 66498,
+   "errors": [],
+   "segons": 1674,
+   "trams_pendents": []
   }
  }
 }
