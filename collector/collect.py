@@ -86,7 +86,31 @@ def tematiques(text):
     return out or ["Manteniment i inspecció (RIPCI)"] if "manten" in t else out
 
 
-def destinataris(text, tip, tipus_contracte=""):
+CTRL = CFG["inspeccio_control"]
+CTRL_NOM = "Entitats d'inspecció i control (OCA, ECI, EAC)"
+CTRL_TEMA = "Manteniment i inspecció (RIPCI)"
+
+
+def es_control(text, cpvs=()):
+    """Contracte propi d'una entitat d'inspecció i control, sigui d'incendis o no."""
+    t = norm(text)
+    return any(hit(norm(k), t) for k in CTRL["expressions"]) or any(c.startswith(p) for c in cpvs for p in CTRL["cpv"])
+
+
+def esmenta_incendis(text):
+    """El text parla d'incendis. No compta el nom d'organismes com la Direcció General de Prevenció, Extinció d'Incendis i Salvaments."""
+    t = norm(text)
+    for f in CTRL["no_compten"]:
+        t = t.replace(norm(f), " ")
+    return any(hit(norm(k), t) for k in CTRL["incendis"])
+
+
+def dest_control(tit):
+    """Destinataris d'un contracte d'inspecció: s'hi afegeix la mantenidora només si el títol també demana manteniment."""
+    return sorted({CTRL_NOM} | ({"Instal·ladores i mantenidores"} if re.search(r"manten|mainten|manuten", norm(tit)) else set()))
+
+
+def destinataris(text, tip, tipus_contracte="", cpvs=()):
     t = norm(text + " " + tipus_contracte)
     d = set()
     if tip == "Subvenció o ajut":
@@ -102,8 +126,8 @@ def destinataris(text, tip, tipus_contracte=""):
         d.add("Enginyeries i consultories")
     if any(k in t for k in ["formaci", "curs", "capacitaci"]):
         d.add("Centres formatius")
-    if any(k in t for k in ["inspecci", "control"]):
-        d.add("Organismes de control")
+    if es_control(text, cpvs):
+        d.add(CTRL_NOM)
     return sorted(d) or ["Qualsevol empresa o pime"]
 
 
@@ -202,7 +226,7 @@ def cido_contractes():
             "org": org,
             "amb": ambit_catala(org),
             "tem": tematiques(tit),
-            "dest": destinataris(tit, "Licitació pública", tc),
+            "dest": destinataris(tit, "Licitació pública", tc, cpvs),
             "imp": money(r.get("importIvaExclos")),
             "pub": iso_date(r.get("dataInici")) or iso_date(r.get("dataPublicacio")),
             "tanca": tanca + ("T" + hora if re.match(r"\d\d:\d\d", hora) else "") if tanca else None,
@@ -260,7 +284,26 @@ def cido_subvencions():
 PSCP = "https://analisi.transparenciacatalunya.cat/resource/ybgg-dgi6.json"
 PSCP_CAMPS = ["id_intern", "codi_expedient", "nom_ambit", "nom_departament_ens", "nom_organ", "denominacio", "codi_cpv",
               "tipus_contracte", "procediment", "data_publicacio_anunci", "termini_presentacio_ofertes",
-              "pressupost_licitacio_sense_1", "enllac_publicacio"]
+              "pressupost_licitacio_sense_1", "enllac_publicacio", "objecte_contracte", "descripcio_lot", "url_json_licitacio"]
+
+
+def pscp_control(tit, r):
+    """Contracte d'inspecció que inclou incendis. Si el títol, l'objecte i els lots no ho diuen, es mira el fitxer oficial de l'anunci."""
+    if any(e in norm(tit) for e in EXC) or not es_control(tit + " " + r["textos"], r["cpvs"]):
+        return False
+    if esmenta_incendis(tit + " " + r["textos"]):
+        return True
+    url = (r.get("url_json_licitacio") or {}).get("url") or ""
+    d = diag["fonts"]["PSCP"].setdefault("inspeccions", {"consultades": 0, "errors": 0})
+    if not url.startswith("https://contractaciopublica.cat/") or d["consultades"] >= 60:
+        return False
+    d["consultades"] += 1
+    try:
+        return esmenta_incendis(json.dumps(http(url, tries=2, espera=20), ensure_ascii=False))
+    except Exception as e:  # si l'anunci no respon, no s'atura la recollida
+        d["errors"] += 1
+        d["error"] = str(e)[:300]
+        return False
 
 
 def pscp():
@@ -271,13 +314,15 @@ def pscp():
     diag["fonts"]["PSCP"] = {"rebuts": len(rows), "mostra": rows[:2]}
     grups = {}
     for r in rows:  # una fila per lot: s'agrupen per expedient
-        g = grups.setdefault(str(r.get("id_intern") or "").split("_")[0] or r.get("codi_expedient"), dict(r, cpvs=[]))
+        g = grups.setdefault(str(r.get("id_intern") or "").split("_")[0] or r.get("codi_expedient"), dict(r, cpvs=[], textos=""))
+        g["textos"] += " " + (r.get("objecte_contracte") or "") + " " + (r.get("descripcio_lot") or "")
         g["cpvs"] += [c for c in cpv_list(r.get("codi_cpv")) if c not in g["cpvs"]]
         g["termini_presentacio_ofertes"] = max(g["termini_presentacio_ofertes"], r["termini_presentacio_ofertes"])
     out = []
     for k, r in grups.items():
         tit = (r.get("denominacio") or "").strip()
-        if not relevant(tit, r["cpvs"]):
+        directa = relevant(tit, r["cpvs"])
+        if not directa and not pscp_control(tit, r):
             continue
         org = r.get("nom_organ") or r.get("nom_departament_ens") or ""
         if "diputacio" in norm(org + " " + (r.get("nom_departament_ens") or "")):
@@ -291,8 +336,8 @@ def pscp():
             "tit": tit,
             "org": org,
             "amb": amb,
-            "tem": tematiques(tit),
-            "dest": destinataris(tit, "Licitació pública", tc),
+            "tem": tematiques(tit) if directa else sorted(set(tematiques(tit)) | {CTRL_TEMA}),
+            "dest": destinataris(tit, "Licitació pública", tc, r["cpvs"]) if directa else dest_control(tit),
             "imp": money(r.get("pressupost_licitacio_sense_1")),
             "pub": iso_date(r.get("data_publicacio_anunci")),
             "tanca": r["termini_presentacio_ofertes"][:16],
@@ -324,17 +369,33 @@ def ted():
     desde = (TODAY - timedelta(days=cfg["dies_enrere"])).strftime("%Y%m%d")
     cpvq = " ".join(c if len(c) == 8 else c + "*" for c in CPV)
     paisos = " ".join(cfg["paisos"])
-    query = f"classification-cpv IN ({cpvq}) AND buyer-country IN ({paisos}) AND publication-date>={desde}"
-    rows, page = [], 1
-    while page <= 10:
-        js = http(TED, {"query": query, "fields": TED_FIELDS, "limit": 100, "page": page,
-                        "scope": "ACTIVE", "paginationMode": "PAGE_NUMBER", "onlyLatestVersions": True})
-        batch = js.get("notices") or js.get("results") or []
-        rows += batch
-        if len(batch) < 100:
-            break
-        page += 1
+    base = f"buyer-country IN ({paisos}) AND publication-date>={desde}"
+    query = f"classification-cpv IN ({cpvq}) AND {base}"
+
+    def cerca(q, camps):
+        rows, page = [], 1
+        while page <= 10:
+            js = http(TED, {"query": q, "fields": camps, "limit": 100, "page": page,
+                            "scope": "ACTIVE", "paginationMode": "PAGE_NUMBER", "onlyLatestVersions": True})
+            batch = js.get("notices") or js.get("results") or []
+            rows += batch
+            if len(batch) < 100:
+                break
+            page += 1
+        return rows
+
+    rows = cerca(query, TED_FIELDS)
     diag["fonts"]["TED"] = {"consulta": query, "rebuts": len(rows), "mostra": rows[:2]}
+    # segona consulta: inspeccions reglamentàries (OCA, ECI, EAC) que esmenten incendis a l'anunci
+    cpvc = " ".join(c if len(c) == 8 else c + "*" for c in CTRL["cpv"])
+    frases = " OR ".join(f'FT ~ "{f}"' for f in cfg["frases_control"])
+    foc = " OR ".join(f'FT ~ "{f}"' for f in cfg["paraules_incendis"])
+    query2 = f"(classification-cpv IN ({cpvc}) OR {frases}) AND ({foc}) AND {base}"
+    vistes = {r.get("publication-number") for r in rows}
+    extra = [dict(r, _control=True) for r in cerca(query2, TED_FIELDS + ["description-lot", "description-proc"])
+             if r.get("publication-number") not in vistes]
+    diag["fonts"]["TED"].update({"consulta_control": query2, "rebuts_control": len(extra)})
+    rows += extra
     out = []
     for r in rows:
         nt = first_text(r.get("notice-type"))
@@ -349,8 +410,13 @@ def ted():
         place = json.dumps(r.get("place-of-performance") or "")
         if pais == "FRA" and not any(reg in place for reg in cfg.get("regions_franca", [])):
             continue
-        if not relevant(tit, cpv_list(r.get("classification-cpv"))):
-            continue
+        cpvs = cpv_list(r.get("classification-cpv"))
+        directa = relevant(tit, cpvs)
+        if not directa:
+            desc = json.dumps([r.get("description-lot"), r.get("description-proc")], ensure_ascii=False)
+            # el CPV sol no n'hi ha prou: el títol o la descripció han de parlar d'inspecció i d'incendis
+            if not (r.get("_control") and es_control(tit + " " + desc) and esmenta_incendis(tit + " " + desc)):
+                continue
         if pais == "ESP":
             amb = "Catalunya" if "ES51" in place else "Estat"
         else:
@@ -363,7 +429,7 @@ def ted():
         val = r.get("estimated-value-lot")
         vals = [money(x) for x in (val if isinstance(val, list) else [val])]
         vals = [v for v in vals if v]
-        temes = tematiques(tit) + ([] if pais == "ESP" else ["Internacionalització"])
+        temes = tematiques(tit) + ([] if directa else [CTRL_TEMA]) + ([] if pais == "ESP" else ["Internacionalització"])
         out.append({
             "id": f"ted-{pn}",
             "tip": "Licitació pública",
@@ -372,7 +438,7 @@ def ted():
             "amb": amb,
             "pais": pais,
             "tem": sorted(set(temes)),
-            "dest": destinataris(tit, "Licitació pública"),
+            "dest": destinataris(tit, "Licitació pública", "", cpvs) if directa else dest_control(tit),
             "imp": sum(vals) if vals else None,
             "pub": iso_date(r.get("publication-date")),
             "tanca": tanca,
