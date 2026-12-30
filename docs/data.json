@@ -1,24 +1,28 @@
 {
-"actualitzat": "2026-12-30T07:48+00:00",
+"actualitzat": "2026-12-30T11:57+00:00",
 "fonts": {
 "PSCP": {
 "ok": true,
-"n": 20,
+"n": 24,
 "darrera": "2026-12-30"
 },
 "CIDO contractació": {
-"ok": true,
-"n": 2,
-"darrera": "2026-12-30"
+"ok": false,
+"n": 0,
+"error": "URLError(TimeoutError('timed out'))",
+"darrera": "2026-12-30",
+"complementaria": true
 },
 "CIDO subvencions": {
-"ok": true,
-"n": 1,
-"darrera": "2026-12-30"
+"ok": false,
+"n": 0,
+"error": "URLError(TimeoutError('timed out'))",
+"darrera": "2026-12-30",
+"complementaria": true
 },
 "TED": {
 "ok": true,
-"n": 50,
+"n": 45,
 "darrera": "2026-12-30"
 },
 "BDNS": {
@@ -998,7 +1002,7 @@
 "amb": "Catalunya",
 "tem": [],
 "dest": [
-"Organismes de control"
+"Qualsevol empresa o pime"
 ],
 "imp": 132231.4,
 "pub": "2026-12-01",
@@ -1074,6 +1078,33 @@
 "vist": "2026-12-30",
 "primer": "2026-12-13",
 "_font_nom": "TED"
+},
+{
+"id": "pscp-72070ad5-2c78-471a-adb7-def153125588",
+"tip": "Licitació pública",
+"tit": "Serveis per a la realització de les inspeccions periòdiques reglamentàries de les instal·lacions de l’Ajuntament de Vilafranca del Penedès per organismes de control degudament acreditats i habilitats.",
+"org": "Ajuntament de Vilafranca del Penedès",
+"amb": "Local",
+"tem": [
+"Manteniment i inspecció (RIPCI)"
+],
+"dest": [
+"Entitats d'inspecció i control (OCA, ECI, EAC)"
+],
+"imp": 60952.3,
+"pub": "2026-12-15",
+"tanca": "2027-01-05T23:59",
+"font": "PSCP",
+"cpv": [
+"71631300"
+],
+"url": "https://contractaciopublica.cat/ca/detall-publicacio/72070ad5-2c78-471a-adb7-def153125588/300966670",
+"exp": "63/2026/1408",
+"tc": "Serveis",
+"proc": "Obert simplificat",
+"vist": "2026-12-30",
+"primer": "2026-12-30",
+"_font_nom": "PSCP"
 },
 {
 "id": "cido-c-22457154",
@@ -1507,6 +1538,34 @@
 "_font_nom": "PSCP"
 },
 {
+"id": "pscp-c4171d7c-4cd5-4bbe-971d-12bced726185",
+"tip": "Licitació pública",
+"tit": "Execució de l’obra d’adequació d’instal·lacions de climatització i protecció contra incendis a Ca l’Oller de Martorell",
+"org": "Ajuntament de Martorell",
+"amb": "Local",
+"tem": [
+"Enginyeria i projectes PCI"
+],
+"dest": [
+"Instal·ladores i mantenidores"
+],
+"imp": 208342.93,
+"pub": "2026-12-29",
+"tanca": "2027-01-12T23:59",
+"font": "PSCP",
+"cpv": [
+"45331000",
+"45200000"
+],
+"url": "https://contractaciopublica.cat/ca/detall-publicacio/c4171d7c-4cd5-4bbe-971d-12bced726185/300984128",
+"exp": "18348/2026",
+"tc": "Obres",
+"proc": "Obert",
+"vist": "2026-12-30",
+"primer": "2026-12-30",
+"_font_nom": "PSCP"
+},
+{
 "id": "ted-859446-2026",
 "tip": "Licitació pública",
 "tit": "Suministro de vehículos con destino al servicio de prevención, extinción de incendios y salvamento (S.P.E.I.S.) del Ayuntamiento de Córdoba.",
@@ -1895,6 +1954,35 @@
 "_font_nom": "PSCP"
 },
 {
+"id": "pscp-575fbf8f-be21-4737-ac7f-6111b1718a3f",
+"tip": "Licitació pública",
+"tit": "Acord marc subjecte a regulació no harmonitzada per al subministrament d’absorbent material ignífug Codi TMB 211665, pels Centres, Departaments i Tallers de Transports de Barcelona S.A., Ferrocarril Metropolità de Barcelona S.A., Projectes i Serveis de Mobilitat S.A.",
+"org": "Transports de Barcelona, SA",
+"amb": "Local",
+"tem": [
+"Protecció passiva",
+"Enginyeria i projectes PCI"
+],
+"dest": [
+"Enginyeries i consultories",
+"Fabricants i distribuïdors"
+],
+"imp": null,
+"pub": "2026-12-29",
+"tanca": "2027-01-15T15:00",
+"font": "PSCP",
+"cpv": [
+"03417100"
+],
+"url": "https://contractaciopublica.cat/ca/detall-publicacio/575fbf8f-be21-4737-ac7f-6111b1718a3f/300984547",
+"exp": "12000786",
+"tc": "Subministraments",
+"proc": "Obert",
+"vist": "2026-12-30",
+"primer": "2026-12-30",
+"_font_nom": "PSCP"
+},
+{
 "id": "ted-884986-2026",
 "tip": "Licitació pública",
 "tit": "Aquisição de uma autoescada para operações de salvamento e combate a incêndios para a Região Autónoma dos Açores",
@@ -1978,6 +2066,36 @@
 "_font_nom": "TED"
 },
 {
+"id": "ted-852025-2026",
+"tip": "Licitació pública",
+"tit": "Prestations de vérifications techniques périodiques réglementaires et contrôle qualité de l'eau",
+"org": "Centre Hospitalier Bagnols sur Cèze",
+"amb": "Unió Europea",
+"pais": "FRA",
+"tem": [
+"Internacionalització",
+"Manteniment i inspecció (RIPCI)"
+],
+"dest": [
+"Entitats d'inspecció i control (OCA, ECI, EAC)"
+],
+"imp": null,
+"pub": "2026-12-08",
+"tanca": "2027-01-18",
+"font": "TED",
+"cpv": [
+"38424000",
+"71315400",
+"71630000",
+"73430000"
+],
+"url": "https://ted.europa.eu/es/notice/-/detail/852025-2026",
+"exp": "852025-2026",
+"vist": "2026-12-30",
+"primer": "2026-12-30",
+"_font_nom": "TED"
+},
+{
 "id": "ted-837597-2026",
 "tip": "Licitació pública",
 "tit": "Servicio de asistencia técnica para el cuidado y mantenimiento biológico de los organismos marinos en las plantas de cultivo de las sedes de Santander, Vigo, Canarias y Murcia del Centro Nacional Instituto Español de Oceanografía de la Agencia Estatal Consejo Superior de Investigaciones Científicas.",
@@ -2033,6 +2151,32 @@
 "proc": "Obert simplificat",
 "vist": "2026-12-30",
 "primer": "2026-12-28",
+"_font_nom": "PSCP"
+},
+{
+"id": "pscp-a8e0996f-4e97-4214-ba84-4d647afcbc88",
+"tip": "Licitació pública",
+"tit": "Licitació de les obres per la remodelació i millora del sistema de climatització i protecció contra incendis del Museu de Badalona.",
+"org": "MUSEU DE BADALONA",
+"amb": "Local",
+"tem": [],
+"dest": [
+"Qualsevol empresa o pime"
+],
+"imp": 576756.47,
+"pub": "2026-12-29",
+"tanca": "2027-01-18T23:59",
+"font": "PSCP",
+"cpv": [
+"45331200",
+"45343000"
+],
+"url": "https://contractaciopublica.cat/ca/detall-publicacio/a8e0996f-4e97-4214-ba84-4d647afcbc88/300984027",
+"exp": "2026/298K/MUSEU",
+"tc": "Obres",
+"proc": "Obert simplificat",
+"vist": "2026-12-30",
+"primer": "2026-12-30",
 "_font_nom": "PSCP"
 },
 {
@@ -2240,8 +2384,7 @@
 "Manteniment i inspecció (RIPCI)"
 ],
 "dest": [
-"Instal·ladores i mantenidores",
-"Organismes de control"
+"Instal·ladores i mantenidores"
 ],
 "imp": null,
 "pub": "2026-12-24",
@@ -2274,6 +2417,7 @@
 ],
 "dest": [
 "Enginyeries i consultories",
+"Entitats d'inspecció i control (OCA, ECI, EAC)",
 "Instal·ladores i mantenidores"
 ],
 "imp": 16000000.0,
