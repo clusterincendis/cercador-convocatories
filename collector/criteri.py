@@ -7,7 +7,7 @@ a cada fitxa, o una cadena buida si no hi ha prou base. Per ordre:
   3. El codi CPV principal és del sector.
   4. Un lot, o l'objecte d'un servei o subministrament, és de contra incendis.
   5. És un manteniment, una reforma o un projecte d'edificis que declara un codi CPV d'instal·lacions contra incendis.
-Els incendis forestals no hi entren, tret dels plans de prevenció, d'autoprotecció o d'emergència.
+Els incendis forestals no hi entren, tampoc els plans municipals de prevenció (PPI).
 Les llistes de paraules i codis són a config.json.
 """
 import json, re, unicodedata
@@ -44,12 +44,13 @@ SIGLES = re.compile(r"\bdgpeis\b|\bspeis\b|s\.p\.e\.i\.s\.?|\bsdis\b|services? d
                     r"(?:direccio\w* general de )?prevencio\w*,? extincio\w* d(?:'|e )incendi\w* [iy] salvament\w*")
 EDIFICI = re.compile(r"manten|mainten|manuten|conserv|reform|adequa|adecua|rehabilit|instal|\bobr[ae]s?\b|millora|mejora|auditor|projecte|proyecto|legalit|legaliz")
 OBRA = re.compile(r"\bobr[ae]s?\b|execuci|ejecuci|remodel|edifica|construcci|urbanit|urbaniz")
-# incendis forestals: fora de l'abast del cercador, excepte la redacció de plans de prevenció, d'autoprotecció o d'emergència
-FORESTAL = re.compile(r"\bfl?orest\w*|\bwildfires?\b|\bfranjas? (?:perimetral|de proteccio)\w*|\bfranges\b|\bhabitat\b|\bsilvicol\w*|\bppp\b|"
+# incendis forestals: fora de l'abast del cercador, també els plans municipals de prevenció (PPI)
+FORESTAL = re.compile(r"\bfl?orest\w*|\bwildfires?\b|\bfranjas? (?:perimetral|de proteccio)\w*|\bfranges\b|\bhabitat\b|\bsilvicol\w*|\bppp\b|\bppi\b|\bplan?e?s? municipal\w* de prevencio\w*|"
                       r"punt\w* d(?:'|e )(?:aigua|agua)|infraestructur\w* de (?:prevencio|defensa)\w* (?:d'|de |contra )(?:los )?incendi")
 INSTALLACIO = re.compile(r"\bpci\b|\bextint(?:or|eur)|\bextincteur|(?<!franja de )(?<!franjas de )(?:proteccio\w*|sistem\w*|instal\S*) contra ?incendi\w*(?! forest)")
-PLA = re.compile(r"\bplan?e?s?\b.{0,60}?(?:prevencio|autoprotec|emergenc|incendi)")
-REDACCIO = re.compile(r"redac|elabora|actualit|actualiz|revisi|implant|assistencia tecnica|asistencia tecnica|^\W*plan?e?s?\b")
+# un pla d'autoprotecció d'un edifici o recinte sí que hi entra, encara que el títol digui «forestal»
+AUTOPROTECCIO = re.compile(r"autoprotec")
+INCENDI_FORESTAL = re.compile(r"(?:incendi|foc|fuego|fogo)\w* fl?orest")
 CATALEG = re.compile(r"sistema dinamic|homologaci|acord marc|acuerdo marco")
 
 
@@ -59,7 +60,7 @@ def sense_organismes(text):
 
 def forestal(text):
     t = norm(text)
-    return bool(FORESTAL.search(t)) and not INSTALLACIO.search(t) and not (PLA.search(t) and REDACCIO.search(t))
+    return bool(FORESTAL.search(t)) and not INSTALLACIO.search(t) and not (AUTOPROTECCIO.search(t) and not INCENDI_FORESTAL.search(t))
 
 
 def exclosa(tit):
