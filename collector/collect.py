@@ -110,7 +110,7 @@ def dest_control(tit):
     return sorted({CTRL_NOM} | ({"Instal·ladores i mantenidores"} if re.search(r"manten|mainten|manuten", norm(tit)) else set()))
 
 
-def destinataris(text, tip, tipus_contracte="", cpvs=()):
+def destinataris(text, tip, tipus_contracte=""):
     t = norm(text + " " + tipus_contracte)
     d = set()
     if tip == "Subvenció o ajut":
@@ -126,7 +126,7 @@ def destinataris(text, tip, tipus_contracte="", cpvs=()):
         d.add("Enginyeries i consultories")
     if any(k in t for k in ["formaci", "curs", "capacitaci"]):
         d.add("Centres formatius")
-    if es_control(text, cpvs):
+    if es_control(text):  # aquí el CPV no compta: molts contractes d'enginyeria el porten com a secundari
         d.add(CTRL_NOM)
     return sorted(d) or ["Qualsevol empresa o pime"]
 
@@ -226,7 +226,7 @@ def cido_contractes():
             "org": org,
             "amb": ambit_catala(org),
             "tem": tematiques(tit),
-            "dest": destinataris(tit, "Licitació pública", tc, cpvs),
+            "dest": destinataris(tit, "Licitació pública", tc),
             "imp": money(r.get("importIvaExclos")),
             "pub": iso_date(r.get("dataInici")) or iso_date(r.get("dataPublicacio")),
             "tanca": tanca + ("T" + hora if re.match(r"\d\d:\d\d", hora) else "") if tanca else None,
@@ -337,7 +337,7 @@ def pscp():
             "org": org,
             "amb": amb,
             "tem": tematiques(tit) if directa else sorted(set(tematiques(tit)) | {CTRL_TEMA}),
-            "dest": destinataris(tit, "Licitació pública", tc, r["cpvs"]) if directa else dest_control(tit),
+            "dest": destinataris(tit, "Licitació pública", tc) if directa else dest_control(tit),
             "imp": money(r.get("pressupost_licitacio_sense_1")),
             "pub": iso_date(r.get("data_publicacio_anunci")),
             "tanca": r["termini_presentacio_ofertes"][:16],
@@ -438,7 +438,7 @@ def ted():
             "amb": amb,
             "pais": pais,
             "tem": sorted(set(temes)),
-            "dest": destinataris(tit, "Licitació pública", "", cpvs) if directa else dest_control(tit),
+            "dest": destinataris(tit, "Licitació pública") if directa else dest_control(tit),
             "imp": sum(vals) if vals else None,
             "pub": iso_date(r.get("publication-date")),
             "tanca": tanca,
