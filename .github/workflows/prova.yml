@@ -16,13 +16,14 @@ jobs:
       - uses: actions/checkout@v4
       - name: Mesura
         run: |
+          set +e
           B=https://contrataciondelsectorpublico.gob.es/sindicacion
           E=https://contrataciondelestado.es/sindicacion
           P=sindicacion_643/licitacionesPerfilesContratanteCompleto3
           F='%{http_code} connecta=%{time_connect} primer_byte=%{time_starttransfer} total=%{time_total} bytes=%{size_download} vel=%{speed_download}\n'
           {
-            echo "== capçaleres atom"; curl -sI -m 40 --compressed "$B/$P.atom"
-            echo "== capçaleres zip"; curl -sI -m 40 "$B/$P""_202612.zip"
+            echo "== capçaleres atom"; curl -s -D - -o /dev/null -r 0-99 -m 40 -H "Accept-Encoding: gzip" "$B/$P.atom"
+            echo "== capçaleres zip"; curl -s -D - -o /dev/null -r 0-99 -m 40 "$B/$P""_202612.zip"
             echo "== atom gzip"; curl -s -m 90 -H "Accept-Encoding: gzip" -o /dev/null -w "$F" "$B/$P.atom"
             echo "== atom altre domini"; curl -sL -m 90 -H "Accept-Encoding: gzip" -o /dev/null -w "$F" "$E/$P.atom"
             echo "== zip rang 1 MB"; curl -s -m 60 -r 0-999999 -o /dev/null -w "$F" "$B/$P""_202612.zip"
