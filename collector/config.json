@@ -44,9 +44,6 @@
     "pla d'emergència",
     "plan de emergencia",
     "fire",
-    "franja de protecció",
-    "franjas de protección",
-    "franges perimetrals",
     "protecció passiva",
     "protección pasiva",
     "porta tallafoc",
@@ -95,7 +92,7 @@
     "suteen aurka",
     "evacuació de fums",
     "evacuación de humos",
-    "wildfire"
+    "plans d'emergència"
   ],
   "exclusions": [
     "atenció telefònica",
@@ -236,17 +233,16 @@
       "preparedness",
       "crisis"
     ],
-    "Incendis forestals i interfície": [
-      "forestal",
-      "franja",
-      "perimetral",
-      "urbanitzac",
-      "urbanizac",
-      "gepif",
-      "adf",
-      "silvícol",
-      "wildfire",
-      "forest"
+    "Plans municipals de prevenció": [
+      "pla municipal",
+      "plans municipals",
+      "plan municipal",
+      "planes municipales",
+      "ppi",
+      "pla de prevenció",
+      "plans de prevenció",
+      "plan de prevención de incendio",
+      "planes de prevención de incendio"
     ],
     "Noves energies (bateries, VE, FV)": [
       "bateri",
@@ -455,8 +451,6 @@
   "funding_tenders": {
     "cerques": [
       "fire",
-      "wildfire",
-      "wildfires",
       "firefighting",
       "firefighters"
     ],
@@ -471,7 +465,6 @@
     "equip_extincio": [
       "autobomba",
       "motobomba",
-      "bomba forestal",
       "bomba nodriza",
       "bombas nodrizas",
       "bomba urbana",
@@ -484,7 +477,6 @@
       "camiones contra incendi",
       "viatura de combate a inc",
       "viaturas de combate a inc",
-      "veículo florestal de combate",
       "veículo tanque tático",
       "equips de respiració",
       "equipos de respiración",

@@ -565,6 +565,12 @@ def multipart(fields):
     return body, f"multipart/form-data; boundary={b}"
 
 
+def es_programa(tit):
+    """El títol d'un programa europeu parla de foc i no és d'incendis forestals."""
+    t = norm(tit)
+    return bool(re.search(r"\bfires?\b|firefight", t)) and not re.search(r"wildfire|forest", t)
+
+
 def funding_tenders():
     cfg = CFG.get("funding_tenders", {})
     cerques = cfg.get("cerques", ["fire", "wildfire", "wildfires", "firefighting", "firefighters"])
@@ -582,7 +588,7 @@ def funding_tenders():
                 continue
             vistos.add(ident)
             tit = (m.get("title") or [res.get("summary") or ""])[0]
-            if any(e in norm(tit) for e in excl) or not re.search(r"\b(wild)?fires?\b|firefight", norm(tit)):
+            if any(e in norm(tit) for e in excl) or not es_programa(tit):
                 continue  # la cerca del portal és a tot el text: només compten les que en parlen al títol
             if len(mostres) < 2:
                 mostres.append({k: m.get(k) for k in ("identifier", "title", "deadlineDate", "startDate", "status", "type", "callTitle")})
@@ -645,8 +651,9 @@ def font_correcta(nom, f):
 
 def valida(it):
     """Torna a aplicar els criteris a una convocatòria ja desada i n'actualitza el motiu."""
+    it["tem"] = [t for t in it.get("tem") or [] if t in TEM]  # temàtiques que ja no existeixen
     if it.get("font") == "F&T":
-        it["motiu"] = "El títol parla de seguretat contra incendis" if re.search(r"\b(wild)?fires?\b|firefight", norm(it["tit"])) else ""
+        it["motiu"] = "El títol parla de seguretat contra incendis" if es_programa(it["tit"]) else ""
     elif not (it.get("motiu") or "").startswith("Inclou: ") or exclosa(it["tit"]):
         it["motiu"] = motiu(it["tit"], it.get("cpv") or [])
     return bool(it["motiu"])

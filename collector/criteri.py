@@ -7,6 +7,7 @@ a cada fitxa, o una cadena buida si no hi ha prou base. Per ordre:
   3. El codi CPV principal és del sector.
   4. Un lot, o l'objecte d'un servei o subministrament, és de contra incendis.
   5. És un manteniment, una reforma o un projecte d'edificis que declara un codi CPV d'instal·lacions contra incendis.
+Els incendis forestals no hi entren, tret dels plans de prevenció, d'autoprotecció o d'emergència.
 Les llistes de paraules i codis són a config.json.
 """
 import json, re, unicodedata
@@ -43,6 +44,12 @@ SIGLES = re.compile(r"\bdgpeis\b|\bspeis\b|s\.p\.e\.i\.s\.?|\bsdis\b|services? d
                     r"(?:direccio\w* general de )?prevencio\w*,? extincio\w* d(?:'|e )incendi\w* [iy] salvament\w*")
 EDIFICI = re.compile(r"manten|mainten|manuten|conserv|reform|adequa|adecua|rehabilit|instal|\bobr[ae]s?\b|millora|mejora|auditor|projecte|proyecto|legalit|legaliz")
 OBRA = re.compile(r"\bobr[ae]s?\b|execuci|ejecuci|remodel|edifica|construcci|urbanit|urbaniz")
+# incendis forestals: fora de l'abast del cercador, excepte la redacció de plans de prevenció, d'autoprotecció o d'emergència
+FORESTAL = re.compile(r"\bfl?orest\w*|\bwildfires?\b|\bfranjas? (?:perimetral|de proteccio)\w*|\bfranges\b|\bhabitat\b|\bsilvicol\w*|\bppp\b|"
+                      r"punt\w* d(?:'|e )(?:aigua|agua)|infraestructur\w* de (?:prevencio|defensa)\w* (?:d'|de |contra )(?:los )?incendi")
+INSTALLACIO = re.compile(r"\bpci\b|\bextint(?:or|eur)|\bextincteur|(?<!franja de )(?<!franjas de )(?:proteccio\w*|sistem\w*|instal\S*) contra ?incendi\w*(?! forest)")
+PLA = re.compile(r"\bplan?e?s?\b.{0,60}?(?:prevencio|autoprotec|emergenc|incendi)")
+REDACCIO = re.compile(r"redac|elabora|actualit|actualiz|revisi|implant|assistencia tecnica|asistencia tecnica|^\W*plan?e?s?\b")
 CATALEG = re.compile(r"sistema dinamic|homologaci|acord marc|acuerdo marco")
 
 
@@ -50,9 +57,14 @@ def sense_organismes(text):
     return SIGLES.sub(" ", ORGANISME.sub(" ", norm(text)))
 
 
+def forestal(text):
+    t = norm(text)
+    return bool(FORESTAL.search(t)) and not INSTALLACIO.search(t) and not (PLA.search(t) and REDACCIO.search(t))
+
+
 def exclosa(tit):
     t = norm(tit)
-    if troba(FORA, t):
+    if troba(FORA, t) or forestal(sense_organismes(tit)):
         return True
     # les assegurances només hi entren si cobreixen incendis
     return bool(troba(FORA_SI_NO, t)) and not re.search(r"(asseguran|segur|polis|poliz)\w*\W+(\w+\W+){0,3}?incendi", sense_organismes(t))
@@ -61,7 +73,7 @@ def exclosa(tit):
 def fragment(textos, llista=LOT):
     """Primer lot o frase que parla de contra incendis, tal com surt a l'anunci."""
     for s in re.split(r"[|;\n\"]|\\n|\. ", str(textos or "")):
-        if troba(llista, sense_organismes(s)):
+        if troba(llista, sense_organismes(s)) and not forestal(s):
             return re.sub(r"^\w[).]\s*", "", re.sub(r"\s+", " ", s).strip(" -,."))[:160]
     return ""
 
