@@ -1,5 +1,5 @@
 {
- "execucio": "2026-12-30T13:36:52+00:00",
+ "execucio": "2026-12-30T14:25:39+00:00",
  "fonts": {
   "PSCP": {
    "rebuts": 2570,
@@ -645,10 +645,10 @@
    ]
   },
   "PLACSP": {
-   "fitxers": 11,
-   "expedients": 66498,
+   "fitxers": 2,
+   "expedients": 665,
    "errors": [],
-   "segons": 1674,
+   "segons": 80,
    "trams_pendents": []
   }
  }
