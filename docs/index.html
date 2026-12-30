@@ -222,7 +222,7 @@ footer b{color:#fff;font-family:Montserrat;letter-spacing:2px}
 <section class="sources"><div class="wrap">
  <span class="pill">Fonts oficials</span>
  <h2 style="margin-top:14px">D'on surten les dades</h2>
- <p>Cada matí feiner, un procés automàtic consulta aquests portals, es queda amb les convocatòries del sector (codis CPV i paraules clau) i les classifica per temàtica i destinatari. Cada fitxa enllaça a l'anunci original, que és el que té validesa jurídica.</p>
+ <p>Cada matí feiner, un procés automàtic consulta aquests portals, es queda només amb les que contracten productes, obres o serveis de seguretat contra incendis i les classifica per temàtica i destinatari. Cada fitxa indica per què hi surt. Cada fitxa enllaça a l'anunci original, que és el que té validesa jurídica.</p>
  <table class="stack"><thead><tr><th>Font</th><th>Àmbit</th><th>Què hi trobaràs</th><th>Connexió / avui</th></tr></thead><tbody id="srcRows"></tbody></table>
 </div></section>
 
@@ -249,6 +249,7 @@ const SRC=[
  ['ACCIÓ','Agència per la Competitivitat de l\'Empresa','https://www.accio.gencat.cat','Catalunya','Ajuts generals a la innovació, la digitalització i la internacionalització (no específics del sector)','No connectada: consulta-la directament'],
  ['CDTI','Centro para el Desarrollo Tecnológico y la Innovación','https://www.cdti.es','Estat','Finançament d\'R+D+i empresarial (no específic del sector)','No connectada: consulta-la directament']
 ];
+const perque=m=>String(m||'').replace(/\b\d{8}\b/,c=>CPV[c]?c+' ('+CPV[c].toLowerCase()+')':c);
 const T0=new Date();T0.setHours(0,0,0,0);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const norm=s=>String(s??'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
@@ -268,7 +269,7 @@ function prep(raw){
  SOURCES=[...new Set(raw.map(x=>x.font))].sort();
  D=raw.map(r=>{const t=pd(r.tanca);const x={id:r.id,tip:Math.max(0,TIP.indexOf(r.tip)),tit:r.tit||'',org:r.org||'',amb:Math.max(0,AMB.indexOf(r.amb)),
   tem:(r.tem||[]).map(z=>TEM.indexOf(z)).filter(i=>i>=0),dest:(r.dest||[]).map(z=>DEST.indexOf(z)).filter(i=>i>=0),
-  imp:typeof r.imp==='number'&&r.imp>0?r.imp:null,pub:pd(r.pub),tancaD:t,tanca:t?days(t):null,font:r.font,cpv:r.cpv||[],url:r.url,exp:r.exp||'',tc:r.tc||'',proc:r.proc||'',nou:r.primer&&days(pd(r.primer))>=-3};
+  imp:typeof r.imp==='number'&&r.imp>0?r.imp:null,pub:pd(r.pub),tancaD:t,tanca:t?days(t):null,font:r.font,cpv:r.cpv||[],url:r.url,exp:r.exp||'',tc:r.tc||'',proc:r.proc||'',motiu:r.motiu||'',nou:r.primer&&days(pd(r.primer))>=-3};
   x.est=x.tanca!=null&&x.tanca<0?2:(r.estat==='Propera'?1:0);
   x.hay=norm([x.tit,x.org,x.font,x.exp,TIP[x.tip],AMB[x.amb],x.tem.map(i=>TEM[i]).join(' '),x.cpv.join(' '),x.cpv.map(c=>CPV[c]||'').join(' ')].join(' '));return x});
  GROUPS=[
@@ -313,7 +314,7 @@ function renderList(){
   return `<article class="card${x.est===2?' closed':''}"><div class="ctop"><span class="pill">${esc(TIP[x.tip])}</span><span class="pill o">${esc(AMB[x.amb])}</span>${st}${x.nou?'<span class="pill i">Nova</span>':''}${x.dest.includes(6)?'<span class="pill y">Oportunitat indirecta</span>':''}</div>
   <h3><button type="button" data-open="${esc(x.id)}">${esc(x.tit)}</button></h3><p class="org">${esc(x.org)} · ${esc(x.font)}</p>
   <div class="meta"><div>Import (sense IVA)<b>${x.imp?eur(x.imp):'No publicat'}</b></div><div>Termini${deadline(x)}</div><div>Tipus<b>${esc(x.tc||TIP[x.tip])}</b></div></div>
-  <div class="tags">${x.tem.map(t=>`<span class="tag">${esc(TEM[t])}</span>`).join('')}${x.cpv.slice(0,3).map(c=>`<span class="tag">CPV ${esc(c)}</span>`).join('')}</div>
+  ${x.motiu?`<p class="hint" style="margin:0 0 8px"><b>Per què hi surt:</b> ${esc(perque(x.motiu))}</p>`:''}<div class="tags">${x.tem.map(t=>`<span class="tag">${esc(TEM[t])}</span>`).join('')}${x.cpv.slice(0,3).map(c=>`<span class="tag">CPV ${esc(c)}</span>`).join('')}</div>
   <div class="cfoot"><span class="ref">${x.exp?'Exp. '+esc(x.exp)+' · ':''}${x.pub?'publicada el '+fd(x.pub):''}</span><span style="display:flex;gap:8px;flex-wrap:wrap"><button class="star" type="button" data-save="${esc(x.id)}" aria-pressed="${saved.has(x.id)}">${saved.has(x.id)?'★ Desada':'☆ Desar'}</button><button class="btn sm" type="button" data-open="${esc(x.id)}">Veure fitxa</button></span></div></article>`}).join('');
  return r;
 }
@@ -328,7 +329,7 @@ function openCard(id){const x=D.find(z=>z.id===id);if(!x)return;
  $('modal').innerHTML=`<button class="x" type="button" id="mx" aria-label="Tancar">×</button><div class="ctop"><span class="pill">${esc(TIP[x.tip])}</span><span class="pill o">${esc(AMB[x.amb])}</span></div>
  <h2 id="mt">${esc(x.tit)}</h2><p class="org">${esc(x.org)}</p>
  <div class="meta"><div>Import (sense IVA)<b>${x.imp?eur(x.imp):'No publicat'}</b></div><div>Termini<b>${x.tancaD?esc(fdt(x.tancaD)):'Consulta l\'anunci'}</b></div><div>Font<b>${esc(x.font)}</b></div></div>
- <h4>Dades de l'anunci</h4><ul>${x.exp?`<li>Expedient o referència: ${esc(x.exp)}</li>`:''}${x.tc?`<li>Tipus de contracte: ${esc(x.tc)}</li>`:''}${x.proc?`<li>Procediment: ${esc(x.proc)}</li>`:''}${x.pub?`<li>Data de publicació: ${fd(x.pub)}</li>`:''}</ul>
+ <h4>Dades de l'anunci</h4><ul>${x.motiu?`<li>Per què hi surt: ${esc(perque(x.motiu))}</li>`:''}${x.exp?`<li>Expedient o referència: ${esc(x.exp)}</li>`:''}${x.tc?`<li>Tipus de contracte: ${esc(x.tc)}</li>`:''}${x.proc?`<li>Procediment: ${esc(x.proc)}</li>`:''}${x.pub?`<li>Data de publicació: ${fd(x.pub)}</li>`:''}</ul>
  ${x.cpv.length?`<h4>Codis CPV</h4><div class="cpv">${x.cpv.map(c=>`<div><code>${esc(c)}</code>${esc(CPV[c]||'')}</div>`).join('')}</div>`:''}
  ${x.tem.length?`<h4>Temàtica</h4><div class="tags">${x.tem.map(t=>`<span class="tag">${esc(TEM[t])}</span>`).join('')}</div>`:''}
  <h4>Pot interessar a</h4><div class="tags">${x.dest.map(d=>`<span class="tag">${esc(DEST[d])}</span>`).join('')}</div>
