@@ -1,9 +1,9 @@
 {
-"actualitzat": "2026-12-30T19:06+00:00",
+"actualitzat": "2026-12-30T19:23+00:00",
 "fonts": {
 "PSCP": {
 "ok": true,
-"n": 15,
+"n": 14,
 "darrera": "2026-12-30"
 },
 "CIDO contractació": {
@@ -37,13 +37,13 @@
 },
 "PLACSP": {
 "ok": true,
-"n": 54,
+"n": 58,
 "darrera": "2026-12-30"
 }
 },
 "placsp": {
 "fins": {
-"perfils": "2026-12-29T20:06:01",
+"perfils": "2026-12-30T19:55:20",
 "agregades": "2026-12-30T02:00:10"
 },
 "tancats": {
@@ -71,7 +71,7 @@
 "placsp-p20906204": "2026-12-29T14:35:00",
 "placsp-p21008706": "2026-12-29T14:27:29",
 "placsp-p20787870": "2026-12-29T14:13:11",
-"placsp-p20906030": "2026-12-29T13:57:40",
+"placsp-p20906030": "2026-12-30T10:53:28",
 "placsp-p20827827": "2026-12-29T13:55:52",
 "placsp-p20845712": "2026-12-29T13:46:31",
 "placsp-p20788220": "2026-12-29T13:43:11",
@@ -88,7 +88,7 @@
 "placsp-p21061919": "2026-12-29T11:16:19",
 "placsp-p20698192": "2026-12-29T11:03:07",
 "placsp-p17382402": "2026-12-29T11:00:19",
-"placsp-p21008697": "2026-12-29T10:32:16",
+"placsp-p21008697": "2026-12-30T12:55:56",
 "placsp-p21027291": "2026-12-29T10:28:22",
 "placsp-p20571537": "2026-12-29T09:59:54",
 "placsp-p21223111": "2026-12-29T09:49:36",
@@ -152,8 +152,8 @@
 "placsp-p20798356": "2026-12-03T09:09:13",
 "placsp-p15060691": "2026-12-03T09:00:00",
 "placsp-p19972737": "2026-12-03T08:48:40",
-"placsp-p20887511": "2026-12-21T14:22:57",
-"placsp-p20854406": "2026-12-21T14:19:03",
+"placsp-p20887511": "2026-12-30T13:33:25",
+"placsp-p20854406": "2026-12-30T13:18:34",
 "placsp-p16838644": "2026-12-03T08:21:29",
 "placsp-p21063081": "2026-12-02T20:37:18",
 "placsp-p19949895": "2026-12-21T09:08:40",
@@ -271,7 +271,7 @@
 "placsp-p20887153": "2026-12-15T08:40:33",
 "placsp-p20823691": "2026-12-17T14:13:31",
 "placsp-p21062025": "2026-12-04T11:04:27",
-"placsp-p20572747": "2026-12-04T10:29:24",
+"placsp-p20572747": "2026-12-30T11:34:50",
 "placsp-p21062102": "2026-12-04T10:22:05",
 "placsp-p20586034": "2026-12-04T10:16:52",
 "placsp-p20767549": "2026-12-04T10:14:02",
@@ -333,7 +333,7 @@
 "placsp-p21088194": "2026-12-10T10:00:06",
 "placsp-p20328679": "2026-12-22T08:06:23",
 "placsp-p20854011": "2026-12-17T14:08:11",
-"placsp-p20689879": "2026-12-18T09:05:39",
+"placsp-p20689879": "2026-12-30T13:46:36",
 "placsp-p20836830": "2026-12-16T10:04:21",
 "placsp-p15974998": "2026-12-10T09:32:30",
 "placsp-p19579484": "2026-12-10T09:28:40",
@@ -453,7 +453,7 @@
 "placsp-p19017382": "2026-12-21T13:06:59",
 "placsp-p21061553": "2026-12-21T12:59:49",
 "placsp-p20788096": "2026-12-21T12:58:50",
-"placsp-p20906565": "2026-12-28T13:22:33",
+"placsp-p20906565": "2026-12-29T21:51:54",
 "placsp-p21168139": "2026-12-21T12:30:33",
 "placsp-p8916210": "2026-12-18T09:00:00",
 "placsp-p20377190": "2026-12-18T08:50:44",
@@ -522,7 +522,7 @@
 "placsp-p18701913": "2026-12-21T12:11:37",
 "placsp-p21075626": "2026-12-23T11:23:04",
 "placsp-p20657640": "2026-12-21T11:53:50",
-"placsp-p21062059": "2026-12-21T11:32:07",
+"placsp-p21062059": "2026-12-30T10:51:28",
 "placsp-p20957959": "2026-12-21T11:27:49",
 "placsp-p20317247": "2026-12-21T10:54:45",
 "placsp-p21179164": "2026-12-16T09:08:25",
@@ -577,7 +577,7 @@
 "placsp-p20788201": "2026-12-24T08:06:19",
 "placsp-p21008731": "2026-12-21T09:58:46",
 "placsp-p20571446": "2026-12-21T09:57:37",
-"placsp-p19017281": "2026-12-21T09:09:15",
+"placsp-p19017281": "2026-12-30T13:51:35",
 "placsp-p19217385": "2026-12-21T09:00:00",
 "placsp-p20317356": "2026-12-21T09:00:00",
 "placsp-p21009717": "2026-12-21T08:59:54",
@@ -651,7 +651,7 @@
 "placsp-p21035221": "2026-12-23T11:36:21",
 "placsp-p20767551": "2026-12-23T11:09:14",
 "placsp-p20622944": "2026-12-23T10:57:29",
-"placsp-p20823745": "2026-12-23T10:26:58",
+"placsp-p20823745": "2026-12-30T09:57:25",
 "placsp-p21193703": "2026-12-23T10:13:51",
 "placsp-p20303152": "2026-12-23T10:12:28",
 "placsp-p20689849": "2026-12-28T08:57:46",
@@ -786,7 +786,23 @@
 "placsp-a21186884": "2026-12-25T01:00:07",
 "placsp-a20891408": "2026-12-24T00:26:10",
 "placsp-a20635848": "2026-12-28T11:54:05",
-"placsp-a21186869": "2026-12-28T11:00:11"
+"placsp-a21186869": "2026-12-28T11:00:11",
+"placsp-p21232480": "2026-12-30T19:08:54",
+"placsp-p21008052": "2026-12-30T19:04:28",
+"placsp-p20078116": "2026-12-30T18:11:18",
+"placsp-p20853980": "2026-12-30T15:14:46",
+"placsp-p20417907": "2026-12-30T14:48:23",
+"placsp-p21062381": "2026-12-30T14:12:39",
+"placsp-p15946404": "2026-12-30T14:07:20",
+"placsp-p3266146": "2026-12-30T13:44:25",
+"placsp-p15439565": "2026-12-30T13:12:15",
+"placsp-p21044909": "2026-12-30T13:05:39",
+"placsp-p21110917": "2026-12-30T12:26:10",
+"placsp-p20139618": "2026-12-30T11:42:29",
+"placsp-p20269225": "2026-12-30T11:01:07",
+"placsp-p21232919": "2026-12-30T10:40:21",
+"placsp-p20232522": "2026-12-30T10:35:04",
+"placsp-p21233070": "2026-12-30T08:47:49"
 },
 "trams": []
 },
@@ -1591,35 +1607,6 @@
 "vist": "2026-12-30",
 "primer": "2026-12-13",
 "_font_nom": "TED"
-},
-{
-"id": "placsp-p21194386",
-"tip": "Licitació pública",
-"tit": "Adquisición De Agentes Extintores (Lote 1 Y Lote 2) Para El Servicio De Extinción De Incendios (Sei) De Aena",
-"org": "Aena. Dirección de Contratación",
-"amb": "Estat",
-"tem": [
-"Extintors, BIE i hidrants"
-],
-"dest": [
-"Fabricants i distribuïdors"
-],
-"imp": 336750.0,
-"pub": "2026-12-22",
-"tanca": "2027-01-04T12:00",
-"font": "PLACSP",
-"cpv": [
-"35110000"
-],
-"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=u81WHe3jnyeLAncw3qdZkA%3D%3D",
-"exp": "DSA-590/2026",
-"tc": "Subministraments",
-"proc": "",
-"_act": "2026-12-22T10:26:22",
-"vist": "2026-12-30",
-"primer": "2026-12-30",
-"_font_nom": "PLACSP",
-"motiu": "El títol parla de seguretat contra incendis"
 },
 {
 "id": "placsp-p21145544",
@@ -2977,6 +2964,40 @@
 "_font_nom": "TED"
 },
 {
+"id": "placsp-p21233071",
+"tip": "Licitació pública",
+"tit": "Mantenimiento y reparación de extintores y cartelería de señalización contra incendios y evacuación de los centros de trabajo del Ayuntamiento.",
+"org": "Concejalía Delegada de Contratación del Ayuntamiento de Telde",
+"amb": "Estat",
+"tem": [
+"Extintors, BIE i hidrants",
+"Manteniment i inspecció (RIPCI)",
+"Senyalització i enllumenat d'emergència"
+],
+"dest": [
+"Instal·ladores i mantenidores"
+],
+"imp": 45780.0,
+"pub": "2026-12-30",
+"tanca": "2027-01-14T23:59",
+"font": "PLACSP",
+"cpv": [
+"50413200",
+"75251110",
+"51700000",
+"35111300"
+],
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=5OqJiNmzrHBSYrkJkLlFdw%3D%3D",
+"exp": "23319/2026",
+"tc": "Serveis",
+"proc": "",
+"motiu": "El títol parla de seguretat contra incendis",
+"_act": "2026-12-30T08:46:19",
+"vist": "2026-12-30",
+"primer": "2026-12-30",
+"_font_nom": "PLACSP"
+},
+{
 "id": "ted-851297-2026",
 "tip": "Licitació pública",
 "tit": "Vérification préventive et maintenance corrective des Systèmes de Sécurité Incendie (SSI)",
@@ -3032,6 +3053,35 @@
 "vist": "2026-12-30",
 "primer": "2026-12-16",
 "_font_nom": "TED"
+},
+{
+"id": "placsp-p21194386",
+"tip": "Licitació pública",
+"tit": "Adquisición De Agentes Extintores (Lote 1 Y Lote 2) Para El Servicio De Extinción De Incendios (Sei) De Aena",
+"org": "Aena. Dirección de Contratación",
+"amb": "Estat",
+"tem": [
+"Extintors, BIE i hidrants"
+],
+"dest": [
+"Fabricants i distribuïdors"
+],
+"imp": 336750.0,
+"pub": "2026-12-22",
+"tanca": "2027-01-15T12:00",
+"font": "PLACSP",
+"cpv": [
+"35110000"
+],
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=u81WHe3jnyeLAncw3qdZkA%3D%3D",
+"exp": "DSA-590/2026",
+"tc": "Subministraments",
+"proc": "",
+"motiu": "El títol parla de seguretat contra incendis",
+"_act": "2026-12-30T13:38:09",
+"vist": "2026-12-30",
+"primer": "2026-12-30",
+"_font_nom": "PLACSP"
 },
 {
 "id": "cido-c-22679231",
@@ -3326,6 +3376,63 @@
 "vist": "2026-12-30",
 "primer": "2026-12-30",
 "_font_nom": "PSCP"
+},
+{
+"id": "placsp-p21232475",
+"tip": "Licitació pública",
+"tit": "Obras de acondicionamiento de un almacén para guarda y custodia del material de incendios de Medina de Pomar",
+"org": "Alcaldía del Ayuntamiento de Medina de Pomar",
+"amb": "Estat",
+"tem": [],
+"dest": [
+"Instal·ladores i mantenidores"
+],
+"imp": 68212.92,
+"pub": "2026-12-30",
+"tanca": "2027-01-18T23:59",
+"font": "PLACSP",
+"cpv": [
+"45213221"
+],
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=hBQ1U2oQJlNrSd8H4b2soA%3D%3D",
+"exp": "3255/2026",
+"tc": "Obres",
+"proc": "",
+"motiu": "El títol parla de seguretat contra incendis",
+"_act": "2026-12-30T19:46:02",
+"vist": "2026-12-30",
+"primer": "2026-12-30",
+"_font_nom": "PLACSP"
+},
+{
+"id": "placsp-p21233045",
+"tip": "Licitació pública",
+"tit": "Servicio de revisión, reparación y mantenimiento de extintores General Arroquia",
+"org": "Jefatura de Intendencia de Asuntos Económicos Oeste",
+"amb": "Estat",
+"tem": [
+"Extintors, BIE i hidrants",
+"Manteniment i inspecció (RIPCI)"
+],
+"dest": [
+"Instal·ladores i mantenidores"
+],
+"imp": 2314.05,
+"pub": "2026-12-30",
+"tanca": "2027-01-18T23:59",
+"font": "PLACSP",
+"cpv": [
+"50413200"
+],
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=AHNVrXS2T2Q7u6%2B%2FR7DUoA%3D%3D",
+"exp": "2026/ETSAE0427/00006870E",
+"tc": "Serveis",
+"proc": "",
+"motiu": "El títol parla de seguretat contra incendis",
+"_act": "2026-12-30T09:12:03",
+"vist": "2026-12-30",
+"primer": "2026-12-30",
+"_font_nom": "PLACSP"
 },
 {
 "id": "ted-796607-2026",
@@ -3736,11 +3843,11 @@
 "exp": "FC-2026-001",
 "tc": "Subministraments",
 "proc": "",
-"_act": "2026-12-28T09:00:00",
+"motiu": "El títol parla de seguretat contra incendis",
+"_act": "2026-12-30T11:20:53",
 "vist": "2026-12-30",
 "primer": "2026-12-30",
-"_font_nom": "PLACSP",
-"motiu": "El títol parla de seguretat contra incendis"
+"_font_nom": "PLACSP"
 },
 {
 "id": "placsp-p21178867",
@@ -3771,6 +3878,35 @@
 "primer": "2026-12-30",
 "_font_nom": "PLACSP",
 "motiu": "El títol parla de seguretat contra incendis"
+},
+{
+"id": "placsp-p21232581",
+"tip": "Licitació pública",
+"tit": "Obras de sistema de extinción automática por agua nebulizada del Archivo General de Extremadura, Mérida (Badajoz)",
+"org": "Consejería de Cultura, Turismo y Deportes",
+"amb": "Estat",
+"tem": [
+"Extinció automàtica"
+],
+"dest": [
+"Instal·ladores i mantenidores"
+],
+"imp": 669015.69,
+"pub": "2026-12-30",
+"tanca": "2027-01-25T23:59",
+"font": "PLACSP",
+"cpv": [
+"45343000"
+],
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=tvV7jdRhcd8l5NjlNci%2BtA%3D%3D",
+"exp": "PRC/2026/0000109597",
+"tc": "Obres",
+"proc": "",
+"motiu": "El títol parla de seguretat contra incendis",
+"_act": "2026-12-30T14:26:01",
+"vist": "2026-12-30",
+"primer": "2026-12-30",
+"_font_nom": "PLACSP"
 },
 {
 "id": "ted-874366-2026",
@@ -4040,35 +4176,6 @@
 "vist": "2026-12-30",
 "primer": "2026-12-29",
 "_font_nom": "TED"
-},
-{
-"id": "pscp-c377b252-61e5-4441-81f1-28f4f1ab5ddc",
-"tip": "Licitació pública",
-"tit": "Redacció i lliurament de l’actualització de divuit (18) Plans municipals de Prevenció d'Incendis forestals (PPI) de municipis de la demarcació de Barcelona",
-"org": "Diputació de Barcelona",
-"amb": "Provincial (Diputació)",
-"tem": [
-"Enginyeria i projectes PCI",
-"Plans municipals de prevenció"
-],
-"dest": [
-"Enginyeries i consultories"
-],
-"imp": 62873.9,
-"pub": "2026-12-23",
-"tanca": "2027-02-01T14:00",
-"font": "PSCP",
-"cpv": [
-"71245000"
-],
-"url": "https://contractaciopublica.cat/ca/detall-publicacio/c377b252-61e5-4441-81f1-28f4f1ab5ddc/300979778",
-"exp": "2026/0011421",
-"tc": "Serveis",
-"proc": "Obert simplificat",
-"motiu": "El títol parla de seguretat contra incendis",
-"vist": "2026-12-30",
-"primer": "2026-12-25",
-"_font_nom": "PSCP"
 },
 {
 "id": "ted-888179-2026",
