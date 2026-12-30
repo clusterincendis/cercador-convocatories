@@ -78,7 +78,8 @@ def motiu(tit, cpvs=(), lots="", objecte=""):
     k = troba(TITOL, sense_organismes(tit))
     if k:
         return "El títol parla de seguretat contra incendis"
-    if troba(EQUIP, t):
+    # ERA (equip de respiració autònoma) només en majúscules i en context: en minúscules és una paraula corrent
+    if troba(EQUIP, t) or (re.search(r"\bERA\b", tit) and re.search(r"dgpeis|bomber|respira", t)):
         return "Material propi d'extinció d'incendis"
     c = del_sector(cpvs[:1], CFG["cpv_sector"])
     if c:
