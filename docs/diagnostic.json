@@ -1,5 +1,5 @@
 {
- "execucio": "2026-12-30T12:44:52+00:00",
+ "execucio": "2026-12-30T13:36:52+00:00",
  "fonts": {
   "PSCP": {
    "rebuts": 2570,
@@ -646,26 +646,10 @@
   },
   "PLACSP": {
    "fitxers": 11,
-   "expedients": 5156,
+   "expedients": 66498,
    "errors": [],
-   "segons": 1649,
-   "trams_pendents": [
-    [
-     "agregades",
-     "https://contrataciondelestado.es/sindicacion/sindicacion_1044/PlataformasAgregadasSinMenores_20261202_030049_2.atom",
-     "2026-11-15"
-    ],
-    [
-     "perfils",
-     "https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3_202612.zip",
-     "2026-11-25"
-    ],
-    [
-     "perfils",
-     "https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3_202611.zip",
-     "2026-11-25"
-    ]
-   ]
+   "segons": 1674,
+   "trams_pendents": []
   }
  }
 }
