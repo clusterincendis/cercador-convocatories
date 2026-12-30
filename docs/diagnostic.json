@@ -1,5 +1,5 @@
 {
- "execucio": "2026-12-30T14:25:39+00:00",
+ "execucio": "2026-12-30T14:54:07+00:00",
  "fonts": {
   "PSCP": {
    "rebuts": 2570,
@@ -56,8 +56,8 @@
    "error": "URLError(TimeoutError('timed out'))"
   },
   "TED": {
-   "consulta": "(classification-cpv IN (50413200 35111* 35110000 31625* 44480000 44482* 45343* 45312100 71317100 34144210 44221220 31518200 249512* 39525400 51700000 752511*) OR notice-title ~ \"incendios\" OR notice-title ~ \"incendis\" OR notice-title ~ \"incendie\" OR notice-title ~ \"incêndio\" OR notice-title ~ \"incêndios\" OR notice-title ~ \"autoprotección\") AND buyer-country IN (ESP AND PRT FRA) AND publication-date>=20261031",
-   "rebuts": 603,
+   "consulta": "(classification-cpv IN (50413200 51700000 35111* 316251* 316252* 45343* 45312100 4448* 71317100 3414421* 44221220 31518200 2495121* 2495122* 39525400 752511*) OR notice-title ~ \"incendios\" OR notice-title ~ \"incendis\" OR notice-title ~ \"incendie\" OR notice-title ~ \"incêndio\" OR notice-title ~ \"incêndios\" OR notice-title ~ \"autoprotección\") AND buyer-country IN (ESP AND PRT FRA) AND publication-date>=20261031",
+   "rebuts": 515,
    "mostra": [
     {
      "place-of-performance": [
@@ -202,232 +202,163 @@
      "buyer-country": [
       "FRA",
       "FRA"
-     ]
+     ],
+     "title-lot": {
+      "fra": [
+       "Maintenance des installations de Robinets d'Incendie Armés, surpresseurs et colonnes sèches de la Ville de Lyon et du CCAS de Lyon"
+      ]
+     }
     },
     {
      "place-of-performance": [
-      "FRJ24",
+      "FRE12",
       "FRA",
-      "FRJ24",
-      "FRJ24",
-      "FRJ24",
-      "FRJ24",
-      "FRJ24",
-      "FRJ24",
-      "FRJ24",
-      "FRJ24",
-      "FRJ24",
-      "FRJ24",
-      "FRJ24",
-      "FRJ24",
-      "FRJ24",
-      "FRJ24",
-      "FRA",
-      "FRA",
-      "FRA",
-      "FRA",
-      "FRA",
-      "FRA",
-      "FRA",
-      "FRA",
-      "FRA",
-      "FRA",
-      "FRA",
-      "FRA",
+      "FRE12",
+      "FRE12",
       "FRA",
       "FRA"
      ],
-     "deadline-receipt-tender-date-lot": [
-      "2026-12-04+01:00",
-      "2026-12-04+01:00",
-      "2026-12-04+01:00",
-      "2026-12-04+01:00",
-      "2026-12-04+01:00",
-      "2026-12-04+01:00",
-      "2026-12-04+01:00",
-      "2026-12-04+01:00",
-      "2026-12-04+01:00",
-      "2026-12-04+01:00",
-      "2026-12-04+01:00",
-      "2026-12-04+01:00",
-      "2026-12-04+01:00",
-      "2026-12-04+01:00"
-     ],
-     "notice-type": "cn-standard",
-     "publication-number": "757369-2026",
+     "notice-type": "can-standard",
+     "publication-number": "757671-2026",
      "classification-cpv": [
-      "18100000",
-      "18100000",
-      "18100000",
-      "18100000",
-      "18100000",
-      "18100000",
-      "18100000",
-      "18100000",
-      "18100000",
-      "18100000",
-      "18100000",
-      "18100000",
-      "18100000",
-      "18100000",
-      "18100000",
-      "18100000",
-      "18110000",
-      "18130000",
-      "18141000",
-      "18830000",
-      "18143000",
-      "18140000",
-      "18130000",
-      "35113400",
-      "35113400",
-      "18130000",
-      "18130000",
-      "18143000",
-      "18100000",
-      "18130000"
-     ],
-     "estimated-value-lot": [
-      "64000",
-      "60000",
-      "24000",
-      "56000",
-      "32000",
-      "6000",
-      "20000",
-      "16000",
-      "8000",
-      "58000",
-      "38000",
-      "14000",
-      "8000",
-      "16000"
+      "45454100",
+      "45454100",
+      "45454100",
+      "45454100",
+      "45421000",
+      "45312100"
      ],
      "publication-date": "2026-11-02+01:00",
      "buyer-name": {
       "fra": [
-       "MAIRIE D'AUCH"
+       "Ville Liévin"
       ]
      },
      "links": {
       "xml": {
-       "MUL": "https://ted.europa.eu/en/notice/757369-2026/xml"
+       "MUL": "https://ted.europa.eu/en/notice/757671-2026/xml"
       },
       "pdf": {
-       "BUL": "https://ted.europa.eu/bg/notice/757369-2026/pdf",
-       "SPA": "https://ted.europa.eu/es/notice/757369-2026/pdf",
-       "CES": "https://ted.europa.eu/cs/notice/757369-2026/pdf",
-       "DAN": "https://ted.europa.eu/da/notice/757369-2026/pdf",
-       "DEU": "https://ted.europa.eu/de/notice/757369-2026/pdf",
-       "EST": "https://ted.europa.eu/et/notice/757369-2026/pdf",
-       "ELL": "https://ted.europa.eu/el/notice/757369-2026/pdf",
-       "ENG": "https://ted.europa.eu/en/notice/757369-2026/pdf",
-       "FRA": "https://ted.europa.eu/fr/notice/757369-2026/pdf",
-       "GLE": "https://ted.europa.eu/ga/notice/757369-2026/pdf",
-       "HRV": "https://ted.europa.eu/hr/notice/757369-2026/pdf",
-       "ITA": "https://ted.europa.eu/it/notice/757369-2026/pdf",
-       "LAV": "https://ted.europa.eu/lv/notice/757369-2026/pdf",
-       "LIT": "https://ted.europa.eu/lt/notice/757369-2026/pdf",
-       "HUN": "https://ted.europa.eu/hu/notice/757369-2026/pdf",
-       "MLT": "https://ted.europa.eu/mt/notice/757369-2026/pdf",
-       "NLD": "https://ted.europa.eu/nl/notice/757369-2026/pdf",
-       "POL": "https://ted.europa.eu/pl/notice/757369-2026/pdf",
-       "POR": "https://ted.europa.eu/pt/notice/757369-2026/pdf",
-       "RON": "https://ted.europa.eu/ro/notice/757369-2026/pdf",
-       "SLK": "https://ted.europa.eu/sk/notice/757369-2026/pdf",
-       "SLV": "https://ted.europa.eu/sl/notice/757369-2026/pdf",
-       "FIN": "https://ted.europa.eu/fi/notice/757369-2026/pdf",
-       "SWE": "https://ted.europa.eu/sv/notice/757369-2026/pdf"
+       "BUL": "https://ted.europa.eu/bg/notice/757671-2026/pdf",
+       "SPA": "https://ted.europa.eu/es/notice/757671-2026/pdf",
+       "CES": "https://ted.europa.eu/cs/notice/757671-2026/pdf",
+       "DAN": "https://ted.europa.eu/da/notice/757671-2026/pdf",
+       "DEU": "https://ted.europa.eu/de/notice/757671-2026/pdf",
+       "EST": "https://ted.europa.eu/et/notice/757671-2026/pdf",
+       "ELL": "https://ted.europa.eu/el/notice/757671-2026/pdf",
+       "ENG": "https://ted.europa.eu/en/notice/757671-2026/pdf",
+       "FRA": "https://ted.europa.eu/fr/notice/757671-2026/pdf",
+       "GLE": "https://ted.europa.eu/ga/notice/757671-2026/pdf",
+       "HRV": "https://ted.europa.eu/hr/notice/757671-2026/pdf",
+       "ITA": "https://ted.europa.eu/it/notice/757671-2026/pdf",
+       "LAV": "https://ted.europa.eu/lv/notice/757671-2026/pdf",
+       "LIT": "https://ted.europa.eu/lt/notice/757671-2026/pdf",
+       "HUN": "https://ted.europa.eu/hu/notice/757671-2026/pdf",
+       "MLT": "https://ted.europa.eu/mt/notice/757671-2026/pdf",
+       "NLD": "https://ted.europa.eu/nl/notice/757671-2026/pdf",
+       "POL": "https://ted.europa.eu/pl/notice/757671-2026/pdf",
+       "POR": "https://ted.europa.eu/pt/notice/757671-2026/pdf",
+       "RON": "https://ted.europa.eu/ro/notice/757671-2026/pdf",
+       "SLK": "https://ted.europa.eu/sk/notice/757671-2026/pdf",
+       "SLV": "https://ted.europa.eu/sl/notice/757671-2026/pdf",
+       "FIN": "https://ted.europa.eu/fi/notice/757671-2026/pdf",
+       "SWE": "https://ted.europa.eu/sv/notice/757671-2026/pdf"
       },
       "pdfs": {
-       "FRA": "https://ted.europa.eu/fr/notice/757369-2026/pdfs"
+       "FRA": "https://ted.europa.eu/fr/notice/757671-2026/pdfs"
       },
       "html": {
-       "BUL": "https://ted.europa.eu/bg/notice/-/detail/757369-2026",
-       "SPA": "https://ted.europa.eu/es/notice/-/detail/757369-2026",
-       "CES": "https://ted.europa.eu/cs/notice/-/detail/757369-2026",
-       "DAN": "https://ted.europa.eu/da/notice/-/detail/757369-2026",
-       "DEU": "https://ted.europa.eu/de/notice/-/detail/757369-2026",
-       "EST": "https://ted.europa.eu/et/notice/-/detail/757369-2026",
-       "ELL": "https://ted.europa.eu/el/notice/-/detail/757369-2026",
-       "ENG": "https://ted.europa.eu/en/notice/-/detail/757369-2026",
-       "FRA": "https://ted.europa.eu/fr/notice/-/detail/757369-2026",
-       "GLE": "https://ted.europa.eu/ga/notice/-/detail/757369-2026",
-       "HRV": "https://ted.europa.eu/hr/notice/-/detail/757369-2026",
-       "ITA": "https://ted.europa.eu/it/notice/-/detail/757369-2026",
-       "LAV": "https://ted.europa.eu/lv/notice/-/detail/757369-2026",
-       "LIT": "https://ted.europa.eu/lt/notice/-/detail/757369-2026",
-       "HUN": "https://ted.europa.eu/hu/notice/-/detail/757369-2026",
-       "MLT": "https://ted.europa.eu/mt/notice/-/detail/757369-2026",
-       "NLD": "https://ted.europa.eu/nl/notice/-/detail/757369-2026",
-       "POL": "https://ted.europa.eu/pl/notice/-/detail/757369-2026",
-       "POR": "https://ted.europa.eu/pt/notice/-/detail/757369-2026",
-       "RON": "https://ted.europa.eu/ro/notice/-/detail/757369-2026",
-       "SLK": "https://ted.europa.eu/sk/notice/-/detail/757369-2026",
-       "SLV": "https://ted.europa.eu/sl/notice/-/detail/757369-2026",
-       "FIN": "https://ted.europa.eu/fi/notice/-/detail/757369-2026",
-       "SWE": "https://ted.europa.eu/sv/notice/-/detail/757369-2026"
+       "BUL": "https://ted.europa.eu/bg/notice/-/detail/757671-2026",
+       "SPA": "https://ted.europa.eu/es/notice/-/detail/757671-2026",
+       "CES": "https://ted.europa.eu/cs/notice/-/detail/757671-2026",
+       "DAN": "https://ted.europa.eu/da/notice/-/detail/757671-2026",
+       "DEU": "https://ted.europa.eu/de/notice/-/detail/757671-2026",
+       "EST": "https://ted.europa.eu/et/notice/-/detail/757671-2026",
+       "ELL": "https://ted.europa.eu/el/notice/-/detail/757671-2026",
+       "ENG": "https://ted.europa.eu/en/notice/-/detail/757671-2026",
+       "FRA": "https://ted.europa.eu/fr/notice/-/detail/757671-2026",
+       "GLE": "https://ted.europa.eu/ga/notice/-/detail/757671-2026",
+       "HRV": "https://ted.europa.eu/hr/notice/-/detail/757671-2026",
+       "ITA": "https://ted.europa.eu/it/notice/-/detail/757671-2026",
+       "LAV": "https://ted.europa.eu/lv/notice/-/detail/757671-2026",
+       "LIT": "https://ted.europa.eu/lt/notice/-/detail/757671-2026",
+       "HUN": "https://ted.europa.eu/hu/notice/-/detail/757671-2026",
+       "MLT": "https://ted.europa.eu/mt/notice/-/detail/757671-2026",
+       "NLD": "https://ted.europa.eu/nl/notice/-/detail/757671-2026",
+       "POL": "https://ted.europa.eu/pl/notice/-/detail/757671-2026",
+       "POR": "https://ted.europa.eu/pt/notice/-/detail/757671-2026",
+       "RON": "https://ted.europa.eu/ro/notice/-/detail/757671-2026",
+       "SLK": "https://ted.europa.eu/sk/notice/-/detail/757671-2026",
+       "SLV": "https://ted.europa.eu/sl/notice/-/detail/757671-2026",
+       "FIN": "https://ted.europa.eu/fi/notice/-/detail/757671-2026",
+       "SWE": "https://ted.europa.eu/sv/notice/-/detail/757671-2026"
       },
       "htmlDirect": {
-       "BUL": "https://ted.europa.eu/bg/notice/757369-2026/html",
-       "SPA": "https://ted.europa.eu/es/notice/757369-2026/html",
-       "CES": "https://ted.europa.eu/cs/notice/757369-2026/html",
-       "DAN": "https://ted.europa.eu/da/notice/757369-2026/html",
-       "DEU": "https://ted.europa.eu/de/notice/757369-2026/html",
-       "EST": "https://ted.europa.eu/et/notice/757369-2026/html",
-       "ELL": "https://ted.europa.eu/el/notice/757369-2026/html",
-       "ENG": "https://ted.europa.eu/en/notice/757369-2026/html",
-       "FRA": "https://ted.europa.eu/fr/notice/757369-2026/html",
-       "GLE": "https://ted.europa.eu/ga/notice/757369-2026/html",
-       "HRV": "https://ted.europa.eu/hr/notice/757369-2026/html",
-       "ITA": "https://ted.europa.eu/it/notice/757369-2026/html",
-       "LAV": "https://ted.europa.eu/lv/notice/757369-2026/html",
-       "LIT": "https://ted.europa.eu/lt/notice/757369-2026/html",
-       "HUN": "https://ted.europa.eu/hu/notice/757369-2026/html",
-       "MLT": "https://ted.europa.eu/mt/notice/757369-2026/html",
-       "NLD": "https://ted.europa.eu/nl/notice/757369-2026/html",
-       "POL": "https://ted.europa.eu/pl/notice/757369-2026/html",
-       "POR": "https://ted.europa.eu/pt/notice/757369-2026/html",
-       "RON": "https://ted.europa.eu/ro/notice/757369-2026/html",
-       "SLK": "https://ted.europa.eu/sk/notice/757369-2026/html",
-       "SLV": "https://ted.europa.eu/sl/notice/757369-2026/html",
-       "FIN": "https://ted.europa.eu/fi/notice/757369-2026/html",
-       "SWE": "https://ted.europa.eu/sv/notice/757369-2026/html"
+       "BUL": "https://ted.europa.eu/bg/notice/757671-2026/html",
+       "SPA": "https://ted.europa.eu/es/notice/757671-2026/html",
+       "CES": "https://ted.europa.eu/cs/notice/757671-2026/html",
+       "DAN": "https://ted.europa.eu/da/notice/757671-2026/html",
+       "DEU": "https://ted.europa.eu/de/notice/757671-2026/html",
+       "EST": "https://ted.europa.eu/et/notice/757671-2026/html",
+       "ELL": "https://ted.europa.eu/el/notice/757671-2026/html",
+       "ENG": "https://ted.europa.eu/en/notice/757671-2026/html",
+       "FRA": "https://ted.europa.eu/fr/notice/757671-2026/html",
+       "GLE": "https://ted.europa.eu/ga/notice/757671-2026/html",
+       "HRV": "https://ted.europa.eu/hr/notice/757671-2026/html",
+       "ITA": "https://ted.europa.eu/it/notice/757671-2026/html",
+       "LAV": "https://ted.europa.eu/lv/notice/757671-2026/html",
+       "LIT": "https://ted.europa.eu/lt/notice/757671-2026/html",
+       "HUN": "https://ted.europa.eu/hu/notice/757671-2026/html",
+       "MLT": "https://ted.europa.eu/mt/notice/757671-2026/html",
+       "NLD": "https://ted.europa.eu/nl/notice/757671-2026/html",
+       "POL": "https://ted.europa.eu/pl/notice/757671-2026/html",
+       "POR": "https://ted.europa.eu/pt/notice/757671-2026/html",
+       "RON": "https://ted.europa.eu/ro/notice/757671-2026/html",
+       "SLK": "https://ted.europa.eu/sk/notice/757671-2026/html",
+       "SLV": "https://ted.europa.eu/sl/notice/757671-2026/html",
+       "FIN": "https://ted.europa.eu/fi/notice/757671-2026/html",
+       "SWE": "https://ted.europa.eu/sv/notice/757671-2026/html"
       }
      },
      "notice-title": {
-      "hun": "Franciaország – Munkaruházat, különleges munkaruha és kiegészítők – FOURNITURE DE VÊTEMENTS DE TRAVAIL ET PROTECTIONS INDIVIDUELLES POUR LES BESOINS DU GROUPEMENT DE COMMANDE VILLE D'AUCH - GRAND AUCH COEUR DE GASCOGNE (GACG)",
-      "lav": "Francija – Profesionālie apģērbi, speciālie darba apģērbi un aksesuāri – FOURNITURE DE VÊTEMENTS DE TRAVAIL ET PROTECTIONS INDIVIDUELLES POUR LES BESOINS DU GROUPEMENT DE COMMANDE VILLE D'AUCH - GRAND AUCH COEUR DE GASCOGNE (GACG)",
-      "swe": "Frankrike – Yrkeskläder, särskilda arbetskläder och tillbehör – FOURNITURE DE VÊTEMENTS DE TRAVAIL ET PROTECTIONS INDIVIDUELLES POUR LES BESOINS DU GROUPEMENT DE COMMANDE VILLE D'AUCH - GRAND AUCH COEUR DE GASCOGNE (GACG)",
-      "gle": "An Fhrainc – Occupational clothing, special workwear and accessories – FOURNITURE DE VÊTEMENTS DE TRAVAIL ET PROTECTIONS INDIVIDUELLES POUR LES BESOINS DU GROUPEMENT DE COMMANDE VILLE D'AUCH - GRAND AUCH COEUR DE GASCOGNE (GACG)",
-      "ell": "Γαλλία – Ρουχισμός επαγγελματικής χρήσης, ειδικός ρουχισμός εργασίας και εξαρτήματα – FOURNITURE DE VÊTEMENTS DE TRAVAIL ET PROTECTIONS INDIVIDUELLES POUR LES BESOINS DU GROUPEMENT DE COMMANDE VILLE D'AUCH - GRAND AUCH COEUR DE GASCOGNE (GACG)",
-      "spa": "Francia – Ropa de trabajo, ropa de trabajo especial y accesorios – FOURNITURE DE VÊTEMENTS DE TRAVAIL ET PROTECTIONS INDIVIDUELLES POUR LES BESOINS DU GROUPEMENT DE COMMANDE VILLE D'AUCH - GRAND AUCH COEUR DE GASCOGNE (GACG)",
-      "est": "Prantsusmaa – Kutserõivad, eritöörõivad ja manused – FOURNITURE DE VÊTEMENTS DE TRAVAIL ET PROTECTIONS INDIVIDUELLES POUR LES BESOINS DU GROUPEMENT DE COMMANDE VILLE D'AUCH - GRAND AUCH COEUR DE GASCOGNE (GACG)",
-      "nld": "Frankrijk – Beroepskleding, speciale werkkleding en toebehoren – FOURNITURE DE VÊTEMENTS DE TRAVAIL ET PROTECTIONS INDIVIDUELLES POUR LES BESOINS DU GROUPEMENT DE COMMANDE VILLE D'AUCH - GRAND AUCH COEUR DE GASCOGNE (GACG)",
-      "fin": "Ranska – Työvaatteet, erikoistyövaatteet ja työasusteet – FOURNITURE DE VÊTEMENTS DE TRAVAIL ET PROTECTIONS INDIVIDUELLES POUR LES BESOINS DU GROUPEMENT DE COMMANDE VILLE D'AUCH - GRAND AUCH COEUR DE GASCOGNE (GACG)",
-      "pol": "Francja – Odzież branżowa, specjalna odzież robocza i dodatki – FOURNITURE DE VÊTEMENTS DE TRAVAIL ET PROTECTIONS INDIVIDUELLES POUR LES BESOINS DU GROUPEMENT DE COMMANDE VILLE D'AUCH - GRAND AUCH COEUR DE GASCOGNE (GACG)",
-      "hrv": "Francuska – Radna odjeća, posebna radna oprema i pribor – FOURNITURE DE VÊTEMENTS DE TRAVAIL ET PROTECTIONS INDIVIDUELLES POUR LES BESOINS DU GROUPEMENT DE COMMANDE VILLE D'AUCH - GRAND AUCH COEUR DE GASCOGNE (GACG)",
-      "ces": "Francie – Zaměstnanecké oděvy, speciální pracovní oděvy a oděvní doplňky – FOURNITURE DE VÊTEMENTS DE TRAVAIL ET PROTECTIONS INDIVIDUELLES POUR LES BESOINS DU GROUPEMENT DE COMMANDE VILLE D'AUCH - GRAND AUCH COEUR DE GASCOGNE (GACG)",
-      "dan": "Frankrig – Erhvervsbeklædning, særlig arbejdsbeklædning og tilbehør – FOURNITURE DE VÊTEMENTS DE TRAVAIL ET PROTECTIONS INDIVIDUELLES POUR LES BESOINS DU GROUPEMENT DE COMMANDE VILLE D'AUCH - GRAND AUCH COEUR DE GASCOGNE (GACG)",
-      "ron": "Franţa – Îmbrăcăminte de uz profesional, îmbrăcăminte specială de lucru şi accesorii – FOURNITURE DE VÊTEMENTS DE TRAVAIL ET PROTECTIONS INDIVIDUELLES POUR LES BESOINS DU GROUPEMENT DE COMMANDE VILLE D'AUCH - GRAND AUCH COEUR DE GASCOGNE (GACG)",
-      "por": "França – Vestuário profissional, vestuário de trabalho especial e acessórios – FOURNITURE DE VÊTEMENTS DE TRAVAIL ET PROTECTIONS INDIVIDUELLES POUR LES BESOINS DU GROUPEMENT DE COMMANDE VILLE D'AUCH - GRAND AUCH COEUR DE GASCOGNE (GACG)",
-      "slk": "Francúzsko – Pracovné odevy, špeciálne pracovné odevy a doplnky – FOURNITURE DE VÊTEMENTS DE TRAVAIL ET PROTECTIONS INDIVIDUELLES POUR LES BESOINS DU GROUPEMENT DE COMMANDE VILLE D'AUCH - GRAND AUCH COEUR DE GASCOGNE (GACG)",
-      "fra": "France – Vêtements professionnels, vêtements de travail spéciaux et accessoires – FOURNITURE DE VÊTEMENTS DE TRAVAIL ET PROTECTIONS INDIVIDUELLES POUR LES BESOINS DU GROUPEMENT DE COMMANDE VILLE D'AUCH - GRAND AUCH COEUR DE GASCOGNE (GACG)",
-      "mlt": "Franza – Ħwejjeġ okkupazzjonali, ilbies speċjali tax-xogħol u aċċessorji – FOURNITURE DE VÊTEMENTS DE TRAVAIL ET PROTECTIONS INDIVIDUELLES POUR LES BESOINS DU GROUPEMENT DE COMMANDE VILLE D'AUCH - GRAND AUCH COEUR DE GASCOGNE (GACG)",
-      "deu": "Frankreich – Arbeitskleidung, besondere Arbeitsbekleidungen und Zubehör – FOURNITURE DE VÊTEMENTS DE TRAVAIL ET PROTECTIONS INDIVIDUELLES POUR LES BESOINS DU GROUPEMENT DE COMMANDE VILLE D'AUCH - GRAND AUCH COEUR DE GASCOGNE (GACG)",
-      "lit": "Prancūzija – Profesiniai drabužiai, specialūs darbo drabužiai ir jų priedai – FOURNITURE DE VÊTEMENTS DE TRAVAIL ET PROTECTIONS INDIVIDUELLES POUR LES BESOINS DU GROUPEMENT DE COMMANDE VILLE D'AUCH - GRAND AUCH COEUR DE GASCOGNE (GACG)",
-      "ita": "Francia – Indumenti ad uso professionale, indumenti speciali da lavoro e accessori – FOURNITURE DE VÊTEMENTS DE TRAVAIL ET PROTECTIONS INDIVIDUELLES POUR LES BESOINS DU GROUPEMENT DE COMMANDE VILLE D'AUCH - GRAND AUCH COEUR DE GASCOGNE (GACG)",
-      "bul": "Фpaнция – Работни дрехи, специално работно облекло и аксесоари – FOURNITURE DE VÊTEMENTS DE TRAVAIL ET PROTECTIONS INDIVIDUELLES POUR LES BESOINS DU GROUPEMENT DE COMMANDE VILLE D'AUCH - GRAND AUCH COEUR DE GASCOGNE (GACG)",
-      "slv": "Francija – Poklicna oblačila, posebna delovna oblačila in pribor – FOURNITURE DE VÊTEMENTS DE TRAVAIL ET PROTECTIONS INDIVIDUELLES POUR LES BESOINS DU GROUPEMENT DE COMMANDE VILLE D'AUCH - GRAND AUCH COEUR DE GASCOGNE (GACG)",
-      "eng": "France – Occupational clothing, special workwear and accessories – FOURNITURE DE VÊTEMENTS DE TRAVAIL ET PROTECTIONS INDIVIDUELLES POUR LES BESOINS DU GROUPEMENT DE COMMANDE VILLE D'AUCH - GRAND AUCH COEUR DE GASCOGNE (GACG)"
+      "hun": "Franciaország – Helyreállítás – Travaux d'entretien et de réparation du patrimoine bâti. Groupement de commande entre la Ville de LIEVIN (coordonnateur du groupement) et le C.C.A.S. de LIEVIN. Lots 6 et 9 déclarés infructueux du marché 2026A006",
+      "lav": "Francija – Atjaunošanas pakalpojumi – Travaux d'entretien et de réparation du patrimoine bâti. Groupement de commande entre la Ville de LIEVIN (coordonnateur du groupement) et le C.C.A.S. de LIEVIN. Lots 6 et 9 déclarés infructueux du marché 2026A006",
+      "swe": "Frankrike – Restaureringsarbeten – Travaux d'entretien et de réparation du patrimoine bâti. Groupement de commande entre la Ville de LIEVIN (coordonnateur du groupement) et le C.C.A.S. de LIEVIN. Lots 6 et 9 déclarés infructueux du marché 2026A006",
+      "gle": "An Fhrainc – Restoration work – Travaux d'entretien et de réparation du patrimoine bâti. Groupement de commande entre la Ville de LIEVIN (coordonnateur du groupement) et le C.C.A.S. de LIEVIN. Lots 6 et 9 déclarés infructueux du marché 2026A006",
+      "ell": "Γαλλία – Εργασίες ανακαίνισης – Travaux d'entretien et de réparation du patrimoine bâti. Groupement de commande entre la Ville de LIEVIN (coordonnateur du groupement) et le C.C.A.S. de LIEVIN. Lots 6 et 9 déclarés infructueux du marché 2026A006",
+      "spa": "Francia – Trabajos de restauración – Travaux d'entretien et de réparation du patrimoine bâti. Groupement de commande entre la Ville de LIEVIN (coordonnateur du groupement) et le C.C.A.S. de LIEVIN. Lots 6 et 9 déclarés infructueux du marché 2026A006",
+      "est": "Prantsusmaa – Restaureerimistööd – Travaux d'entretien et de réparation du patrimoine bâti. Groupement de commande entre la Ville de LIEVIN (coordonnateur du groupement) et le C.C.A.S. de LIEVIN. Lots 6 et 9 déclarés infructueux du marché 2026A006",
+      "nld": "Frankrijk – Restauratiewerkzaamheden – Travaux d'entretien et de réparation du patrimoine bâti. Groupement de commande entre la Ville de LIEVIN (coordonnateur du groupement) et le C.C.A.S. de LIEVIN. Lots 6 et 9 déclarés infructueux du marché 2026A006",
+      "fin": "Ranska – Entisöintityöt – Travaux d'entretien et de réparation du patrimoine bâti. Groupement de commande entre la Ville de LIEVIN (coordonnateur du groupement) et le C.C.A.S. de LIEVIN. Lots 6 et 9 déclarés infructueux du marché 2026A006",
+      "pol": "Francja – Odnawianie – Travaux d'entretien et de réparation du patrimoine bâti. Groupement de commande entre la Ville de LIEVIN (coordonnateur du groupement) et le C.C.A.S. de LIEVIN. Lots 6 et 9 déclarés infructueux du marché 2026A006",
+      "hrv": "Francuska – Radovi na obnovi – Travaux d'entretien et de réparation du patrimoine bâti. Groupement de commande entre la Ville de LIEVIN (coordonnateur du groupement) et le C.C.A.S. de LIEVIN. Lots 6 et 9 déclarés infructueux du marché 2026A006",
+      "ces": "Francie – Rekonstrukce budov – Travaux d'entretien et de réparation du patrimoine bâti. Groupement de commande entre la Ville de LIEVIN (coordonnateur du groupement) et le C.C.A.S. de LIEVIN. Lots 6 et 9 déclarés infructueux du marché 2026A006",
+      "dan": "Frankrig – Restaurering – Travaux d'entretien et de réparation du patrimoine bâti. Groupement de commande entre la Ville de LIEVIN (coordonnateur du groupement) et le C.C.A.S. de LIEVIN. Lots 6 et 9 déclarés infructueux du marché 2026A006",
+      "ron": "Franţa – Lucrări de restaurare – Travaux d'entretien et de réparation du patrimoine bâti. Groupement de commande entre la Ville de LIEVIN (coordonnateur du groupement) et le C.C.A.S. de LIEVIN. Lots 6 et 9 déclarés infructueux du marché 2026A006",
+      "por": "França – Obras de restauro – Travaux d'entretien et de réparation du patrimoine bâti. Groupement de commande entre la Ville de LIEVIN (coordonnateur du groupement) et le C.C.A.S. de LIEVIN. Lots 6 et 9 déclarés infructueux du marché 2026A006",
+      "slk": "Francúzsko – Reštaurovanie – Travaux d'entretien et de réparation du patrimoine bâti. Groupement de commande entre la Ville de LIEVIN (coordonnateur du groupement) et le C.C.A.S. de LIEVIN. Lots 6 et 9 déclarés infructueux du marché 2026A006",
+      "fra": "France – Travaux de réfection – Travaux d'entretien et de réparation du patrimoine bâti. Groupement de commande entre la Ville de LIEVIN (coordonnateur du groupement) et le C.C.A.S. de LIEVIN. Lots 6 et 9 déclarés infructueux du marché 2026A006",
+      "mlt": "Franza – Xogħol ta’ restawr – Travaux d'entretien et de réparation du patrimoine bâti. Groupement de commande entre la Ville de LIEVIN (coordonnateur du groupement) et le C.C.A.S. de LIEVIN. Lots 6 et 9 déclarés infructueux du marché 2026A006",
+      "deu": "Frankreich – Mit Instandsetzungsarbeiten verbundene Arbeiten – Travaux d'entretien et de réparation du patrimoine bâti. Groupement de commande entre la Ville de LIEVIN (coordonnateur du groupement) et le C.C.A.S. de LIEVIN. Lots 6 et 9 déclarés infructueux du marché 2026A006",
+      "lit": "Prancūzija – Restauravimo darbai – Travaux d'entretien et de réparation du patrimoine bâti. Groupement de commande entre la Ville de LIEVIN (coordonnateur du groupement) et le C.C.A.S. de LIEVIN. Lots 6 et 9 déclarés infructueux du marché 2026A006",
+      "ita": "Francia – Lavori di restauro – Travaux d'entretien et de réparation du patrimoine bâti. Groupement de commande entre la Ville de LIEVIN (coordonnateur du groupement) et le C.C.A.S. de LIEVIN. Lots 6 et 9 déclarés infructueux du marché 2026A006",
+      "bul": "Фpaнция – Строителни работи по реставрация – Travaux d'entretien et de réparation du patrimoine bâti. Groupement de commande entre la Ville de LIEVIN (coordonnateur du groupement) et le C.C.A.S. de LIEVIN. Lots 6 et 9 déclarés infructueux du marché 2026A006",
+      "slv": "Francija – Restavratorska dela – Travaux d'entretien et de réparation du patrimoine bâti. Groupement de commande entre la Ville de LIEVIN (coordonnateur du groupement) et le C.C.A.S. de LIEVIN. Lots 6 et 9 déclarés infructueux du marché 2026A006",
+      "eng": "France – Restoration work – Travaux d'entretien et de réparation du patrimoine bâti. Groupement de commande entre la Ville de LIEVIN (coordonnateur du groupement) et le C.C.A.S. de LIEVIN. Lots 6 et 9 déclarés infructueux du marché 2026A006"
      },
      "buyer-country": [
       "FRA"
-     ]
+     ],
+     "title-lot": {
+      "fra": [
+       "Menuiseries métalliques",
+       "Équipement électrique de sécurité incendie"
+      ]
+     }
     }
    ],
-   "consulta_control": "(classification-cpv IN (71630000 71631* 71632* 71730000) OR FT ~ \"organismo de control\" OR FT ~ \"organisme de control\" OR FT ~ \"inspecciones reglamentarias\" OR FT ~ \"inspeccions reglamentàries\" OR FT ~ \"inspecciones periódicas\" OR FT ~ \"vérifications périodiques\") AND (FT ~ \"incendios\" OR FT ~ \"incendis\" OR FT ~ \"incendie\" OR FT ~ \"incêndio\") AND buyer-country IN (ESP AND PRT FRA) AND publication-date>=20261031",
-   "rebuts_control": 16
+   "consulta_control": "(classification-cpv IN (71630000 71631* 71632* 71730000) OR FT ~ \"organismo de control\" OR FT ~ \"organisme de control\" OR FT ~ \"inspecciones reglamentarias\" OR FT ~ \"inspeccions reglamentàries\" OR FT ~ \"inspecciones periódicas\" OR FT ~ \"vérifications périodiques\") AND (FT ~ \"incendios\" OR FT ~ \"incendis\" OR FT ~ \"incendie\" OR FT ~ \"incêndio\") AND buyer-country IN (ESP) AND publication-date>=20261031",
+   "rebuts_control": 0
   },
   "BDNS": {
    "rebuts": 34,
@@ -620,27 +551,6 @@
      "callTitle": [
       "MOBILITY"
      ]
-    },
-    {
-     "identifier": [
-      "HORIZON-CL4-2024-HUMAN-01-61"
-     ],
-     "title": [
-      "Facilitate the engagement in global ICT standardisation development (CSA)"
-     ],
-     "deadlineDate": [
-      "2024-03-19T17:00:00.000+0000"
-     ],
-     "startDate": [
-      "2023-11-15T00:00:00.000+0000"
-     ],
-     "status": [
-      "31094501"
-     ],
-     "type": [
-      "1"
-     ],
-     "callTitle": null
     }
    ]
   },
@@ -648,7 +558,7 @@
    "fitxers": 2,
    "expedients": 665,
    "errors": [],
-   "segons": 80,
+   "segons": 69,
    "trams_pendents": []
   }
  }
