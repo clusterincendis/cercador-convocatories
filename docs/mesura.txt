@@ -1,0 +1,37 @@
+== capçaleres atom
+HTTP/1.1 200 OK
+Connection: Keep-Alive
+Date: Wed, 30 Dec 2026 13:28:05 GMT
+Last-Modified: Tue, 29 Dec 2026 19:14:22 GMT
+ETag: "778354-663ca990ddaad"
+Vary: Accept-Encoding
+Content-Type: application/atom+xml
+Set-Cookie: TS01f2d743=015c41afc0d268d8c9d48fc692b71691718f52b1349371f5453aba63beedef41a75bd6ad0f90f002ee9387449c41d17020661e3abb; Path=/; Domain=.contrataciondelsectorpublico.gob.es
+Transfer-Encoding: chunked
+
+== capçaleres zip
+HTTP/1.1 200 OK
+Connection: Keep-Alive
+Date: Wed, 30 Dec 2026 13:28:46 GMT
+Last-Modified: Wed, 30 Dec 2026 05:00:31 GMT
+ETag: "92b58f7-663d2c94267a3"
+Vary: Accept-Encoding
+Content-Type: application/zip
+Set-Cookie: TS01f2d743=015c41afc0b9d50c165cf6eba0e914917d98cbbdf04d75bb5bbf5d8f6ed1d3947ac8a53e1c1fb94efc3f5c23a182a3ca7a15816e24; Path=/; Domain=.contrataciondelsectorpublico.gob.es
+Transfer-Encoding: chunked
+
+== atom gzip
+200 connecta=0.492845 primer_byte=1.194951 total=61.481260 bytes=7832404 vel=127394
+== atom altre domini
+200 connecta=0.699528 primer_byte=1.734898 total=81.965896 bytes=7832404 vel=95556
+== zip rang 1 MB
+200 connecta=0.607339 primer_byte=1.510010 total=60.000212 bytes=8037048 vel=133950
+== zip 6 rangs alhora
+200 connecta=0.683674 primer_byte=1.702778 total=60.000806 bytes=5115786 vel=85261
+200 connecta=0.684657 primer_byte=1.714672 total=60.000744 bytes=11897672 vel=198292
+200 connecta=0.685986 primer_byte=1.700186 total=60.001073 bytes=10239233 vel=170650
+200 connecta=0.679646 primer_byte=1.696229 total=59.999300 bytes=6759037 vel=112651
+200 connecta=0.678785 primer_byte=1.686416 total=59.999201 bytes=6940786 vel=115681
+200 connecta=0.682917 primer_byte=1.705059 total=60.000881 bytes=11555174 vel=192583
+== zip altre domini
+200 connecta=0.612301 primer_byte=1.450501 total=60.001068 bytes=12993967 vel=216562
