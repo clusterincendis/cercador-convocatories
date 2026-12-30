@@ -12,9 +12,11 @@ Eina perquè els associats del Clúster de Seguretat Contra Incendis de Cataluny
    - **PSCP** (Generalitat de Catalunya, dades obertes): licitacions de tots els òrgans de contractació de Catalunya.
    - **CIDO** (Diputació de Barcelona): font complementària. Si no respon, només s'envia un avís per correu quan fa tres dies laborables seguits que falla (i es repeteix cada cinc).
    - **TED** (Unió Europea): licitacions d'Espanya, Andorra, França i Portugal.
+   - **PLACSP** (Plataforma de Contratación del Sector Público): licitacions de l'Estat, les comunitats autònomes i els ens locals de fora de Catalunya. Es llegeix amb `collector/placsp.py`. El servidor és lent (uns 130 KB/s): cada dia només es baixen les novetats, fins a 15 minuts, i el que no hi cap es continua l'endemà. Avisa per correu amb el mateix criteri que el CIDO.
    - **BDNS** (Base de Dades Nacional de Subvencions).
 3. Es queda només amb les convocatòries del sector, segons els codis CPV i les paraules clau de `collector/config.json`, i les classifica per temàtica, destinatari i àmbit.
    - **Entitats d'inspecció i control (OCA, ECI, EAC):** també hi entren els contractes d'inspecció reglamentària, però només si l'anunci esmenta incendis. A la PSCP, si el títol no ho diu, es consulta el fitxer oficial de l'anunci. Criteris: `inspeccio_control` a `collector/config.json`.
+   - **Serveis coberts:** les 18 especialitats del cercador d'empreses associades del CLÚSIC. També hi entren les licitacions que tenen un lot o una part de contra incendis, encara que el títol no ho digui.
 4. Desa el resultat a `docs/data.json`. La pàgina `docs/index.html` el llegeix i mostra el cercador amb filtres.
 
 No hi ha cap servidor ni cap base de dades: tot funciona amb els serveis gratuïts de GitHub.
