@@ -11,29 +11,26 @@ permissions:
 jobs:
   prova:
     runs-on: ubuntu-latest
-    timeout-minutes: 12
+    timeout-minutes: 75
     steps:
       - uses: actions/checkout@v4
-      - name: Mesura
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Partir de les dades publicades
         run: |
-          set +e
-          B=https://contrataciondelsectorpublico.gob.es/sindicacion
-          E=https://contrataciondelestado.es/sindicacion
-          P=sindicacion_643/licitacionesPerfilesContratanteCompleto3
-          F='%{http_code} connecta=%{time_connect} primer_byte=%{time_starttransfer} total=%{time_total} bytes=%{size_download} vel=%{speed_download}\n'
-          {
-            echo "== capçaleres atom"; curl -s -D - -o /dev/null -r 0-99 -m 40 -H "Accept-Encoding: gzip" "$B/$P.atom"
-            echo "== capçaleres zip"; curl -s -D - -o /dev/null -r 0-99 -m 40 "$B/$P""_202612.zip"
-            echo "== atom gzip"; curl -s -m 90 -H "Accept-Encoding: gzip" -o /dev/null -w "$F" "$B/$P.atom"
-            echo "== atom altre domini"; curl -sL -m 90 -H "Accept-Encoding: gzip" -o /dev/null -w "$F" "$E/$P.atom"
-            echo "== zip rang 1 MB"; curl -s -m 60 -r 0-999999 -o /dev/null -w "$F" "$B/$P""_202612.zip"
-            echo "== zip 6 rangs alhora"
-            for i in 1 2 3 4 5 6; do curl -s -m 60 -r $((i*2000000))-$((i*2000000+1999999)) -o /dev/null -w "$F" "$B/$P""_202612.zip" & done; wait
-            echo "== zip altre domini"; curl -sL -m 60 -r 0-4999999 -o /dev/null -w "$F" "$E/$P""_202612.zip"
-          } > docs/mesura.txt 2>&1
-          cat docs/mesura.txt
+          git fetch --depth=1 origin main
+          git checkout FETCH_HEAD -- docs/data.json docs/diagnostic.json
+          rm -f docs/mesura.txt
+      - name: Càrrega inicial
+        env:
+          PLACSP_MINUTS: "50"
+        run: python collector/collect.py
+      - name: Desar a la branca de proves
+        run: |
           git config user.name "CLUSIC prova"
           git config user.email "actions@users.noreply.github.com"
-          git add docs/mesura.txt
-          git commit -m "Mesura PLACSP"
+          git add -A docs
+          git commit -m "Càrrega inicial de la PLACSP"
+          git pull --rebase origin placsp
           git push origin HEAD:placsp
