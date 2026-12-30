@@ -3,9 +3,10 @@
 Llegeix els dos canals de dades obertes del Ministeri d'Hisenda: els perfils allotjats a la plataforma estatal i
 les plataformes autonòmiques agregades. Cada canal és una cadena de fitxers ATOM, del més nou al més antic, amb els
 canvis de cada expedient. Es llegeix només el que ha canviat des de l'última recollida; el que no hi cap en el temps
-disponible queda apuntat a l'estat («trams») i es continua l'endemà.
+disponible queda apuntat a l'estat («trams») i es continua l'endemà. La primera vegada es baixen els fitxers mensuals
+comprimits, que porten tots els canvis fins al dia anterior.
 """
-import gzip, time, urllib.error, urllib.request, xml.etree.ElementTree as ET
+import gzip, io, time, zipfile, urllib.error, urllib.request, xml.etree.ElementTree as ET
 from datetime import timedelta
 
 BASE = "https://contrataciondelsectorpublico.gob.es/sindicacion/"
@@ -72,20 +73,44 @@ def entrada(e, canal):
     return d
 
 
-def recull(previs, estat, avui, fer_item, agent, minuts=8, dies=45):
+def mesos(avui, dies):
+    """Mesos (AAAAMM) que cobreixen els darrers dies, del més nou al més antic."""
+    return sorted({(avui - timedelta(days=n)).strftime("%Y%m") for n in range(1, dies + 1)}, reverse=True)
+
+
+def fonts_xml(url, agent):
+    """Un fitxer ATOM, o tots els que hi ha dins d'un ZIP mensual."""
+    cos = baixa(url, agent)
+    if url.endswith(".zip"):
+        with zipfile.ZipFile(io.BytesIO(cos)) as z:
+            for n in z.namelist():
+                if n.endswith(".atom"):
+                    yield ET.fromstring(z.read(n))
+    else:
+        yield ET.fromstring(cos)
+
+
+def recull(previs, estat, avui, fer_item, agent, minuts=10, dies=35):
     """Retorna (convocatòries, estat nou, baixes, resum). fer_item(entrada) classifica i retorna None si no és del sector."""
     inici_t = time.time()
     final = inici_t + minuts * 60
     vius = {i["id"]: i for i in previs}
     tancats, fins, baixes = dict(estat.get("tancats", {})), dict(estat.get("fins", {})), set()
     inici = (avui - timedelta(days=dies)).isoformat()
-    trams = [list(t) for t in estat.get("trams", [])] + [[c, u, fins.get(c) or inici] for c, u in CANALS.items()]
+    # primer les novetats de cada canal; després, el que havia quedat pendent
+    trams = []
+    for c, u in CANALS.items():
+        trams.append([c, u, fins.get(c) or (avui - timedelta(days=2)).isoformat()])
+    trams += [list(t) for t in estat.get("trams", [])]
+    for c, u in CANALS.items():
+        if c not in fins:
+            trams += [[c, u.replace(".atom", f"_{x}.zip"), inici] for x in mesos(avui, dies)]
     pendents, info, caps = [], {"fitxers": 0, "expedients": 0, "errors": []}, 0
     while trams and time.time() < final:
-        canal, url, stop = trams.pop()
+        canal, url, stop = trams.pop(0)
         cap = url == CANALS[canal]
         try:
-            arrel = ET.fromstring(baixa(url, agent))
+            arrels = list(fonts_xml(url, agent))
         except Exception as e:
             info["errors"].append(f"{canal}: {str(e)[:150]}")
             if not cap and not (isinstance(e, urllib.error.HTTPError) and e.code in (404, 410)):
@@ -93,7 +118,7 @@ def recull(previs, estat, avui, fer_item, agent, minuts=8, dies=45):
             continue
         info["fitxers"] += 1
         dates = []
-        for x in arrel:
+        for x in (y for a in arrels for y in a):
             if nom(x) == "deleted-entry":
                 iid = f"placsp-{canal[0]}{(x.get('ref') or '').rsplit('/', 1)[-1]}"
                 if iid in vius and vius[iid].get("_act", "") < (x.get("when") or "")[:19]:
@@ -121,9 +146,10 @@ def recull(previs, estat, avui, fer_item, agent, minuts=8, dies=45):
             caps += 1
             if dates:
                 fins[canal] = max(dates)
-        seg = next((x.get("href") for x in fills(arrel, "link") if x.get("rel") == "next"), None)
+        seg = None if url.endswith(".zip") else next((x.get("href") for x in fills(arrels[0], "link") if x.get("rel") == "next"), None)
         if seg and dates and min(dates) > stop:
-            trams.append([canal, seg, stop])
+            # les novetats de tots els canals van abans que els trams antics
+            trams.insert(sum(1 for t in trams if t[1] in CANALS.values()), [canal, seg, stop])
     if not caps:
         raise RuntimeError("; ".join(info["errors"]) or "sense resposta")
     info["segons"] = round(time.time() - inici_t)

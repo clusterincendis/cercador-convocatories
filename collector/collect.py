@@ -69,7 +69,9 @@ def cpv_list(v):
 def exclosa(t):
     """Títol fora del sector. Les assegurances només hi entren si parlen d'incendis."""
     t = norm(t)
-    return any(e in t for e in EXC) or ("incend" not in t and any(norm(e) in t for e in CFG["exclusions_si_no_incendis"]))
+    if any(norm(e) in t for e in CFG["exclusions_si_no_incendis"]) and not re.search(r"(asseguran|segur|polis|poliz)\w*\W+(\w+\W+){0,3}?incendi", t):
+        return True
+    return any(e in t for e in EXC)
 
 
 def relevant(title, cpvs, extra=""):
@@ -493,7 +495,7 @@ def placsp_item(e):
 
 
 def placsp():
-    items, estat, baixes, info = recull(PLACSP_PREVIS, PLACSP_ESTAT, TODAY, placsp_item, UA, float(os.environ.get("PLACSP_MINUTS") or 8))
+    items, estat, baixes, info = recull(PLACSP_PREVIS, PLACSP_ESTAT, TODAY, placsp_item, UA, float(os.environ.get("PLACSP_MINUTS") or 10))
     PLACSP_ESTAT.clear()
     PLACSP_ESTAT.update(estat)
     PLACSP_BAIXES.update(baixes)
@@ -501,9 +503,20 @@ def placsp():
     return items
 
 
-def clau_titol(it):
-    """Mateix títol i mateix dia de termini: la mateixa licitació, publicada al TED i a la PLACSP."""
-    return re.sub(r"[^a-z0-9]", "", norm(it["tit"]))[:70], (it.get("tanca") or "")[:10]
+def repetida(it, altres):
+    """La mateixa licitació ja surt en una altra font: termini amb un dia de marge com a màxim i títols molt semblants."""
+    def mots(x):
+        return {w for w in re.findall(r"[a-z0-9]+", norm(x["tit"])) if len(w) > 3}
+    a, dia = mots(it), (it.get("tanca") or "")[:10]
+    if not dia or len(a) < 3:
+        return False
+    for o in altres:
+        d = (o.get("tanca") or "")[:10]
+        if d and abs((datetime.fromisoformat(d) - datetime.fromisoformat(dia)).days) <= 1:
+            b = mots(o)
+            if len(b) >= 3 and len(a & b) >= 0.75 * min(len(a), len(b)):
+                return True
+    return False
 
 
 # ---------------------------------------------------------------- BDNS
@@ -681,7 +694,7 @@ def main():
             pass
     PLACSP_ESTAT.update(anterior.get("placsp") or {})
     PLACSP_PREVIS.extend(i for i in previ.values() if i.get("_font_nom") == "PLACSP" and vigent(i))
-    nous, estat = {}, {}
+    nous, estat, repetides = {}, {}, set()
     ids_previs = {clau(it): k for k, it in previ.items() if it.get("font") in ("PSCP", "CIDO") and clau(it)}
     for nom, fn in FONTS:
         if reintent and font_correcta(nom, fonts_previ.get(nom, {})):
@@ -700,9 +713,13 @@ def main():
             elif nom == "CIDO contractació":  # només hi afegeix el que no és a la PSCP
                 ja_hi_son = {clau(it) for it in nous.values()} - {None}
                 items = [it for it in items if clau(it) not in ja_hi_son]
+            elif nom == "TED":  # les catalanes que ja venen de la PSCP no es repeteixen
+                de_pscp = [it for it in nous.values() if it.get("font") == "PSCP"]
+                repetides = {it["id"] for it in items if it["amb"] == "Catalunya" and repetida(it, de_pscp)}
+                items = [it for it in items if it["id"] not in repetides]
             elif nom == "PLACSP":  # les que ja surten al TED no es repeteixen
-                ja_hi_son = {clau_titol(it) for it in nous.values() if it.get("font") == "TED"}
-                items = [it for it in items if clau_titol(it) not in ja_hi_son]
+                del_ted = [it for it in nous.values() if it.get("font") == "TED"]
+                items = [it for it in items if not repetida(it, del_ted)]
             estat[nom] = {"ok": True, "n": len(items), "darrera": TODAY.isoformat()}
             for it in items:
                 it["vist"] = TODAY.isoformat()
@@ -725,6 +742,8 @@ def main():
     # conserva 30 dies les convocatòries que ja no surten (per veure-les com a tancades)
     limit = (TODAY - timedelta(days=30)).isoformat()
     for k, it in previ.items():
+        if k in repetides:
+            continue
         if k in PLACSP_BAIXES and (it.get("tanca") or "9999")[:10] >= TODAY.isoformat():
             continue  # anul·lada o retirada abans del termini
         if k not in nous and (it.get("tanca") or it.get("vist", "")) >= limit:

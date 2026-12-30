@@ -110,12 +110,15 @@
     "vestuari d'oficina",
     "ropa de trabajo",
     "vestuario laboral",
-    "vêtements de travail"
+    "vêtements de travail",
+    "mobiliari"
   ],
   "exclusions_si_no_incendis": [
     "assegurança",
     "seguro de",
-    "seguros de"
+    "seguros de",
+    "póliza",
+    "pòlissa"
   ],
   "tematiques": {
     "Detecció i alarma": [
@@ -277,7 +280,16 @@
       "vestuario",
       "remolc",
       "protective gear",
-      "firefighter"
+      "firefighter",
+      "dgpeis",
+      "camió",
+      "camions",
+      "camión",
+      "camiones",
+      "autoescala",
+      "motobomba",
+      "veículo",
+      "viatura"
     ],
     "Internacionalització": [],
     "Auditoria, certificació i control": [
