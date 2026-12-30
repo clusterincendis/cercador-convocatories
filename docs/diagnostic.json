@@ -1,5 +1,5 @@
 {
- "execucio": "2026-12-30T12:14:01+00:00",
+ "execucio": "2026-12-30T12:44:52+00:00",
  "fonts": {
   "PSCP": {
    "rebuts": 2570,
@@ -446,79 +446,6 @@
     },
     {
      "detall": {
-      "id": 1149848,
-      "organo": {
-       "nivel1": "ESTADO",
-       "nivel2": "MINISTERIO DE AGRICULTURA, PESCA Y ALIMENTACIÓN",
-       "nivel3": "SUBSECRETARÍA DE AGRICULTURA, PESCA Y ALIMENTACIÓN"
-      },
-      "sedeElectronica": null,
-      "codigoBDNS": "948287",
-      "fechaRecepcion": "2026-12-14",
-      "instrumentos": [
-       {
-        "descripcion": "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN "
-       }
-      ],
-      "tipoConvocatoria": "Concesión directa - instrumental",
-      "presupuestoTotal": 6000000,
-      "mrr": false,
-      "descripcion": "Ayudas para apoyar a titulares de pólizas contratadas en el marco del sistema de seguros agrarios combinados por los daños producidos- sobre la actividad agraria por los incendios en 2026",
-      "descripcionLeng": null,
-      "tiposBeneficiarios": [
-       {
-        "descripcion": "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
-       }
-      ],
-      "sectores": [
-       {
-        "descripcion": "AGRICULTURA, GANADERÍA, SILVICULTURA Y PESCA",
-        "codigo": "A"
-       }
-      ],
-      "regiones": [
-       {
-        "descripcion": "ES - ESPAÑA "
-       }
-      ],
-      "descripcionFinalidad": "Agricultura, Pesca y Alimentación",
-      "descripcionBasesReguladoras": "Ayudas para apoyar a titulares de pólizas contratadas en el marco del sistema de seguros agrarios combinados por los daños producidos- sobre la actividad agraria por los incendios en 2026",
-      "urlBasesReguladoras": "https://www.boe.es/eli/es/rd/2026/10/21/849",
-      "sePublicaDiarioOficial": false,
-      "abierto": false,
-      "fechaInicioSolicitud": null,
-      "fechaFinSolicitud": null,
-      "textInicio": "Establecido en RD 649/2026",
-      "textFin": "Establecido en RD 649/2026",
-      "ayudaEstado": null,
-      "urlAyudaEstado": null,
-      "fondos": [],
-      "reglamento": {
-       "descripcion": "REG (UE) 1408/2013 de minimis, Agrícola",
-       "orden": null
-      },
-      "objetivos": [],
-      "sectoresProductos": [
-       {
-        "descripcion": "Todos"
-       }
-      ],
-      "documentos": [
-       {
-        "id": 1575332,
-        "descripcion": "Documento de la convocatoria en español",
-        "nombreFic": "RD 849.2026. BOE-A-2026-21948.pdf",
-        "long": 331961,
-        "datMod": "2026-12-14",
-        "datPublicacion": "2026-12-14"
-       }
-      ],
-      "anuncios": [],
-      "advertencia": "La reutilización de los datos del Sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas está sujeta a una serie de restricciones y consideraciones legales. Consulte el aviso legal en https://www.infosubvenciones.es/bdnstrans/GE/es/avisolegal.Además, el usuario debe ser consciente que la información presentada es de naturaleza dinámica, y que los datos pueden ser sometidos a correcciones, inserciones, modificaciones y eliminaciones en momentos posteriores a su extracción. Accesos al API del sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas. La Administración Presupuestaria, para salvaguardar la protección del acceso libre e irrestricto de los ciudadanos a este Portal y a su información podrá adoptar medidas restrictivas de acceso al API ante situaciones de manifiesto abuso del servicio, riesgos de seguridad, o uso fraudulento de la información descargada, de acuerdo con las buenas prácticas de gestión de datos abiertos (https://datos.gob.es/es/blog/limitaciones-la-consulta-de-una-api) establecidas por el Ministerio para la Transformación Digital y de la Función Pública."
-     }
-    },
-    {
-     "detall": {
       "id": 1137779,
       "organo": {
        "nivel1": "LOCAL",
@@ -588,6 +515,83 @@
       "anuncios": [],
       "advertencia": "La reutilización de los datos del Sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas está sujeta a una serie de restricciones y consideraciones legales. Consulte el aviso legal en https://www.infosubvenciones.es/bdnstrans/GE/es/avisolegal.Además, el usuario debe ser consciente que la información presentada es de naturaleza dinámica, y que los datos pueden ser sometidos a correcciones, inserciones, modificaciones y eliminaciones en momentos posteriores a su extracción. Accesos al API del sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas. La Administración Presupuestaria, para salvaguardar la protección del acceso libre e irrestricto de los ciudadanos a este Portal y a su información podrá adoptar medidas restrictivas de acceso al API ante situaciones de manifiesto abuso del servicio, riesgos de seguridad, o uso fraudulento de la información descargada, de acuerdo con las buenas prácticas de gestión de datos abiertos (https://datos.gob.es/es/blog/limitaciones-la-consulta-de-una-api) establecidas por el Ministerio para la Transformación Digital y de la Función Pública."
      }
+    },
+    {
+     "detall": {
+      "id": 1129966,
+      "organo": {
+       "nivel1": "AUTONOMICA",
+       "nivel2": "CASTILLA-LA MANCHA",
+       "nivel3": "VICECONSEJERÍA DE MEDIO AMBIENTE"
+      },
+      "sedeElectronica": "www.jccm.es",
+      "codigoBDNS": "928405",
+      "fechaRecepcion": "2026-09-09",
+      "instrumentos": [
+       {
+        "descripcion": "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN "
+       }
+      ],
+      "tipoConvocatoria": "Concurrencia competitiva - canónica",
+      "presupuestoTotal": 360000,
+      "mrr": false,
+      "descripcion": "Resolución de la Viceconsejería de Medio Ambiente, por la que se realiza la convocatoria para el año 2026 de las ayudas para el mantenimiento de la Red de Áreas de Defensa (RAD) contra incendios                \nforestales mediante pastoreo controlado en C",
+      "descripcionLeng": null,
+      "tiposBeneficiarios": [
+       {
+        "descripcion": "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
+       }
+      ],
+      "sectores": [
+       {
+        "descripcion": "Silvicultura y explotación forestal",
+        "codigo": "02"
+       }
+      ],
+      "regiones": [
+       {
+        "descripcion": "ES42 - CASTILLA LA MANCHA"
+       }
+      ],
+      "descripcionFinalidad": "Agricultura, Pesca y Alimentación",
+      "descripcionBasesReguladoras": "Orden 145/2024, de 16 de agosto, de la Consejería de Desarrollo Sostenible,por la que se establecen  las Bases reguladoras para la concesión de ayudas para el mantenimiento de la RAD contra incendios forestales mediante pastoreo controlado en CLM",
+      "urlBasesReguladoras": "https://docm.jccm.es/docm/descargarArchivo.do?ruta=2024/09/06/pdf/2024_7009.pdf&tipo=rutaDocm",
+      "sePublicaDiarioOficial": true,
+      "abierto": false,
+      "fechaInicioSolicitud": "2026-09-15",
+      "fechaFinSolicitud": "2026-10-14",
+      "textInicio": "Desde el día siguiente al de la publicación de resolución en DOCM",
+      "textFin": "un mes a contar desde el día siguiente al de la publicación en el DOCM",
+      "ayudaEstado": "SA.116000",
+      "urlAyudaEstado": "https://competition-cases.ec.europa.eu/cases/SA.116000",
+      "fondos": [
+       {
+        "descripcion": "FEADER - FONDO EUROPEO AGRÍCOLA DE DESARROLLO RURAL "
+       }
+      ],
+      "reglamento": {
+       "descripcion": "PRODUCCIÓN AGRÍCOLA PRIMARIA - REG (UE) 2022/2472, de 14 DE DICIEMBRE, de exención de notificación (vigente desde 01-01-2023)",
+       "orden": null
+      },
+      "objetivos": [
+       {
+        "descripcion": "ART. 43 AYUDAS DESTINADAS A LA PREVENCIÓN Y REPARACIÓN DE DAÑOS EN LOS BOSQUES"
+       }
+      ],
+      "sectoresProductos": [],
+      "documentos": [
+       {
+        "id": 1521433,
+        "descripcion": "Texto en castellano de la convocatoria",
+        "nombreFic": "01.CONVOCATORIA 2026_AYUDAS PASTOREO PREVENTIVO 6881.2_142507.PDF",
+        "long": 550559,
+        "datMod": "2026-09-15",
+        "datPublicacion": "2026-09-15"
+       }
+      ],
+      "anuncios": [],
+      "advertencia": "La reutilización de los datos del Sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas está sujeta a una serie de restricciones y consideraciones legales. Consulte el aviso legal en https://www.infosubvenciones.es/bdnstrans/GE/es/avisolegal.Además, el usuario debe ser consciente que la información presentada es de naturaleza dinámica, y que los datos pueden ser sometidos a correcciones, inserciones, modificaciones y eliminaciones en momentos posteriores a su extracción. Accesos al API del sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas. La Administración Presupuestaria, para salvaguardar la protección del acceso libre e irrestricto de los ciudadanos a este Portal y a su información podrá adoptar medidas restrictivas de acceso al API ante situaciones de manifiesto abuso del servicio, riesgos de seguridad, o uso fraudulento de la información descargada, de acuerdo con las buenas prácticas de gestión de datos abiertos (https://datos.gob.es/es/blog/limitaciones-la-consulta-de-una-api) establecidas por el Ministerio para la Transformación Digital y de la Función Pública."
+     }
     }
    ]
   },
@@ -641,15 +645,25 @@
    ]
   },
   "PLACSP": {
-   "fitxers": 29,
-   "expedients": 12989,
+   "fitxers": 11,
+   "expedients": 5156,
    "errors": [],
-   "segons": 1532,
+   "segons": 1649,
    "trams_pendents": [
     [
      "agregades",
      "https://contrataciondelestado.es/sindicacion/sindicacion_1044/PlataformasAgregadasSinMenores_20261202_030049_2.atom",
      "2026-11-15"
+    ],
+    [
+     "perfils",
+     "https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3_202612.zip",
+     "2026-11-25"
+    ],
+    [
+     "perfils",
+     "https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3_202611.zip",
+     "2026-11-25"
     ]
    ]
   }

@@ -1,5 +1,5 @@
 {
-"actualitzat": "2026-12-30T12:41+00:00",
+"actualitzat": "2026-12-30T13:14+00:00",
 "fonts": {
 "PSCP": {
 "ok": true,
@@ -22,12 +22,12 @@
 },
 "TED": {
 "ok": true,
-"n": 64,
+"n": 63,
 "darrera": "2026-12-30"
 },
 "BDNS": {
 "ok": true,
-"n": 1,
+"n": 0,
 "darrera": "2026-12-30"
 },
 "F&T (programes UE)": {
@@ -37,13 +37,14 @@
 },
 "PLACSP": {
 "ok": true,
-"n": 17,
+"n": 30,
 "darrera": "2026-12-30"
 }
 },
 "placsp": {
 "fins": {
-"agregades": "2026-12-30T02:00:10"
+"agregades": "2026-12-30T02:00:10",
+"perfils": "2026-12-29T20:06:01"
 },
 "tancats": {
 "placsp-a20800362": "2026-12-29T21:13:30",
@@ -142,13 +143,98 @@
 "placsp-a20651397": "2026-12-01T15:12:08",
 "placsp-a15536930": "2026-12-01T14:42:03",
 "placsp-a20666642": "2026-12-01T09:41:47",
-"placsp-a20194205": "2026-12-01T09:12:27"
+"placsp-a20194205": "2026-12-01T09:12:27",
+"placsp-p20934858": "2026-12-29T19:00:31",
+"placsp-p18842108": "2026-12-29T18:24:52",
+"placsp-p20934566": "2026-12-29T16:12:58",
+"placsp-p21088321": "2026-12-29T14:57:43",
+"placsp-p20846140": "2026-12-29T14:54:26",
+"placsp-p20896845": "2026-12-29T14:48:19",
+"placsp-p20311151": "2026-12-29T14:36:02",
+"placsp-p20906204": "2026-12-29T14:35:00",
+"placsp-p21008706": "2026-12-29T14:27:29",
+"placsp-p20787870": "2026-12-29T14:13:11",
+"placsp-p20906030": "2026-12-29T13:57:40",
+"placsp-p20827827": "2026-12-29T13:55:52",
+"placsp-p20845712": "2026-12-29T13:46:31",
+"placsp-p20788220": "2026-12-29T13:43:11",
+"placsp-p20657403": "2026-12-29T13:35:40",
+"placsp-p20417659": "2026-12-29T13:18:04",
+"placsp-p20573220": "2026-12-29T13:14:22",
+"placsp-p20572878": "2026-12-29T12:58:15",
+"placsp-p20593900": "2026-12-29T12:48:44",
+"placsp-p20906192": "2026-12-29T12:29:18",
+"placsp-p21007984": "2026-12-29T12:03:21",
+"placsp-p21008969": "2026-12-29T11:47:36",
+"placsp-p20426988": "2026-12-29T11:39:45",
+"placsp-p20823681": "2026-12-29T11:34:57",
+"placsp-p21061919": "2026-12-29T11:16:19",
+"placsp-p20698192": "2026-12-29T11:03:07",
+"placsp-p17382402": "2026-12-29T11:00:19",
+"placsp-p21008697": "2026-12-29T10:32:16",
+"placsp-p21027291": "2026-12-29T10:28:22",
+"placsp-p20571537": "2026-12-29T09:59:54",
+"placsp-p21223111": "2026-12-29T09:49:36",
+"placsp-p21223129": "2026-12-29T09:43:03",
+"placsp-p21223130": "2026-12-29T09:42:44",
+"placsp-p21211693": "2026-12-29T09:27:37",
+"placsp-p20957302": "2026-12-29T09:14:54",
+"placsp-p21017502": "2026-12-29T09:12:08",
+"placsp-p20363237": "2026-12-29T08:06:11",
+"placsp-p20434927": "2026-12-29T08:05:19",
+"placsp-p20481337": "2026-12-29T08:05:14",
+"placsp-p20779793": "2026-12-29T07:58:28",
+"placsp-p20603117": "2026-12-28T21:01:32",
+"placsp-p21061705": "2026-12-28T17:42:33",
+"placsp-p20670635": "2026-12-28T15:40:17",
+"placsp-p21211698": "2026-12-28T15:10:39",
+"placsp-p20716052": "2026-12-28T15:01:52",
+"placsp-p21211717": "2026-12-28T14:52:06",
+"placsp-p21097918": "2026-12-28T14:26:45",
+"placsp-p20572731": "2026-12-28T14:13:41",
+"placsp-p21211764": "2026-12-28T14:13:35",
+"placsp-p21027371": "2026-12-28T14:13:19",
+"placsp-p21017532": "2026-12-28T14:12:17",
+"placsp-p21017448": "2026-12-28T14:10:47",
+"placsp-p20275203": "2026-12-28T13:35:18",
+"placsp-p20906565": "2026-12-28T13:22:33",
+"placsp-p20743109": "2026-12-28T12:55:06",
+"placsp-p20657471": "2026-12-28T12:08:10",
+"placsp-p19862091": "2026-12-28T11:54:48",
+"placsp-p20887434": "2026-12-28T11:53:17",
+"placsp-p20845876": "2026-12-28T11:37:54",
+"placsp-p20779730": "2026-12-28T11:29:07",
+"placsp-p20823696": "2026-12-28T11:23:57",
+"placsp-p20572793": "2026-12-28T11:19:48",
+"placsp-p20499079": "2026-12-28T11:11:54",
+"placsp-p20328847": "2026-12-28T10:40:45",
+"placsp-p20797904": "2026-12-28T09:45:40",
+"placsp-p20877415": "2026-12-28T09:35:44",
+"placsp-p21212091": "2026-12-28T09:23:35",
+"placsp-p20287554": "2026-12-28T09:20:21",
+"placsp-p20621376": "2026-12-28T08:58:00",
+"placsp-p20689849": "2026-12-28T08:57:46",
+"placsp-p21035152": "2026-12-28T08:56:38",
+"placsp-p20788329": "2026-12-28T08:11:40",
+"placsp-p20571108": "2026-12-28T08:06:54",
+"placsp-p20757498": "2026-12-28T08:06:00",
+"placsp-p20780329": "2026-12-28T08:05:47"
 },
 "trams": [
 [
 "agregades",
 "https://contrataciondelestado.es/sindicacion/sindicacion_1044/PlataformasAgregadasSinMenores_20261202_030049_2.atom",
 "2026-11-15"
+],
+[
+"perfils",
+"https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3_202612.zip",
+"2026-11-25"
+],
+[
+"perfils",
+"https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3_202611.zip",
+"2026-11-25"
 ]
 ]
 },
@@ -1220,6 +1306,36 @@
 "_font_nom": "PLACSP"
 },
 {
+"id": "placsp-p21178526",
+"tip": "Licitació pública",
+"tit": "Contratación del servicio de mantenimiento preventivo, correctivo y normativo de los equipos, sistemas e instalaciones de protección contra incendios, tanto activa como pasiva, en centros dependientes del Instituto Cántabro de Servicios Sociales.",
+"org": "Dirección del Instituto Cántabro de Servicios Sociales",
+"amb": "Estat",
+"tem": [
+"Manteniment i inspecció (RIPCI)",
+"Protecció passiva"
+],
+"dest": [
+"Instal·ladores i mantenidores"
+],
+"imp": 59758.08,
+"pub": "2026-12-16",
+"tanca": "2026-12-31T23:59",
+"font": "PLACSP",
+"cpv": [
+"50413200",
+"50800000"
+],
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=gAoybkZygqFVYjgxA4nMUw%3D%3D",
+"exp": "CA-ICASS/2026/0055",
+"tc": "Serveis",
+"proc": "",
+"_act": "2026-12-28T12:28:03",
+"vist": "2026-12-30",
+"primer": "2026-12-30",
+"_font_nom": "PLACSP"
+},
+{
 "id": "ted-845620-2026",
 "tip": "Licitació pública",
 "tit": "Concurso público com publicação no JOUE para aquisição de viatura de combate a incêndio (VFCI), da classe M, categoria 3, dotado de bomba de serviço de incêndios e tanque de agente extintor.",
@@ -1227,6 +1343,7 @@
 "amb": "Unió Europea",
 "pais": "PRT",
 "tem": [
+"Equipament de bombers i EPI",
 "Extintors, BIE i hidrants",
 "Internacionalització",
 "Sostenibilitat i agents extintors"
@@ -1394,6 +1511,37 @@
 "_font_nom": "PSCP"
 },
 {
+"id": "placsp-p21194199",
+"tip": "Licitació pública",
+"tit": "Revisión, recarga y retimbrado de extintores, y conservación y mantenimiento de las instalaciones de protección contra intrusos (alarmas) de los diferentes edificios y dependencias municipales",
+"org": "Junta de Gobierno Local del Ayuntamiento de Marina de Cudeyo",
+"amb": "Estat",
+"tem": [
+"Detecció i alarma",
+"Extintors, BIE i hidrants",
+"Manteniment i inspecció (RIPCI)",
+"Noves energies (bateries, VE, FV)"
+],
+"dest": [
+"Instal·ladores i mantenidores"
+],
+"imp": 37984.39,
+"pub": "2026-12-22",
+"tanca": "2027-01-06T23:59",
+"font": "PLACSP",
+"cpv": [
+"50413200"
+],
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=V3ptsQITOv%2B5HQrHoP3G5A%3D%3D",
+"exp": "MARDECU/2026/1191",
+"tc": "Serveis",
+"proc": "",
+"_act": "2026-12-28T09:47:32",
+"vist": "2026-12-30",
+"primer": "2026-12-30",
+"_font_nom": "PLACSP"
+},
+{
 "id": "cido-c-22457154",
 "tip": "Licitació pública",
 "tit": "Contracte per a la redacció del projecte bàsic, el projecte executiu, i la posterior execució de les obres del nou parc de bombers de Vall d'Aro. Clau: PGG-25372",
@@ -1476,6 +1624,39 @@
 "tc": "Serveis",
 "proc": "",
 "_act": "2026-12-29T15:49:44",
+"vist": "2026-12-30",
+"primer": "2026-12-30",
+"_font_nom": "PLACSP"
+},
+{
+"id": "placsp-p21070299",
+"tip": "Licitació pública",
+"tit": "Seguros accidentes miembros proteccion civil, grupo de buceo bomberos, usuarios centros ocupacionales municipales, vida para los miembros de la corporacion, seguro accidentes para adolescentes y jovenes que cumplen medidas judiciales, usuarios de cargobike, automoviles y embarcaciones, accidentes de unidad canina, y vida de los policias del Ayto de València, dividido en 9 lotes.",
+"org": "Junta de Gobierno del Ajuntament de València",
+"amb": "Estat",
+"tem": [
+"Equipament de bombers i EPI",
+"Investigació d'incendis, sinistres i assegurances"
+],
+"dest": [
+"Qualsevol empresa o pime"
+],
+"imp": 1365300.0,
+"pub": "2026-12-04",
+"tanca": "2027-01-07T23:59",
+"font": "PLACSP",
+"cpv": [
+"66510000",
+"66512100",
+"66514150",
+"66511000",
+"66514110"
+],
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=qGU0cBa7NNi8ebB%2FXTwy0A%3D%3D",
+"exp": "04101/2026/179-PRIV",
+"tc": "Serveis",
+"proc": "",
+"_act": "2026-12-28T13:23:13",
 "vist": "2026-12-30",
 "primer": "2026-12-30",
 "_font_nom": "PLACSP"
@@ -1568,6 +1749,34 @@
 "_font_nom": "PLACSP"
 },
 {
+"id": "placsp-p21222852",
+"tip": "Licitació pública",
+"tit": "Suministro De Extintores Portátiles Con Agente Encapsulador Tipo F-500",
+"org": "Aena. Dirección del Aeropuerto de Almería",
+"amb": "Estat",
+"tem": [
+"Extintors, BIE i hidrants"
+],
+"dest": [
+"Fabricants i distribuïdors"
+],
+"imp": 900.0,
+"pub": "2026-12-29",
+"tanca": "2027-01-08T12:00",
+"font": "PLACSP",
+"cpv": [
+"35111320"
+],
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=caxdyIcxN3LyoM4us5k4vw%3D%3D",
+"exp": "LEI-40/2026",
+"tc": "Subministraments",
+"proc": "",
+"_act": "2026-12-29T12:38:44",
+"vist": "2026-12-30",
+"primer": "2026-12-30",
+"_font_nom": "PLACSP"
+},
+{
 "id": "cido-c-22571094",
 "tip": "Licitació pública",
 "tit": "Acord marc subjecte a regulació no harmonitzada per al subministrament de material de recanvi dels sistemes d’autoextinció d’incendis DAFO, pels Centres, Departaments i Tallers de Transports De Barcelona, S.A.",
@@ -1651,6 +1860,94 @@
 "tc": "Serveis",
 "proc": "",
 "_act": "2026-12-23T13:27:11",
+"vist": "2026-12-30",
+"primer": "2026-12-30",
+"_font_nom": "PLACSP"
+},
+{
+"id": "placsp-p21178534",
+"tip": "Licitació pública",
+"tit": "suministro de equipos electrónicos de comunicaciones necesarios para Servicio de Extinción de Incendios (C-2026/068)",
+"org": "Junta de Gobierno Local del Ayuntamiento de Alcalá de Guadaíra",
+"amb": "Estat",
+"tem": [],
+"dest": [
+"Fabricants i distribuïdors"
+],
+"imp": 26495.98,
+"pub": "2026-12-17",
+"tanca": "2027-01-08T23:59",
+"font": "PLACSP",
+"cpv": [
+"32522000"
+],
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=tiJ8VKYRkmEtm4eBPtV6eQ%3D%3D",
+"exp": "12787/2026",
+"tc": "Subministraments",
+"proc": "",
+"_act": "2026-12-29T09:09:51",
+"vist": "2026-12-30",
+"primer": "2026-12-30",
+"_font_nom": "PLACSP"
+},
+{
+"id": "placsp-p21178335",
+"tip": "Licitació pública",
+"tit": "suministro, en 11 lotes, de útiles, herramientas y equipos de protección para el Servicio de Extinción de incendios (C-2026/072)",
+"org": "Junta de Gobierno Local del Ayuntamiento de Alcalá de Guadaíra",
+"amb": "Estat",
+"tem": [],
+"dest": [
+"Fabricants i distribuïdors"
+],
+"imp": 112184.16,
+"pub": "2026-12-17",
+"tanca": "2027-01-08T23:59",
+"font": "PLACSP",
+"cpv": [
+"44510000",
+"35000000",
+"35111100",
+"35111510",
+"35112000",
+"35113400",
+"33100000",
+"32570000"
+],
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=%2BX90MUt79a6dkQsA7ROvsg%3D%3D",
+"exp": "16455/2026",
+"tc": "Subministraments",
+"proc": "",
+"_act": "2026-12-29T09:05:58",
+"vist": "2026-12-30",
+"primer": "2026-12-30",
+"_font_nom": "PLACSP"
+},
+{
+"id": "placsp-p21222862",
+"tip": "Licitació pública",
+"tit": "Obras de instalación de dos hidrantes en la calle Comunidad de Madrid y urbanización de la calle Carretera y pasaje de la Comunidad de Madrid, en Horcajuelo de la Sierra.",
+"org": "Pleno del Ayuntamiento de Horcajuelo de la Sierra",
+"amb": "Estat",
+"tem": [
+"Extintors, BIE i hidrants",
+"Incendis forestals i interfície"
+],
+"dest": [
+"Instal·ladores i mantenidores"
+],
+"imp": 109806.37,
+"pub": "2026-12-29",
+"tanca": "2027-01-09T00:00",
+"font": "PLACSP",
+"cpv": [
+"45233252"
+],
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=uzJmXvuP0NhPpzdqOdhuWg%3D%3D",
+"exp": "24_2/2026",
+"tc": "Obres",
+"proc": "",
+"_act": "2026-12-29T12:32:56",
 "vist": "2026-12-30",
 "primer": "2026-12-30",
 "_font_nom": "PLACSP"
@@ -1757,6 +2054,7 @@
 "amb": "Unió Europea",
 "pais": "PRT",
 "tem": [
+"Equipament de bombers i EPI",
 "Internacionalització"
 ],
 "dest": [
@@ -1802,6 +2100,34 @@
 "vist": "2026-12-30",
 "primer": "2026-12-13",
 "_font_nom": "TED"
+},
+{
+"id": "placsp-p21154496",
+"tip": "Licitació pública",
+"tit": "Suministro de 135 taquillas para EPI del personal operativo del Servicio de Bomberos",
+"org": "Alcaldía del Ayuntamiento de Badajoz",
+"amb": "Estat",
+"tem": [
+"Equipament de bombers i EPI"
+],
+"dest": [
+"Fabricants i distribuïdors"
+],
+"imp": 119834.71,
+"pub": "2026-12-18",
+"tanca": "2027-01-11T13:00",
+"font": "PLACSP",
+"cpv": [
+"39141100"
+],
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=BdDSeEr1XLpeKgd8LfVV9g%3D%3D",
+"exp": "2190/26",
+"tc": "Subministraments",
+"proc": "",
+"_act": "2026-12-29T10:20:06",
+"vist": "2026-12-30",
+"primer": "2026-12-30",
+"_font_nom": "PLACSP"
 },
 {
 "id": "cido-c-22697290",
@@ -1857,36 +2183,6 @@
 "exp": "850158-2026",
 "vist": "2026-12-30",
 "primer": "2026-12-13",
-"_font_nom": "TED"
-},
-{
-"id": "ted-901936-2026",
-"tip": "Licitació pública",
-"tit": "Suministro de un conjunto de 7 vehículos destinados a tareas de formación, apoyo logístico y mantenimiento del Servicio de Protección Civil, Extinción de Incendios y Salvamento del Ayuntamiento de Barcelona",
-"org": "Ajuntament de Barcelona",
-"amb": "Catalunya",
-"pais": "ESP",
-"tem": [
-"Equipament de bombers i EPI",
-"Formació i capacitació",
-"Manteniment i inspecció (RIPCI)"
-],
-"dest": [
-"Centres formatius",
-"Fabricants i distribuïdors",
-"Instal·ladores i mantenidores"
-],
-"imp": null,
-"pub": "2026-12-24",
-"tanca": "2027-01-12",
-"font": "TED",
-"cpv": [
-"34100000"
-],
-"url": "https://ted.europa.eu/es/notice/-/detail/901936-2026",
-"exp": "901936-2026",
-"vist": "2026-12-30",
-"primer": "2026-12-30",
 "_font_nom": "TED"
 },
 {
@@ -1955,7 +2251,8 @@
 "org": "Departament d'Interior i Seguretat Pública",
 "amb": "Catalunya",
 "tem": [
-"Manteniment i inspecció (RIPCI)"
+"Manteniment i inspecció (RIPCI)",
+"Equipament de bombers i EPI"
 ],
 "dest": [
 "Instal·ladores i mantenidores"
@@ -2067,6 +2364,7 @@
 "amb": "Unió Europea",
 "pais": "PRT",
 "tem": [
+"Equipament de bombers i EPI",
 "Internacionalització"
 ],
 "dest": [
@@ -2084,6 +2382,32 @@
 "vist": "2026-12-30",
 "primer": "2026-12-17",
 "_font_nom": "TED"
+},
+{
+"id": "placsp-p21211887",
+"tip": "Licitació pública",
+"tit": "Sistema extinción contra incendios Palacio Buenavista",
+"org": "Dirección de Asuntos Económicos del Ejército",
+"amb": "Estat",
+"tem": [],
+"dest": [
+"Qualsevol empresa o pime"
+],
+"imp": 8999.58,
+"pub": "2026-12-28",
+"tanca": "2027-01-13T09:00",
+"font": "PLACSP",
+"cpv": [
+"50413200"
+],
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=T4a%2FfIIn41Dua%2Fi14w%2FPLA%3D%3D",
+"exp": "2026/ETSAE0921/00003261E",
+"tc": "Serveis",
+"proc": "",
+"_act": "2026-12-28T12:46:56",
+"vist": "2026-12-30",
+"primer": "2026-12-30",
+"_font_nom": "PLACSP"
 },
 {
 "id": "cido-c-22679350",
@@ -2113,6 +2437,36 @@
 "vist": "2026-12-30",
 "primer": "2026-12-21",
 "_font_nom": "PSCP"
+},
+{
+"id": "placsp-p21222820",
+"tip": "Licitació pública",
+"tit": "Servicio de prevención ajeno en Seguridad en el Trabajo, Higiene Industrial, Ergonomía y Psicosociología Aplicada y Medicina del Trabajo, incluida la vigilancia de la salud del personal de FISE y un plan de autoprotección nuevo y tres revisiones, incluidos en el precio.",
+"org": "Presidència de la Fundació Institut Socioeducatiu s'Estel",
+"amb": "Estat",
+"tem": [
+"Autoprotecció i emergències",
+"Manteniment i inspecció (RIPCI)"
+],
+"dest": [
+"Instal·ladores i mantenidores"
+],
+"imp": 51643.2,
+"pub": "2026-12-29",
+"tanca": "2027-01-13T23:59",
+"font": "PLACSP",
+"cpv": [
+"85147000",
+"71317200"
+],
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=FaZ7UhTB3Zo7u6%2B%2FR7DUoA%3D%3D",
+"exp": "33/2026",
+"tc": "Serveis",
+"proc": "",
+"_act": "2026-12-29T12:58:39",
+"vist": "2026-12-30",
+"primer": "2026-12-30",
+"_font_nom": "PLACSP"
 },
 {
 "id": "ted-865329-2026",
@@ -2316,7 +2670,9 @@
 "tit": "Subministrament de material per equipar els magatzems DGPEIS",
 "org": "Departament d'Interior i Seguretat Pública",
 "amb": "Catalunya",
-"tem": [],
+"tem": [
+"Equipament de bombers i EPI"
+],
 "dest": [
 "Fabricants i distribuïdors"
 ],
@@ -2344,6 +2700,35 @@
 "vist": "2026-12-30",
 "primer": "2026-12-30",
 "_font_nom": "PSCP"
+},
+{
+"id": "placsp-p21222738",
+"tip": "Licitació pública",
+"tit": "Suministro de 60 frigoríficos para dotación de centros de trabajo de la Dirección General de Prevención y Extinción de Incendios Forestales",
+"org": "Vicepresidencia y Consejería de Presidencia, Coordinación de la Acción de Gobierno, Interior y Emergencias",
+"amb": "Estat",
+"tem": [
+"Incendis forestals i interfície"
+],
+"dest": [
+"Enginyeries i consultories",
+"Fabricants i distribuïdors"
+],
+"imp": 24000.0,
+"pub": "2026-12-29",
+"tanca": "2027-01-14T23:59",
+"font": "PLACSP",
+"cpv": [
+"39711110"
+],
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=%2FBzxsz2QfZDECtSnloz%2BZQ%3D%3D",
+"exp": "PSU/2026/0000123041",
+"tc": "Subministraments",
+"proc": "",
+"_act": "2026-12-29T13:43:42",
+"vist": "2026-12-30",
+"primer": "2026-12-30",
+"_font_nom": "PLACSP"
 },
 {
 "id": "ted-851297-2026",
@@ -2464,6 +2849,7 @@
 "amb": "Unió Europea",
 "pais": "PRT",
 "tem": [
+"Equipament de bombers i EPI",
 "Internacionalització"
 ],
 "dest": [
@@ -2592,6 +2978,34 @@
 "vist": "2026-12-30",
 "primer": "2026-12-30",
 "_font_nom": "PSCP"
+},
+{
+"id": "placsp-p21222785",
+"tip": "Licitació pública",
+"tit": "Suministro (mediante adquisición) de un vehículo contra incendios (nuevo o usado) de tipo autobomba urbana para el Servicio de Industria, Protección Civil y Extinción de Incendios de la Diputación Provincial de Palencia",
+"org": "Presidencia de la Diputación Provincial de Palencia",
+"amb": "Estat",
+"tem": [
+"Equipament de bombers i EPI"
+],
+"dest": [
+"Fabricants i distribuïdors"
+],
+"imp": 61000.0,
+"pub": "2026-12-29",
+"tanca": "2027-01-15T23:59",
+"font": "PLACSP",
+"cpv": [
+"34144210"
+],
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=iihcodkLMu35Rey58Yagpg%3D%3D",
+"exp": "2026/83C SUM",
+"tc": "Subministraments",
+"proc": "",
+"_act": "2026-12-29T13:20:41",
+"vist": "2026-12-30",
+"primer": "2026-12-30",
+"_font_nom": "PLACSP"
 },
 {
 "id": "ted-884986-2026",
@@ -2741,7 +3155,8 @@
 "amb": "Catalunya",
 "tem": [
 "Detecció i alarma",
-"Manteniment i inspecció (RIPCI)"
+"Manteniment i inspecció (RIPCI)",
+"Equipament de bombers i EPI"
 ],
 "dest": [
 "Fabricants i distribuïdors",
@@ -2883,7 +3298,9 @@
 "org": "Aena. Consejo de Administración",
 "amb": "Estat",
 "pais": "ESP",
-"tem": [],
+"tem": [
+"Equipament de bombers i EPI"
+],
 "dest": [
 "Fabricants i distribuïdors"
 ],
@@ -3049,6 +3466,7 @@
 "amb": "Unió Europea",
 "pais": "PRT",
 "tem": [
+"Equipament de bombers i EPI",
 "Internacionalització"
 ],
 "dest": [
@@ -3066,6 +3484,36 @@
 "vist": "2026-12-30",
 "primer": "2026-12-30",
 "_font_nom": "TED"
+},
+{
+"id": "placsp-p21223041",
+"tip": "Licitació pública",
+"tit": "Obras correspondientes al \"Proyecto 10/25 de mejora de las instalaciones de protección contra incendios en las oficinas centrales de la MCT\"",
+"org": "Comité Ejecutivo de la Mancomunidad de los Canales del Taibilla",
+"amb": "Estat",
+"tem": [
+"Enginyeria i projectes PCI"
+],
+"dest": [
+"Enginyeries i consultories",
+"Instal·ladores i mantenidores"
+],
+"imp": 218830.65,
+"pub": "2026-12-29",
+"tanca": "2027-01-21T13:00",
+"font": "PLACSP",
+"cpv": [
+"45343000",
+"45312000"
+],
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=N7s2brjKFHiHCIsjvJ3rhQ%3D%3D",
+"exp": "O-10/25-05",
+"tc": "Obres",
+"proc": "",
+"_act": "2026-12-29T10:20:59",
+"vist": "2026-12-30",
+"primer": "2026-12-30",
+"_font_nom": "PLACSP"
 },
 {
 "id": "pscp-70187619-2a23-4434-b1ea-66bb999e7c03",
@@ -3161,7 +3609,9 @@
 "org": "Departament d'Interior i Seguretat Pública",
 "amb": "Estat",
 "pais": "ESP",
-"tem": [],
+"tem": [
+"Equipament de bombers i EPI"
+],
 "dest": [
 "Fabricants i distribuïdors"
 ],
@@ -3321,7 +3771,9 @@
 "tit": "Subministrament de material reposició d'assistència DGPEIS",
 "org": "Departament d'Interior i Seguretat Pública",
 "amb": "Catalunya",
-"tem": [],
+"tem": [
+"Equipament de bombers i EPI"
+],
 "dest": [
 "Fabricants i distribuïdors"
 ],
@@ -3598,6 +4050,35 @@
 "_font_nom": "PSCP"
 },
 {
+"id": "placsp-p21206654",
+"tip": "Licitació pública",
+"tit": "Suministro de equipamiento científico-técnico para el Laboratorio para el Ensayo y la Caracterización de la Reacción al Fuego de Materiales Avanzados (FIRELAB).",
+"org": "Presidencia de la Fundación C.I.A.C. Centro de Innovación Andaluz para la Construcción Sostenible",
+"amb": "Estat",
+"tem": [
+"Protecció passiva"
+],
+"dest": [
+"Fabricants i distribuïdors"
+],
+"imp": 335000.0,
+"pub": "2026-12-26",
+"tanca": "2027-01-25T14:00",
+"font": "PLACSP",
+"cpv": [
+"38540000",
+"38000000"
+],
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=TOkHuzRrtKoUqXM96WStVA%3D%3D",
+"exp": "FC-2026-001",
+"tc": "Subministraments",
+"proc": "",
+"_act": "2026-12-28T09:00:00",
+"vist": "2026-12-30",
+"primer": "2026-12-30",
+"_font_nom": "PLACSP"
+},
+{
 "id": "ted-874366-2026",
 "tip": "Licitació pública",
 "tit": "Servicio de mantenimiento integral del aeropuerto de Lleida-Alguaire, el aeropuerto de Andorra-La Seu d'Urgell y las oficinas centrales de Aeroports de Catalunya",
@@ -3651,6 +4132,69 @@
 "vist": "2026-12-30",
 "primer": "2026-12-18",
 "_font_nom": "PSCP"
+},
+{
+"id": "placsp-p21222703",
+"tip": "Licitació pública",
+"tit": "Servicio de mantenimiento de las instalaciones de protección contra incendios (PCI) existentes en los centros territoriales del INVASSAT de Alicante, Castellón y Valencia.",
+"org": "Dirección del Instituto Valenciano de Seguridad y Salud en el Trabajo",
+"amb": "Estat",
+"tem": [
+"Manteniment i inspecció (RIPCI)"
+],
+"dest": [
+"Instal·ladores i mantenidores"
+],
+"imp": 29519.0,
+"pub": "2026-12-29",
+"tanca": "2027-01-26T23:59",
+"font": "PLACSP",
+"cpv": [
+"50413200",
+"51700000"
+],
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ljUNJOC%2F%2FCE7u6%2B%2FR7DUoA%3D%3D",
+"exp": "CNMY26/INVASSAT/09",
+"tc": "Serveis",
+"proc": "",
+"_act": "2026-12-29T14:04:13",
+"vist": "2026-12-30",
+"primer": "2026-12-30",
+"_font_nom": "PLACSP"
+},
+{
+"id": "placsp-p20611880",
+"tip": "Licitació pública",
+"tit": "Suministro de vehículos de apoyo operativo, contendores y remolques para la Jefatura del Cuerpo de Bomberos del Ayuntamiento de Madrid 4 lotes",
+"org": "Área de Gobierno de Vicealcaldía, Portavoz, Seguridad y Emergencias del Ayuntamiento de Madrid",
+"amb": "Estat",
+"tem": [
+"Equipament de bombers i EPI"
+],
+"dest": [
+"Fabricants i distribuïdors"
+],
+"imp": 4068272.0,
+"pub": "2026-10-02",
+"tanca": "2027-01-26T23:59",
+"font": "PLACSP",
+"cpv": [
+"34144200",
+"34121000",
+"34114400",
+"34223300",
+"34142000",
+"34140000",
+"34221000"
+],
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=5Hmr8%2FaGdcbCfVQHDepjGQ%3D%3D",
+"exp": "300/2026/01894",
+"tc": "Subministraments",
+"proc": "",
+"_act": "2026-12-29T09:57:02",
+"vist": "2026-12-30",
+"primer": "2026-12-30",
+"_font_nom": "PLACSP"
 },
 {
 "id": "ted-905920-2026",
@@ -4501,6 +5045,76 @@
 "vist": "2026-12-30",
 "primer": "2026-12-13",
 "_font_nom": "F&T (programes UE)"
+},
+{
+"id": "placsp-p21178895",
+"tip": "Licitació pública",
+"tit": "Suministro de un vehículo eléctrico, tipo SUV/CROSSOVER, para el Servicio de Prevención, Extinción de Incendios y Salvamento.",
+"org": "Junta de Gobierno del Ayuntamiento de Almería",
+"amb": "Estat",
+"tem": [
+"Equipament de bombers i EPI",
+"Noves energies (bateries, VE, FV)"
+],
+"dest": [
+"Fabricants i distribuïdors"
+],
+"imp": 33057.85,
+"pub": "2026-12-15",
+"tanca": "2027-12-30T23:59",
+"font": "PLACSP",
+"cpv": [
+"34144900",
+"34110000"
+],
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=OHalIkVqpbqGCFcHcNGIlQ%3D%3D",
+"exp": "AYAL-2026000240",
+"tc": "Subministraments",
+"proc": "",
+"_act": "2026-12-29T08:49:53",
+"vist": "2026-12-30",
+"primer": "2026-12-30",
+"_font_nom": "PLACSP"
+},
+{
+"id": "placsp-p21035616",
+"tip": "Licitació pública",
+"tit": "Establecimiento y gestión de un sistema dinámico de adquisición para el suministro de materiales de mantenimiento para el Ayuntamiento de Cullera",
+"org": "Alcaldía del Ayuntamiento de Cullera",
+"amb": "Estat",
+"tem": [
+"Manteniment i inspecció (RIPCI)"
+],
+"dest": [
+"Fabricants i distribuïdors",
+"Instal·ladores i mantenidores"
+],
+"imp": 507000.0,
+"pub": "2026-12-01",
+"tanca": "2030-12-31T23:59",
+"font": "PLACSP",
+"cpv": [
+"44100000",
+"03121100",
+"16100000",
+"16150000",
+"16311100",
+"24410000",
+"24951400",
+"31300000",
+"31500000",
+"31681410",
+"31682300",
+"34928480"
+],
+"url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=nEL3LiOdQniqb7rCcv76BA%3D%3D",
+"exp": "2929345K",
+"tc": "Subministraments",
+"proc": "",
+"_act": "2026-12-28T08:37:22",
+"vist": "2026-12-30",
+"primer": "2026-12-30",
+"_font_nom": "PLACSP"
 },
 {
 "id": "cido-c-18508959",
