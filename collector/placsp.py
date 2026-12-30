@@ -78,16 +78,15 @@ def mesos(avui, dies):
     return sorted({(avui - timedelta(days=n)).strftime("%Y%m") for n in range(1, dies + 1)}, reverse=True)
 
 
-def fonts_xml(url, agent):
-    """Un fitxer ATOM, o tots els que hi ha dins d'un ZIP mensual."""
-    cos = baixa(url, agent)
-    if url.endswith(".zip"):
+def elements(cos, es_zip):
+    """Elements d'un fitxer ATOM o, d'un en un, dels que hi ha dins d'un ZIP mensual (massa grans per tenir-los alhora a la memòria)."""
+    if es_zip:
         with zipfile.ZipFile(io.BytesIO(cos)) as z:
             for n in z.namelist():
                 if n.endswith(".atom"):
-                    yield ET.fromstring(z.read(n))
+                    yield from ET.fromstring(z.read(n))
     else:
-        yield ET.fromstring(cos)
+        yield from ET.fromstring(cos)
 
 
 def recull(previs, estat, avui, fer_item, agent, minuts=10, dies=35):
@@ -110,15 +109,19 @@ def recull(previs, estat, avui, fer_item, agent, minuts=10, dies=35):
         canal, url, stop = trams.pop(0)
         cap = url == CANALS[canal]
         try:
-            arrels = list(fonts_xml(url, agent))
+            cos = baixa(url, agent)
+            if not url.endswith(".zip"):
+                ET.fromstring(cos)  # si arriba tallat, es tracta com un error de baixada
         except Exception as e:
             info["errors"].append(f"{canal}: {str(e)[:150]}")
             if not cap and not (isinstance(e, urllib.error.HTTPError) and e.code in (404, 410)):
                 pendents.append([canal, url, stop])
             continue
         info["fitxers"] += 1
-        dates = []
-        for x in (y for a in arrels for y in a):
+        dates, seg = [], None
+        for x in elements(cos, url.endswith(".zip")):
+            if nom(x) == "link" and x.get("rel") == "next" and not url.endswith(".zip"):
+                seg = x.get("href")
             if nom(x) == "deleted-entry":
                 iid = f"placsp-{canal[0]}{(x.get('ref') or '').rsplit('/', 1)[-1]}"
                 if iid in vius and vius[iid].get("_act", "") < (x.get("when") or "")[:19]:
@@ -146,7 +149,6 @@ def recull(previs, estat, avui, fer_item, agent, minuts=10, dies=35):
             caps += 1
             if dates:
                 fins[canal] = max(dates)
-        seg = None if url.endswith(".zip") else next((x.get("href") for x in fills(arrels[0], "link") if x.get("rel") == "next"), None)
         if seg and dates and min(dates) > stop:
             # les novetats de tots els canals van abans que els trams antics
             trams.insert(sum(1 for t in trams if t[1] in CANALS.values()), [canal, seg, stop])
