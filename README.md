@@ -14,6 +14,7 @@ Eina perquè els associats del Clúster de Seguretat Contra Incendis de Cataluny
    - **TED** (Unió Europea): licitacions d'Espanya, Andorra, França i Portugal.
    - **BDNS** (Base de Dades Nacional de Subvencions).
 3. Es queda només amb les convocatòries del sector, segons els codis CPV i les paraules clau de `collector/config.json`, i les classifica per temàtica, destinatari i àmbit.
+   - **Entitats d'inspecció i control (OCA, ECI, EAC):** també hi entren els contractes d'inspecció reglamentària, però només si l'anunci esmenta incendis. A la PSCP, si el títol no ho diu, es consulta el fitxer oficial de l'anunci. Criteris: `inspeccio_control` a `collector/config.json`.
 4. Desa el resultat a `docs/data.json`. La pàgina `docs/index.html` el llegeix i mostra el cercador amb filtres.
 
 No hi ha cap servidor ni cap base de dades: tot funciona amb els serveis gratuïts de GitHub.
