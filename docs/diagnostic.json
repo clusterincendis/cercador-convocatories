@@ -1,5 +1,5 @@
 {
- "execucio": "2026-12-30T14:58:24+00:00",
+ "execucio": "2026-12-30T19:03:33+00:00",
  "fonts": {
   "PSCP": {
    "rebuts": 2570,
@@ -376,51 +376,57 @@
      "codigoInvente": null
     },
     {
+     "id": 1153400,
+     "mrr": false,
+     "numeroConvocatoria": "951839",
+     "descripcion": "Subvención nominativa a favor de la Fundació d'ADF del Vallès Occidental, para financiar las actuaciones de prevención activa y pasiva de los incendios forestales de la Comarca.",
+     "descripcionLeng": "Subvenció nominativa a favor de la Fundació d'ADF del Vallès Ocidental per financar actuacions de prevenció activa i passiva dels incendis forestals de la Comarca.",
+     "fechaRecepcion": "2026-12-24",
+     "nivel1": "LOCAL",
+     "nivel2": "CONSELL COMARCAL DE VALLÈS OCCIDENTAL",
+     "nivel3": "CONSELL COMARCAL DE VALLÈS OCCIDENTAL",
+     "codigoInvente": null
+    },
+    {
      "detall": {
-      "id": 1137779,
+      "id": 1151294,
       "organo": {
        "nivel1": "LOCAL",
-       "nivel2": "BALSARENY",
-       "nivel3": "AYUNTAMIENTO DE BALSARENY"
+       "nivel2": "DIPUTACIÓN PROV. DE SORIA",
+       "nivel3": "DIPUTACIÓN PROVINCIAL DE SORIA"
       },
       "sedeElectronica": null,
-      "codigoBDNS": "936218",
-      "fechaRecepcion": "2026-10-19",
+      "codigoBDNS": "949733",
+      "fechaRecepcion": "2026-12-18",
       "instrumentos": [
        {
         "descripcion": "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN "
        }
       ],
       "tipoConvocatoria": "Concesión directa - instrumental",
-      "presupuestoTotal": 2000,
+      "presupuestoTotal": 6000,
       "mrr": false,
-      "descripcion": "CONVENIO CON AGRUPACIÓN DE DEFENSA FORESTAL PARA ADQUISICIÓN DE REMOLQUE Y MANTENIMIENTO DEL VEHÍCULO CONTRA INCENDIOS",
+      "descripcion": "CONVENIO EN MATERIA DE PREVENCIÓN Y EXTINCIÓN DE INCENDIOS CON LA ASOCIACIÓN DEPORTIVO CULTURAL BOMBEROS DE AGREDA (VOLUNTARIOS) 2026",
       "descripcionLeng": null,
       "tiposBeneficiarios": [
        {
-        "descripcion": "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
-       },
-       {
         "descripcion": "PERSONAS JURÍDICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
-       },
-       {
-        "descripcion": "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
        }
       ],
       "sectores": [
        {
-        "descripcion": "Otras actividades asociativas",
-        "codigo": "94.9"
+        "descripcion": "ADMINISTRACIÓN PÚBLICA Y DEFENSA; SEGURIDAD SOCIAL OBLIGATORIA",
+        "codigo": "P"
        }
       ],
       "regiones": [
        {
-        "descripcion": "ES511 - Barcelona"
+        "descripcion": "ES417 - Soria"
        }
       ],
-      "descripcionFinalidad": "Otras Prestaciones económicas",
-      "descripcionBasesReguladoras": "ORDENANÇA GENERAL DE SUBVENCIONS",
-      "urlBasesReguladoras": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2014&02/022014002667.pdf&1",
+      "descripcionFinalidad": "Seguridad Ciudadana e Instituciones Penitenciarias",
+      "descripcionBasesReguladoras": "Ordenanza General reguladora de la concesión de Subvenciones por la Diputación de Soria (BOP nº 147 de 23 de diciembre de 2009)",
+      "urlBasesReguladoras": "http://www.dipsoria.es/sites/dipsoria/files/public/paginas/archivos/ordenanza_general_reguladora_de_la_concesion_de_subvenciones.pdf",
       "sePublicaDiarioOficial": false,
       "abierto": false,
       "fechaInicioSolicitud": "2026-01-01",
@@ -435,89 +441,12 @@
       "sectoresProductos": [],
       "documentos": [
        {
-        "id": 1539595,
+        "id": 1579061,
         "descripcion": "Texto en castellano de la convocatoria",
-        "nombreFic": "Convenio_ADF.pdf",
-        "long": 226155,
-        "datMod": "2026-10-19",
-        "datPublicacion": "2026-10-19"
-       }
-      ],
-      "anuncios": [],
-      "advertencia": "La reutilización de los datos del Sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas está sujeta a una serie de restricciones y consideraciones legales. Consulte el aviso legal en https://www.infosubvenciones.es/bdnstrans/GE/es/avisolegal.Además, el usuario debe ser consciente que la información presentada es de naturaleza dinámica, y que los datos pueden ser sometidos a correcciones, inserciones, modificaciones y eliminaciones en momentos posteriores a su extracción. Accesos al API del sistema Nacional de Publicidad de Subvenciones y Ayudas Públicas. La Administración Presupuestaria, para salvaguardar la protección del acceso libre e irrestricto de los ciudadanos a este Portal y a su información podrá adoptar medidas restrictivas de acceso al API ante situaciones de manifiesto abuso del servicio, riesgos de seguridad, o uso fraudulento de la información descargada, de acuerdo con las buenas prácticas de gestión de datos abiertos (https://datos.gob.es/es/blog/limitaciones-la-consulta-de-una-api) establecidas por el Ministerio para la Transformación Digital y de la Función Pública."
-     }
-    },
-    {
-     "detall": {
-      "id": 1129966,
-      "organo": {
-       "nivel1": "AUTONOMICA",
-       "nivel2": "CASTILLA-LA MANCHA",
-       "nivel3": "VICECONSEJERÍA DE MEDIO AMBIENTE"
-      },
-      "sedeElectronica": "www.jccm.es",
-      "codigoBDNS": "928405",
-      "fechaRecepcion": "2026-09-09",
-      "instrumentos": [
-       {
-        "descripcion": "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN "
-       }
-      ],
-      "tipoConvocatoria": "Concurrencia competitiva - canónica",
-      "presupuestoTotal": 360000,
-      "mrr": false,
-      "descripcion": "Resolución de la Viceconsejería de Medio Ambiente, por la que se realiza la convocatoria para el año 2026 de las ayudas para el mantenimiento de la Red de Áreas de Defensa (RAD) contra incendios                \nforestales mediante pastoreo controlado en C",
-      "descripcionLeng": null,
-      "tiposBeneficiarios": [
-       {
-        "descripcion": "PYME Y PERSONAS FÍSICAS QUE DESARROLLAN ACTIVIDAD ECONÓMICA"
-       }
-      ],
-      "sectores": [
-       {
-        "descripcion": "Silvicultura y explotación forestal",
-        "codigo": "02"
-       }
-      ],
-      "regiones": [
-       {
-        "descripcion": "ES42 - CASTILLA LA MANCHA"
-       }
-      ],
-      "descripcionFinalidad": "Agricultura, Pesca y Alimentación",
-      "descripcionBasesReguladoras": "Orden 145/2024, de 16 de agosto, de la Consejería de Desarrollo Sostenible,por la que se establecen  las Bases reguladoras para la concesión de ayudas para el mantenimiento de la RAD contra incendios forestales mediante pastoreo controlado en CLM",
-      "urlBasesReguladoras": "https://docm.jccm.es/docm/descargarArchivo.do?ruta=2024/09/06/pdf/2024_7009.pdf&tipo=rutaDocm",
-      "sePublicaDiarioOficial": true,
-      "abierto": false,
-      "fechaInicioSolicitud": "2026-09-15",
-      "fechaFinSolicitud": "2026-10-14",
-      "textInicio": "Desde el día siguiente al de la publicación de resolución en DOCM",
-      "textFin": "un mes a contar desde el día siguiente al de la publicación en el DOCM",
-      "ayudaEstado": "SA.116000",
-      "urlAyudaEstado": "https://competition-cases.ec.europa.eu/cases/SA.116000",
-      "fondos": [
-       {
-        "descripcion": "FEADER - FONDO EUROPEO AGRÍCOLA DE DESARROLLO RURAL "
-       }
-      ],
-      "reglamento": {
-       "descripcion": "PRODUCCIÓN AGRÍCOLA PRIMARIA - REG (UE) 2022/2472, de 14 DE DICIEMBRE, de exención de notificación (vigente desde 01-01-2023)",
-       "orden": null
-      },
-      "objetivos": [
-       {
-        "descripcion": "ART. 43 AYUDAS DESTINADAS A LA PREVENCIÓN Y REPARACIÓN DE DAÑOS EN LOS BOSQUES"
-       }
-      ],
-      "sectoresProductos": [],
-      "documentos": [
-       {
-        "id": 1521433,
-        "descripcion": "Texto en castellano de la convocatoria",
-        "nombreFic": "01.CONVOCATORIA 2026_AYUDAS PASTOREO PREVENTIVO 6881.2_142507.PDF",
-        "long": 550559,
-        "datMod": "2026-09-15",
-        "datPublicacion": "2026-09-15"
+        "nombreFic": "CONVENIO VOLUNTARIOS AGREDA.pdf",
+        "long": 2525066,
+        "datMod": "2026-12-18",
+        "datPublicacion": "2026-12-18"
        }
       ],
       "anuncios": [],
@@ -527,7 +456,7 @@
    ]
   },
   "F&T (programes UE)": {
-   "rebuts": 14,
+   "rebuts": 12,
    "mostra": [
     {
      "identifier": [
@@ -558,7 +487,7 @@
    "fitxers": 2,
    "expedients": 665,
    "errors": [],
-   "segons": 151,
+   "segons": 44,
    "trams_pendents": []
   }
  }
