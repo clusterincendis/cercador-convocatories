@@ -4,7 +4,7 @@ Llegeix els dos canals de dades obertes del Ministeri d'Hisenda: els perfils all
 les plataformes autonòmiques agregades. Cada canal és una cadena de fitxers ATOM, del més nou al més antic, amb els
 canvis de cada expedient. Es llegeix només el que ha canviat des de l'última recollida; el que no hi cap en el temps
 disponible queda apuntat a l'estat («trams») i es continua l'endemà. La primera vegada es baixen els fitxers mensuals
-comprimits, que porten tots els canvis fins al dia anterior.
+comprimits, que porten tots els canvis fins al dia anterior. El servidor limita cada baixada a uns 130 KB/s.
 """
 import gzip, io, time, zipfile, urllib.error, urllib.request, xml.etree.ElementTree as ET
 from datetime import timedelta
@@ -89,7 +89,7 @@ def elements(cos, es_zip):
         yield from ET.fromstring(cos)
 
 
-def recull(previs, estat, avui, fer_item, agent, minuts=10, dies=35):
+def recull(previs, estat, avui, fer_item, agent, minuts=15, dies=28):
     """Retorna (convocatòries, estat nou, baixes, resum). fer_item(entrada) classifica i retorna None si no és del sector."""
     inici_t = time.time()
     final = inici_t + minuts * 60
@@ -99,7 +99,7 @@ def recull(previs, estat, avui, fer_item, agent, minuts=10, dies=35):
     # primer les novetats de cada canal; després, el que havia quedat pendent
     trams = []
     for c, u in CANALS.items():
-        trams.append([c, u, fins.get(c) or (avui - timedelta(days=2)).isoformat()])
+        trams.append([c, u, fins.get(c) or (avui - timedelta(days=1)).isoformat()])
     trams += [list(t) for t in estat.get("trams", [])]
     for c, u in CANALS.items():
         if c not in fins:

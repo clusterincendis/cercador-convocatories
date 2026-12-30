@@ -495,7 +495,7 @@ def placsp_item(e):
 
 
 def placsp():
-    items, estat, baixes, info = recull(PLACSP_PREVIS, PLACSP_ESTAT, TODAY, placsp_item, UA, float(os.environ.get("PLACSP_MINUTS") or 10))
+    items, estat, baixes, info = recull(PLACSP_PREVIS, PLACSP_ESTAT, TODAY, placsp_item, UA, float(os.environ.get("PLACSP_MINUTS") or 15))
     PLACSP_ESTAT.clear()
     PLACSP_ESTAT.update(estat)
     PLACSP_BAIXES.update(baixes)
