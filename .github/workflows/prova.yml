@@ -1,0 +1,30 @@
+name: Prova PLACSP (temporal)
+
+on:
+  push:
+    branches: [placsp]
+    paths: ["collector/**", ".github/workflows/prova.yml"]
+
+permissions:
+  contents: write
+
+jobs:
+  prova:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Recollida de prova
+        env:
+          PLACSP_MINUTS: "25"
+        run: python collector/collect.py
+      - name: Desar a la branca de proves
+        run: |
+          git config user.name "CLUSIC prova"
+          git config user.email "actions@users.noreply.github.com"
+          git add docs/data.json docs/diagnostic.json
+          git commit -m "Prova PLACSP"
+          git push origin HEAD:placsp
