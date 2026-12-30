@@ -1,9 +1,9 @@
 {
-"actualitzat": "2026-12-30T14:57+00:00",
+"actualitzat": "2026-12-30T15:02+00:00",
 "fonts": {
 "PSCP": {
 "ok": true,
-"n": 23,
+"n": 22,
 "darrera": "2026-12-30"
 },
 "CIDO contractació": {
@@ -1565,32 +1565,6 @@
 "primer": "2026-12-30",
 "_font_nom": "PLACSP",
 "motiu": "El títol parla de seguretat contra incendis"
-},
-{
-"id": "pscp-1a4a51af-130b-4571-9324-db99793541c0",
-"tip": "Licitació pública",
-"tit": "Transpòrt nocturn de viatgers pera ruta Baqueira-Vielha-Les pendent era tempsada d’esqui",
-"org": "Conselh Generau d'Aran",
-"amb": "Local",
-"tem": [],
-"dest": [
-"Qualsevol empresa o pime"
-],
-"imp": 19784.12,
-"pub": "2026-12-15",
-"tanca": "2026-12-30T23:59",
-"font": "PSCP",
-"cpv": [
-"60100000"
-],
-"url": "https://contractaciopublica.cat/ca/detall-publicacio/1a4a51af-130b-4571-9324-db99793541c0/300970990",
-"exp": "1570/2026",
-"tc": "Serveis",
-"proc": "Obert simplificat abreujat",
-"motiu": "Material propi d'extinció d'incendis",
-"vist": "2026-12-30",
-"primer": "2026-12-30",
-"_font_nom": "PSCP"
 },
 {
 "id": "placsp-p21062026",
