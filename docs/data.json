@@ -1,10 +1,10 @@
 {
-"actualitzat": "2026-12-30T19:23+00:00",
+"actualitzat": "2026-12-31T07:55+00:00",
 "fonts": {
 "PSCP": {
 "ok": true,
-"n": 14,
-"darrera": "2026-12-30"
+"n": 13,
+"darrera": "2026-12-31"
 },
 "CIDO contractació": {
 "ok": false,
@@ -22,29 +22,29 @@
 },
 "TED": {
 "ok": true,
-"n": 28,
-"darrera": "2026-12-30"
+"n": 29,
+"darrera": "2026-12-31"
 },
 "BDNS": {
 "ok": true,
 "n": 0,
-"darrera": "2026-12-30"
+"darrera": "2026-12-31"
 },
 "F&T (programes UE)": {
 "ok": true,
 "n": 1,
-"darrera": "2026-12-30"
+"darrera": "2026-12-31"
 },
 "PLACSP": {
 "ok": true,
-"n": 58,
-"darrera": "2026-12-30"
+"n": 54,
+"darrera": "2026-12-31"
 }
 },
 "placsp": {
 "fins": {
 "perfils": "2026-12-30T19:55:20",
-"agregades": "2026-12-30T02:00:10"
+"agregades": "2026-12-31T02:11:44"
 },
 "tancats": {
 "placsp-p20934858": "2026-12-29T19:00:31",
@@ -53,7 +53,7 @@
 "placsp-p21088321": "2026-12-29T14:57:43",
 "placsp-p20846140": "2026-12-29T14:54:26",
 "placsp-a20800362": "2026-12-29T21:13:30",
-"placsp-a20858275": "2026-12-29T17:11:26",
+"placsp-a20858275": "2026-12-30T17:11:27",
 "placsp-a20971919": "2026-12-29T17:11:22",
 "placsp-a20849699": "2026-12-29T15:11:52",
 "placsp-a15959427": "2026-12-29T14:41:42",
@@ -724,7 +724,7 @@
 "placsp-a20783663": "2026-12-18T21:02:19",
 "placsp-a20251661": "2026-12-18T20:25:34",
 "placsp-a20018694": "2026-12-18T20:18:49",
-"placsp-a20831597": "2026-12-18T18:45:58",
+"placsp-a20831597": "2026-12-30T14:41:14",
 "placsp-a19691007": "2026-12-03T15:11:54",
 "placsp-a19795131": "2026-12-03T15:11:45",
 "placsp-a20943661": "2026-12-18T20:30:31",
@@ -802,7 +802,9 @@
 "placsp-p20269225": "2026-12-30T11:01:07",
 "placsp-p21232919": "2026-12-30T10:40:21",
 "placsp-p20232522": "2026-12-30T10:35:04",
-"placsp-p21233070": "2026-12-30T08:47:49"
+"placsp-p21233070": "2026-12-30T08:47:49",
+"placsp-a19676428": "2026-12-30T15:42:00",
+"placsp-a9275987": "2026-12-30T15:11:54"
 },
 "trams": []
 },
@@ -1512,7 +1514,7 @@
 "tc": "Serveis",
 "proc": "",
 "_act": "2026-12-28T12:28:03",
-"vist": "2026-12-30",
+"vist": "2026-12-31",
 "primer": "2026-12-30",
 "_font_nom": "PLACSP",
 "motiu": "El títol parla de seguretat contra incendis"
@@ -1540,7 +1542,7 @@
 "tc": "Subministraments",
 "proc": "",
 "_act": "2026-12-18T19:33:27",
-"vist": "2026-12-30",
+"vist": "2026-12-31",
 "primer": "2026-12-30",
 "_font_nom": "PLACSP",
 "motiu": "El títol parla de seguretat contra incendis"
@@ -1571,7 +1573,7 @@
 "motiu": "El títol parla de seguretat contra incendis",
 "url": "https://ted.europa.eu/es/notice/-/detail/845620-2026",
 "exp": "845620-2026",
-"vist": "2026-12-30",
+"vist": "2026-12-31",
 "primer": "2026-12-13",
 "_font_nom": "TED"
 },
@@ -1604,7 +1606,7 @@
 "motiu": "Inclou: Mantenimiento sistema contraincendios",
 "url": "https://ted.europa.eu/es/notice/-/detail/834246-2026",
 "exp": "834246-2026",
-"vist": "2026-12-30",
+"vist": "2026-12-31",
 "primer": "2026-12-13",
 "_font_nom": "TED"
 },
@@ -1633,7 +1635,7 @@
 "tc": "Serveis",
 "proc": "",
 "_act": "2026-12-17T14:55:38",
-"vist": "2026-12-30",
+"vist": "2026-12-31",
 "primer": "2026-12-30",
 "_font_nom": "PLACSP",
 "motiu": "El títol parla de seguretat contra incendis"
@@ -1662,7 +1664,7 @@
 "tc": "Serveis",
 "proc": "",
 "_act": "2026-12-17T18:50:49",
-"vist": "2026-12-30",
+"vist": "2026-12-31",
 "primer": "2026-12-30",
 "_font_nom": "PLACSP",
 "motiu": "El títol parla de seguretat contra incendis"
@@ -1693,7 +1695,7 @@
 "tc": "Serveis",
 "proc": "",
 "_act": "2026-12-17T13:03:44",
-"vist": "2026-12-30",
+"vist": "2026-12-31",
 "primer": "2026-12-30",
 "_font_nom": "PLACSP",
 "motiu": "El títol parla de seguretat contra incendis"
@@ -1724,7 +1726,7 @@
 "tc": "Serveis",
 "proc": "",
 "_act": "2026-12-18T13:44:55",
-"vist": "2026-12-30",
+"vist": "2026-12-31",
 "primer": "2026-12-30",
 "_font_nom": "PLACSP",
 "motiu": "El títol parla de seguretat contra incendis"
@@ -1757,7 +1759,7 @@
 "tc": "Obres",
 "proc": "",
 "_act": "2026-12-18T22:00:23",
-"vist": "2026-12-30",
+"vist": "2026-12-31",
 "primer": "2026-12-30",
 "_font_nom": "PLACSP",
 "motiu": "Inclou el codi CPV 45312100"
@@ -1787,7 +1789,7 @@
 "tc": "Serveis",
 "proc": "",
 "_act": "2026-12-18T10:44:23",
-"vist": "2026-12-30",
+"vist": "2026-12-31",
 "primer": "2026-12-30",
 "_font_nom": "PLACSP",
 "motiu": "El títol parla de seguretat contra incendis"
@@ -1817,7 +1819,7 @@
 "tc": "Serveis",
 "proc": "Obert simplificat",
 "motiu": "Inclou: instal·lacions de protecció contra incendis ( 10.000,00 € )",
-"vist": "2026-12-30",
+"vist": "2026-12-31",
 "primer": "2026-12-30",
 "_font_nom": "PSCP"
 },
@@ -1847,7 +1849,7 @@
 "tc": "Subministraments",
 "proc": "",
 "_act": "2026-12-18T09:24:19",
-"vist": "2026-12-30",
+"vist": "2026-12-31",
 "primer": "2026-12-30",
 "_font_nom": "PLACSP",
 "motiu": "El títol parla de seguretat contra incendis"
@@ -1879,7 +1881,7 @@
 "tc": "Serveis",
 "proc": "",
 "_act": "2026-12-28T09:47:32",
-"vist": "2026-12-30",
+"vist": "2026-12-31",
 "primer": "2026-12-30",
 "_font_nom": "PLACSP",
 "motiu": "El títol parla de seguretat contra incendis"
@@ -1911,7 +1913,7 @@
 "tc": "Serveis",
 "proc": "",
 "_act": "2026-12-29T15:49:44",
-"vist": "2026-12-30",
+"vist": "2026-12-31",
 "primer": "2026-12-30",
 "_font_nom": "PLACSP",
 "motiu": "El títol parla de seguretat contra incendis"
@@ -1942,7 +1944,7 @@
 "tc": "Subministraments",
 "proc": "",
 "_act": "2026-12-09T12:54:15",
-"vist": "2026-12-30",
+"vist": "2026-12-31",
 "primer": "2026-12-30",
 "_font_nom": "PLACSP",
 "motiu": "Material propi d'extinció d'incendis"
@@ -1970,7 +1972,7 @@
 "tc": "Obres",
 "proc": "",
 "_act": "2026-12-21T09:36:48",
-"vist": "2026-12-30",
+"vist": "2026-12-31",
 "primer": "2026-12-30",
 "_font_nom": "PLACSP",
 "motiu": "Inclou el codi CPV 45343000"
@@ -1997,7 +1999,7 @@
 "tc": "Subministraments",
 "proc": "",
 "_act": "2026-12-23T10:58:49",
-"vist": "2026-12-30",
+"vist": "2026-12-31",
 "primer": "2026-12-30",
 "_font_nom": "PLACSP",
 "motiu": "Material propi d'extinció d'incendis"
@@ -2028,7 +2030,7 @@
 "motiu": "Inclou el codi CPV 50413200",
 "url": "https://ted.europa.eu/es/notice/-/detail/851323-2026",
 "exp": "851323-2026",
-"vist": "2026-12-30",
+"vist": "2026-12-31",
 "primer": "2026-12-13",
 "_font_nom": "TED"
 },
@@ -2057,7 +2059,7 @@
 "tc": "Serveis",
 "proc": "",
 "_act": "2026-12-18T13:19:09",
-"vist": "2026-12-30",
+"vist": "2026-12-31",
 "primer": "2026-12-30",
 "_font_nom": "PLACSP",
 "motiu": "El títol parla de seguretat contra incendis"
@@ -2086,7 +2088,7 @@
 "tc": "Subministraments",
 "proc": "",
 "_act": "2026-12-29T12:38:44",
-"vist": "2026-12-30",
+"vist": "2026-12-31",
 "primer": "2026-12-30",
 "_font_nom": "PLACSP",
 "motiu": "El títol parla de seguretat contra incendis"
@@ -2115,7 +2117,7 @@
 "tc": "Subministraments",
 "proc": "Obert",
 "motiu": "El títol parla de seguretat contra incendis",
-"vist": "2026-12-30",
+"vist": "2026-12-31",
 "primer": "2026-12-13",
 "_font_nom": "PSCP"
 },
@@ -2149,7 +2151,7 @@
 "tc": "Serveis",
 "proc": "",
 "_act": "2026-12-04T10:27:04",
-"vist": "2026-12-30",
+"vist": "2026-12-31",
 "primer": "2026-12-30",
 "_font_nom": "PLACSP",
 "motiu": "El títol parla de seguretat contra incendis"
@@ -2181,7 +2183,7 @@
 "tc": "Serveis",
 "proc": "",
 "_act": "2026-12-23T14:20:34",
-"vist": "2026-12-30",
+"vist": "2026-12-31",
 "primer": "2026-12-30",
 "_font_nom": "PLACSP",
 "motiu": "El títol parla de seguretat contra incendis"
@@ -2208,7 +2210,7 @@
 "tc": "Subministraments",
 "proc": "",
 "_act": "2026-12-12T04:12:06",
-"vist": "2026-12-30",
+"vist": "2026-12-31",
 "primer": "2026-12-30",
 "_font_nom": "PLACSP",
 "motiu": "El títol parla de seguretat contra incendis"
@@ -2235,7 +2237,7 @@
 "tc": "Serveis",
 "proc": "",
 "_act": "2026-12-17T11:33:18",
-"vist": "2026-12-30",
+"vist": "2026-12-31",
 "primer": "2026-12-30",
 "_font_nom": "PLACSP",
 "motiu": "El títol parla de seguretat contra incendis"
@@ -2266,7 +2268,7 @@
 "tc": "Obres",
 "proc": "",
 "_act": "2026-12-16T11:50:27",
-"vist": "2026-12-30",
+"vist": "2026-12-31",
 "primer": "2026-12-30",
 "_font_nom": "PLACSP",
 "motiu": "Inclou el codi CPV 45312100"
@@ -2296,7 +2298,7 @@
 "tc": "Serveis",
 "proc": "",
 "_act": "2026-12-22T17:35:05",
-"vist": "2026-12-30",
+"vist": "2026-12-31",
 "primer": "2026-12-30",
 "_font_nom": "PLACSP",
 "motiu": "El títol parla de seguretat contra incendis"
@@ -2325,7 +2327,7 @@
 "tc": "Obres",
 "proc": "",
 "_act": "2026-12-29T12:32:56",
-"vist": "2026-12-30",
+"vist": "2026-12-31",
 "primer": "2026-12-30",
 "_font_nom": "PLACSP",
 "motiu": "El títol parla de seguretat contra incendis"
@@ -2354,7 +2356,7 @@
 "tc": "Obres",
 "proc": "",
 "_act": "2026-12-21T12:29:56",
-"vist": "2026-12-30",
+"vist": "2026-12-31",
 "primer": "2026-12-30",
 "_font_nom": "PLACSP",
 "motiu": "El títol parla de seguretat contra incendis"
@@ -2392,7 +2394,7 @@
 "motiu": "Material propi d'extinció d'incendis",
 "url": "https://ted.europa.eu/es/notice/-/detail/832621-2026",
 "exp": "832621-2026",
-"vist": "2026-12-30",
+"vist": "2026-12-31",
 "primer": "2026-12-13",
 "_font_nom": "TED"
 },
@@ -2425,7 +2427,7 @@
 "motiu": "El títol parla de seguretat contra incendis",
 "url": "https://ted.europa.eu/es/notice/-/detail/848429-2026",
 "exp": "848429-2026",
-"vist": "2026-12-30",
+"vist": "2026-12-31",
 "primer": "2026-12-30",
 "_font_nom": "TED"
 },
@@ -2453,7 +2455,7 @@
 "tc": "Privat",
 "proc": "",
 "_act": "2026-12-23T10:56:08",
-"vist": "2026-12-30",
+"vist": "2026-12-31",
 "primer": "2026-12-30",
 "_font_nom": "PLACSP",
 "motiu": "El títol parla de seguretat contra incendis"
@@ -2486,7 +2488,7 @@
 "tc": "Serveis",
 "proc": "",
 "_act": "2026-12-03T11:56:31",
-"vist": "2026-12-30",
+"vist": "2026-12-31",
 "primer": "2026-12-30",
 "_font_nom": "PLACSP",
 "motiu": "El títol parla de seguretat contra incendis"
@@ -2516,7 +2518,7 @@
 "tc": "Subministraments",
 "proc": "",
 "_act": "2026-12-16T17:09:10",
-"vist": "2026-12-30",
+"vist": "2026-12-31",
 "primer": "2026-12-30",
 "_font_nom": "PLACSP",
 "motiu": "El títol parla de seguretat contra incendis"
@@ -2543,7 +2545,7 @@
 "tc": "Obres",
 "proc": "",
 "_act": "2026-12-21T13:32:33",
-"vist": "2026-12-30",
+"vist": "2026-12-31",
 "primer": "2026-12-30",
 "_font_nom": "PLACSP",
 "motiu": "El títol parla de seguretat contra incendis"
@@ -2571,7 +2573,7 @@
 "motiu": "El títol parla de seguretat contra incendis",
 "url": "https://ted.europa.eu/es/notice/-/detail/850158-2026",
 "exp": "850158-2026",
-"vist": "2026-12-30",
+"vist": "2026-12-31",
 "primer": "2026-12-13",
 "_font_nom": "TED"
 },
@@ -2599,7 +2601,7 @@
 "tc": "Serveis",
 "proc": "",
 "_act": "2026-12-23T15:42:43",
-"vist": "2026-12-30",
+"vist": "2026-12-31",
 "primer": "2026-12-30",
 "_font_nom": "PLACSP",
 "motiu": "El títol parla de seguretat contra incendis"
@@ -2631,7 +2633,7 @@
 "tc": "Obres",
 "proc": "",
 "_act": "2026-12-22T14:16:04",
-"vist": "2026-12-30",
+"vist": "2026-12-31",
 "primer": "2026-12-30",
 "_font_nom": "PLACSP",
 "motiu": "El títol parla de seguretat contra incendis"
@@ -2661,7 +2663,7 @@
 "tc": "Serveis",
 "proc": "Obert",
 "motiu": "Material propi d'extinció d'incendis",
-"vist": "2026-12-30",
+"vist": "2026-12-31",
 "primer": "2026-12-13",
 "_font_nom": "PSCP"
 },
@@ -2690,7 +2692,7 @@
 "tc": "Serveis",
 "proc": "",
 "_act": "2026-12-23T11:22:51",
-"vist": "2026-12-30",
+"vist": "2026-12-31",
 "primer": "2026-12-30",
 "_font_nom": "PLACSP",
 "motiu": "Material propi d'extinció d'incendis"
@@ -2720,7 +2722,7 @@
 "tc": "Obres",
 "proc": "Obert",
 "motiu": "El títol parla de seguretat contra incendis",
-"vist": "2026-12-30",
+"vist": "2026-12-31",
 "primer": "2026-12-30",
 "_font_nom": "PSCP"
 },
@@ -2752,7 +2754,7 @@
 "tc": "Serveis",
 "proc": "",
 "_act": "2026-12-23T10:37:14",
-"vist": "2026-12-30",
+"vist": "2026-12-31",
 "primer": "2026-12-30",
 "_font_nom": "PLACSP",
 "motiu": "El títol parla de seguretat contra incendis"
@@ -2779,7 +2781,7 @@
 "tc": "Serveis",
 "proc": "",
 "_act": "2026-12-28T12:46:56",
-"vist": "2026-12-30",
+"vist": "2026-12-31",
 "primer": "2026-12-30",
 "_font_nom": "PLACSP",
 "motiu": "El títol parla de seguretat contra incendis"
@@ -2810,7 +2812,7 @@
 "tc": "Serveis",
 "proc": "Obert",
 "motiu": "El títol parla de seguretat contra incendis",
-"vist": "2026-12-30",
+"vist": "2026-12-31",
 "primer": "2026-12-21",
 "_font_nom": "PSCP"
 },
@@ -2838,7 +2840,7 @@
 "tc": "Obres",
 "proc": "",
 "_act": "2026-12-17T16:07:46",
-"vist": "2026-12-30",
+"vist": "2026-12-31",
 "primer": "2026-12-30",
 "_font_nom": "PLACSP",
 "motiu": "El títol parla de seguretat contra incendis"
@@ -2869,7 +2871,7 @@
 "tc": "Serveis",
 "proc": "",
 "_act": "2026-12-29T12:58:39",
-"vist": "2026-12-30",
+"vist": "2026-12-31",
 "primer": "2026-12-30",
 "_font_nom": "PLACSP",
 "motiu": "El títol parla de seguretat contra incendis"
@@ -2896,7 +2898,7 @@
 "tc": "Subministraments",
 "proc": "",
 "_act": "2026-12-21T14:08:27",
-"vist": "2026-12-30",
+"vist": "2026-12-31",
 "primer": "2026-12-30",
 "_font_nom": "PLACSP",
 "motiu": "Material propi d'extinció d'incendis"
@@ -2934,7 +2936,7 @@
 "motiu": "Inclou el codi CPV 50413200",
 "url": "https://ted.europa.eu/es/notice/-/detail/878150-2026",
 "exp": "878150-2026",
-"vist": "2026-12-30",
+"vist": "2026-12-31",
 "primer": "2026-12-17",
 "_font_nom": "TED"
 },
@@ -2959,7 +2961,7 @@
 "motiu": "Material propi d'extinció d'incendis",
 "url": "https://ted.europa.eu/es/notice/-/detail/897772-2026",
 "exp": "897772-2026",
-"vist": "2026-12-30",
+"vist": "2026-12-31",
 "primer": "2026-12-23",
 "_font_nom": "TED"
 },
@@ -2993,7 +2995,7 @@
 "proc": "",
 "motiu": "El títol parla de seguretat contra incendis",
 "_act": "2026-12-30T08:46:19",
-"vist": "2026-12-30",
+"vist": "2026-12-31",
 "primer": "2026-12-30",
 "_font_nom": "PLACSP"
 },
@@ -3023,7 +3025,7 @@
 "motiu": "El títol parla de seguretat contra incendis",
 "url": "https://ted.europa.eu/es/notice/-/detail/851297-2026",
 "exp": "851297-2026",
-"vist": "2026-12-30",
+"vist": "2026-12-31",
 "primer": "2026-12-13",
 "_font_nom": "TED"
 },
@@ -3050,7 +3052,7 @@
 "motiu": "El títol parla de seguretat contra incendis",
 "url": "https://ted.europa.eu/es/notice/-/detail/873273-2026",
 "exp": "873273-2026",
-"vist": "2026-12-30",
+"vist": "2026-12-31",
 "primer": "2026-12-16",
 "_font_nom": "TED"
 },
@@ -3079,7 +3081,7 @@
 "proc": "",
 "motiu": "El títol parla de seguretat contra incendis",
 "_act": "2026-12-30T13:38:09",
-"vist": "2026-12-30",
+"vist": "2026-12-31",
 "primer": "2026-12-30",
 "_font_nom": "PLACSP"
 },
@@ -3107,7 +3109,7 @@
 "tc": "Subministraments",
 "proc": "Obert",
 "motiu": "El títol parla de seguretat contra incendis",
-"vist": "2026-12-30",
+"vist": "2026-12-31",
 "primer": "2026-12-21",
 "_font_nom": "PSCP"
 },
@@ -3135,7 +3137,7 @@
 "tc": "Subministraments",
 "proc": "",
 "_act": "2026-12-29T13:20:41",
-"vist": "2026-12-30",
+"vist": "2026-12-31",
 "primer": "2026-12-30",
 "_font_nom": "PLACSP",
 "motiu": "El títol parla de seguretat contra incendis"
@@ -3167,7 +3169,7 @@
 "tc": "Serveis",
 "proc": "",
 "_act": "2026-12-15T07:57:01",
-"vist": "2026-12-30",
+"vist": "2026-12-31",
 "primer": "2026-12-30",
 "_font_nom": "PLACSP",
 "motiu": "El títol parla de seguretat contra incendis"
@@ -3200,7 +3202,7 @@
 "tc": "Subministraments",
 "proc": "",
 "_act": "2026-12-14T10:28:25",
-"vist": "2026-12-30",
+"vist": "2026-12-31",
 "primer": "2026-12-30",
 "_font_nom": "PLACSP",
 "motiu": "Codi CPV principal 35111400"
@@ -3229,7 +3231,7 @@
 "tc": "Subministraments",
 "proc": "",
 "_act": "2026-12-22T16:10:50",
-"vist": "2026-12-30",
+"vist": "2026-12-31",
 "primer": "2026-12-30",
 "_font_nom": "PLACSP",
 "motiu": "El títol parla de seguretat contra incendis"
@@ -3259,7 +3261,7 @@
 "tc": "Obres",
 "proc": "",
 "_act": "2026-12-17T12:56:45",
-"vist": "2026-12-30",
+"vist": "2026-12-31",
 "primer": "2026-12-30",
 "_font_nom": "PLACSP",
 "motiu": "El títol parla de seguretat contra incendis"
@@ -3287,7 +3289,7 @@
 "motiu": "El títol parla de seguretat contra incendis",
 "url": "https://ted.europa.eu/es/notice/-/detail/884986-2026",
 "exp": "884986-2026",
-"vist": "2026-12-30",
+"vist": "2026-12-31",
 "primer": "2026-12-21",
 "_font_nom": "TED"
 },
@@ -3319,7 +3321,7 @@
 "tc": "Obres",
 "proc": "Obert simplificat",
 "motiu": "El títol parla de seguretat contra incendis",
-"vist": "2026-12-30",
+"vist": "2026-12-31",
 "primer": "2026-12-29",
 "_font_nom": "PSCP"
 },
@@ -3346,9 +3348,38 @@
 "motiu": "El títol parla de seguretat contra incendis",
 "url": "https://ted.europa.eu/es/notice/-/detail/908018-2026",
 "exp": "908018-2026",
-"vist": "2026-12-30",
+"vist": "2026-12-31",
 "primer": "2026-12-30",
 "_font_nom": "TED"
+},
+{
+"id": "placsp-a21171743",
+"tip": "Licitació pública",
+"tit": "Suministro de mascarillas desechables de protección respiratoria dual EPI Categoría III: FFP2 (Y PS CLASE I IIR) Y FFP3 y (PS CLASE I TIPO IIR) para el Hospital Universitario 12 de Octubre",
+"org": "Hospital Universitario 12 de Octubre",
+"amb": "Estat",
+"tem": [
+"Equipament de bombers i EPI"
+],
+"dest": [
+"Fabricants i distribuïdors"
+],
+"imp": 110185.0,
+"pub": "2026-12-21",
+"tanca": "2027-01-18T13:30",
+"font": "PLACSP",
+"cpv": [
+"33140000"
+],
+"url": "https://contratos-publicos.comunidad.madrid/contrato-publico/suministro-mascarillas-desechables-proteccion-respiratoria-dual-epi-categoria-1",
+"exp": "2027-0-01",
+"tc": "Subministraments",
+"proc": "",
+"motiu": "Material propi d'extinció d'incendis",
+"_act": "2026-12-30T13:41:20",
+"vist": "2026-12-31",
+"primer": "2026-12-31",
+"_font_nom": "PLACSP"
 },
 {
 "id": "pscp-a8e0996f-4e97-4214-ba84-4d647afcbc88",
@@ -3373,7 +3404,7 @@
 "tc": "Obres",
 "proc": "Obert simplificat",
 "motiu": "El títol parla de seguretat contra incendis",
-"vist": "2026-12-30",
+"vist": "2026-12-31",
 "primer": "2026-12-30",
 "_font_nom": "PSCP"
 },
@@ -3400,7 +3431,7 @@
 "proc": "",
 "motiu": "El títol parla de seguretat contra incendis",
 "_act": "2026-12-30T19:46:02",
-"vist": "2026-12-30",
+"vist": "2026-12-31",
 "primer": "2026-12-30",
 "_font_nom": "PLACSP"
 },
@@ -3430,7 +3461,7 @@
 "proc": "",
 "motiu": "El títol parla de seguretat contra incendis",
 "_act": "2026-12-30T09:12:03",
-"vist": "2026-12-30",
+"vist": "2026-12-31",
 "primer": "2026-12-30",
 "_font_nom": "PLACSP"
 },
@@ -3459,7 +3490,7 @@
 "motiu": "Inclou el codi CPV 50413200",
 "url": "https://ted.europa.eu/es/notice/-/detail/796607-2026",
 "exp": "796607-2026",
-"vist": "2026-12-30",
+"vist": "2026-12-31",
 "primer": "2026-12-13",
 "_font_nom": "TED"
 },
@@ -3486,7 +3517,7 @@
 "motiu": "El títol parla de seguretat contra incendis",
 "url": "https://ted.europa.eu/es/notice/-/detail/863918-2026",
 "exp": "863918-2026",
-"vist": "2026-12-30",
+"vist": "2026-12-31",
 "primer": "2026-12-30",
 "_font_nom": "TED"
 },
@@ -3514,7 +3545,7 @@
 "motiu": "El títol parla de seguretat contra incendis",
 "url": "https://ted.europa.eu/es/notice/-/detail/893139-2026",
 "exp": "893139-2026",
-"vist": "2026-12-30",
+"vist": "2026-12-31",
 "primer": "2026-12-22",
 "_font_nom": "TED"
 },
@@ -3544,7 +3575,7 @@
 "motiu": "Inclou el codi CPV 50413200",
 "url": "https://ted.europa.eu/es/notice/-/detail/897199-2026",
 "exp": "897199-2026",
-"vist": "2026-12-30",
+"vist": "2026-12-31",
 "primer": "2026-12-23",
 "_font_nom": "TED"
 },
@@ -3574,7 +3605,7 @@
 "tc": "Obres",
 "proc": "",
 "_act": "2026-12-29T10:20:59",
-"vist": "2026-12-30",
+"vist": "2026-12-31",
 "primer": "2026-12-30",
 "_font_nom": "PLACSP",
 "motiu": "El títol parla de seguretat contra incendis"
@@ -3604,7 +3635,7 @@
 "tc": "Subministraments",
 "proc": "Obert",
 "motiu": "El títol parla de seguretat contra incendis",
-"vist": "2026-12-30",
+"vist": "2026-12-31",
 "primer": "2026-12-24",
 "_font_nom": "PSCP"
 },
@@ -3633,7 +3664,7 @@
 "tc": "Obres",
 "proc": "Obert",
 "motiu": "Inclou: Instal·lacions mecàniques, elèctriques, especials, control, comunicacions, protecció contra incendis, sanejament i fontaneria, proves, posada en servei i legali",
-"vist": "2026-12-30",
+"vist": "2026-12-31",
 "primer": "2026-12-30",
 "_font_nom": "PSCP"
 },
@@ -3661,7 +3692,7 @@
 "tc": "Serveis",
 "proc": "Obert",
 "motiu": "Inclou: MANT.INSTA.PROTECCIÓ CONTRA INCENDIS",
-"vist": "2026-12-30",
+"vist": "2026-12-31",
 "primer": "2026-12-30",
 "_font_nom": "PSCP"
 },
@@ -3693,7 +3724,7 @@
 "tc": "Serveis",
 "proc": "",
 "_act": "2026-12-24T08:49:52",
-"vist": "2026-12-30",
+"vist": "2026-12-31",
 "primer": "2026-12-30",
 "_font_nom": "PLACSP",
 "motiu": "El títol parla de seguretat contra incendis"
@@ -3722,7 +3753,7 @@
 "tc": "Serveis",
 "proc": "",
 "_act": "2026-12-23T13:13:29",
-"vist": "2026-12-30",
+"vist": "2026-12-31",
 "primer": "2026-12-30",
 "_font_nom": "PLACSP",
 "motiu": "El títol parla de seguretat contra incendis"
@@ -3757,7 +3788,7 @@
 "motiu": "Inclou el codi CPV 50413200",
 "url": "https://ted.europa.eu/es/notice/-/detail/900549-2026",
 "exp": "900549-2026",
-"vist": "2026-12-30",
+"vist": "2026-12-31",
 "primer": "2026-12-24",
 "_font_nom": "TED"
 },
@@ -3785,7 +3816,7 @@
 "motiu": "Material propi d'extinció d'incendis",
 "url": "https://ted.europa.eu/es/notice/-/detail/903053-2026",
 "exp": "903053-2026",
-"vist": "2026-12-30",
+"vist": "2026-12-31",
 "primer": "2026-12-24",
 "_font_nom": "TED"
 },
@@ -3814,7 +3845,7 @@
 "tc": "Subministraments",
 "proc": "",
 "_act": "2026-12-24T13:30:13",
-"vist": "2026-12-30",
+"vist": "2026-12-31",
 "primer": "2026-12-30",
 "_font_nom": "PLACSP",
 "motiu": "Material propi d'extinció d'incendis"
@@ -3845,7 +3876,7 @@
 "proc": "",
 "motiu": "El títol parla de seguretat contra incendis",
 "_act": "2026-12-30T11:20:53",
-"vist": "2026-12-30",
+"vist": "2026-12-31",
 "primer": "2026-12-30",
 "_font_nom": "PLACSP"
 },
@@ -3874,7 +3905,7 @@
 "tc": "Obres",
 "proc": "",
 "_act": "2026-12-16T12:45:32",
-"vist": "2026-12-30",
+"vist": "2026-12-31",
 "primer": "2026-12-30",
 "_font_nom": "PLACSP",
 "motiu": "El títol parla de seguretat contra incendis"
@@ -3904,7 +3935,7 @@
 "proc": "",
 "motiu": "El títol parla de seguretat contra incendis",
 "_act": "2026-12-30T14:26:01",
-"vist": "2026-12-30",
+"vist": "2026-12-31",
 "primer": "2026-12-30",
 "_font_nom": "PLACSP"
 },
@@ -3932,7 +3963,7 @@
 "motiu": "Inclou el codi CPV 50413200",
 "url": "https://ted.europa.eu/es/notice/-/detail/874366-2026",
 "exp": "874366-2026",
-"vist": "2026-12-30",
+"vist": "2026-12-31",
 "primer": "2026-12-16",
 "_font_nom": "TED"
 },
@@ -3961,7 +3992,7 @@
 "tc": "Serveis",
 "proc": "Obert",
 "motiu": "Inclou: Manteniment instal·lacions contra incendis",
-"vist": "2026-12-30",
+"vist": "2026-12-31",
 "primer": "2026-12-18",
 "_font_nom": "PSCP"
 },
@@ -3990,7 +4021,7 @@
 "tc": "Serveis",
 "proc": "",
 "_act": "2026-12-29T14:04:13",
-"vist": "2026-12-30",
+"vist": "2026-12-31",
 "primer": "2026-12-30",
 "_font_nom": "PLACSP",
 "motiu": "El títol parla de seguretat contra incendis"
@@ -4021,7 +4052,7 @@
 "motiu": "El títol parla de seguretat contra incendis",
 "url": "https://ted.europa.eu/es/notice/-/detail/905920-2026",
 "exp": "905920-2026",
-"vist": "2026-12-30",
+"vist": "2026-12-31",
 "primer": "2026-12-29",
 "_font_nom": "TED"
 },
@@ -4049,7 +4080,7 @@
 "motiu": "El títol parla de seguretat contra incendis",
 "url": "https://ted.europa.eu/es/notice/-/detail/906063-2026",
 "exp": "906063-2026",
-"vist": "2026-12-30",
+"vist": "2026-12-31",
 "primer": "2026-12-30",
 "_font_nom": "TED"
 },
@@ -4087,7 +4118,7 @@
 "motiu": "Inclou el codi CPV 50413200",
 "url": "https://ted.europa.eu/es/notice/-/detail/906982-2026",
 "exp": "906982-2026",
-"vist": "2026-12-30",
+"vist": "2026-12-31",
 "primer": "2026-12-29",
 "_font_nom": "TED"
 },
@@ -4114,7 +4145,7 @@
 "motiu": "Codi CPV principal 34144210",
 "url": "https://ted.europa.eu/es/notice/-/detail/907048-2026",
 "exp": "907048-2026",
-"vist": "2026-12-30",
+"vist": "2026-12-31",
 "primer": "2026-12-29",
 "_font_nom": "TED"
 },
@@ -4142,7 +4173,7 @@
 "motiu": "El títol parla de seguretat contra incendis",
 "url": "https://ted.europa.eu/es/notice/-/detail/906132-2026",
 "exp": "906132-2026",
-"vist": "2026-12-30",
+"vist": "2026-12-31",
 "primer": "2026-12-29",
 "_font_nom": "TED"
 },
@@ -4173,8 +4204,35 @@
 "motiu": "El títol parla de seguretat contra incendis",
 "url": "https://ted.europa.eu/es/notice/-/detail/906213-2026",
 "exp": "906213-2026",
-"vist": "2026-12-30",
+"vist": "2026-12-31",
 "primer": "2026-12-29",
+"_font_nom": "TED"
+},
+{
+"id": "ted-912365-2026",
+"tip": "Licitació pública",
+"tit": "Servicios de mantenimiento preventivo y correctivo de equipos y sistemas de protección contra incendios en inmuebles de la Diputación Provincial de Burgos",
+"org": "Junta de Gobierno de la Diputación Provincial de Burgos",
+"amb": "Estat",
+"pais": "ESP",
+"tem": [
+"Manteniment i inspecció (RIPCI)"
+],
+"dest": [
+"Instal·ladores i mantenidores"
+],
+"imp": null,
+"pub": "2026-12-31",
+"tanca": "2027-01-28",
+"font": "TED",
+"cpv": [
+"50413200"
+],
+"motiu": "El títol parla de seguretat contra incendis",
+"url": "https://ted.europa.eu/es/notice/-/detail/912365-2026",
+"exp": "912365-2026",
+"vist": "2026-12-31",
+"primer": "2026-12-31",
 "_font_nom": "TED"
 },
 {
@@ -4203,8 +4261,35 @@
 "motiu": "Inclou: Servicios de reparación y mantenimiento de instalaciones contra incendios",
 "url": "https://ted.europa.eu/es/notice/-/detail/888179-2026",
 "exp": "888179-2026",
-"vist": "2026-12-30",
+"vist": "2026-12-31",
 "primer": "2026-12-21",
+"_font_nom": "TED"
+},
+{
+"id": "ted-912903-2026",
+"tip": "Licitació pública",
+"tit": "Servicio de mantenimiento de las instalaciones contra incendios en las dependencias de la Diputación de Sevilla.",
+"org": "Presidencia de la Diputación Provincial de Sevilla",
+"amb": "Estat",
+"pais": "ESP",
+"tem": [
+"Manteniment i inspecció (RIPCI)"
+],
+"dest": [
+"Instal·ladores i mantenidores"
+],
+"imp": null,
+"pub": "2026-12-31",
+"tanca": "2027-02-05",
+"font": "TED",
+"cpv": [
+"50413200"
+],
+"motiu": "El títol parla de seguretat contra incendis",
+"url": "https://ted.europa.eu/es/notice/-/detail/912903-2026",
+"exp": "912903-2026",
+"vist": "2026-12-31",
+"primer": "2026-12-31",
 "_font_nom": "TED"
 },
 {
@@ -4234,7 +4319,7 @@
 "motiu": "El títol parla de seguretat contra incendis",
 "url": "https://ted.europa.eu/es/notice/-/detail/900166-2026",
 "exp": "900166-2026",
-"vist": "2026-12-30",
+"vist": "2026-12-31",
 "primer": "2026-12-24",
 "_font_nom": "TED"
 },
@@ -4264,7 +4349,7 @@
 "tc": "Serveis",
 "proc": "Restringit",
 "motiu": "Inclou: Categoria 8: Manteniment de sistemes de detecció i extinció d’incendis",
-"vist": "2026-12-30",
+"vist": "2026-12-31",
 "primer": "2026-12-30",
 "_font_nom": "PSCP"
 },
@@ -4292,7 +4377,7 @@
 "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-03-D5-06",
 "exp": "HORIZON-CL5-2027-03-D5-06",
 "tc": "Convocatòria europea",
-"vist": "2026-12-30",
+"vist": "2026-12-31",
 "primer": "2026-12-13",
 "_font_nom": "F&T (programes UE)",
 "motiu": "El títol parla de seguretat contra incendis"
