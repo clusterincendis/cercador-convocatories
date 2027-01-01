@@ -1,8 +1,8 @@
 {
- "execucio": "2026-12-31T07:51:05+00:00",
+ "execucio": "2027-01-01T07:51:21+00:00",
  "fonts": {
   "PSCP": {
-   "rebuts": 2509,
+   "rebuts": 2549,
    "mostra": [
     {
      "id_intern": "00740600-0cc1-4450-b0fc-e04b1b9299fb",
@@ -45,7 +45,7 @@
     }
    ],
    "inspeccions": {
-    "consultades": 9,
+    "consultades": 10,
     "errors": 0
    }
   },
@@ -56,7 +56,7 @@
    "error": "URLError(TimeoutError('timed out'))"
   },
   "TED": {
-   "consulta": "(classification-cpv IN (50413200 51700000 35111* 316251* 316252* 45343* 45312100 4448* 71317100 3414421* 44221220 31518200 2495121* 2495122* 39525400 752511*) OR notice-title ~ \"incendios\" OR notice-title ~ \"incendis\" OR notice-title ~ \"incendie\" OR notice-title ~ \"incêndio\" OR notice-title ~ \"incêndios\" OR notice-title ~ \"autoprotección\") AND buyer-country IN (ESP AND PRT FRA) AND publication-date>=20261101",
+   "consulta": "(classification-cpv IN (50413200 51700000 35111* 316251* 316252* 45343* 45312100 4448* 71317100 3414421* 44221220 31518200 2495121* 2495122* 39525400 752511*) OR notice-title ~ \"incendios\" OR notice-title ~ \"incendis\" OR notice-title ~ \"incendie\" OR notice-title ~ \"incêndio\" OR notice-title ~ \"incêndios\" OR notice-title ~ \"autoprotección\") AND buyer-country IN (ESP AND PRT FRA) AND publication-date>=20261102",
    "rebuts": 525,
    "mostra": [
     {
@@ -357,11 +357,11 @@
      }
     }
    ],
-   "consulta_control": "(classification-cpv IN (71630000 71631* 71632* 71730000) OR FT ~ \"organismo de control\" OR FT ~ \"organisme de control\" OR FT ~ \"inspecciones reglamentarias\" OR FT ~ \"inspeccions reglamentàries\" OR FT ~ \"inspecciones periódicas\" OR FT ~ \"vérifications périodiques\") AND (FT ~ \"incendios\" OR FT ~ \"incendis\" OR FT ~ \"incendie\" OR FT ~ \"incêndio\") AND buyer-country IN (ESP) AND publication-date>=20261101",
+   "consulta_control": "(classification-cpv IN (71630000 71631* 71632* 71730000) OR FT ~ \"organismo de control\" OR FT ~ \"organisme de control\" OR FT ~ \"inspecciones reglamentarias\" OR FT ~ \"inspeccions reglamentàries\" OR FT ~ \"inspecciones periódicas\" OR FT ~ \"vérifications périodiques\") AND (FT ~ \"incendios\" OR FT ~ \"incendis\" OR FT ~ \"incendie\" OR FT ~ \"incêndio\") AND buyer-country IN (ESP) AND publication-date>=20261102",
    "rebuts_control": 0
   },
   "BDNS": {
-   "rebuts": 34,
+   "rebuts": 35,
    "mostra": [
     {
      "id": 1149848,
@@ -376,12 +376,12 @@
      "codigoInvente": null
     },
     {
-     "id": 1153400,
+     "id": 1154933,
      "mrr": false,
-     "numeroConvocatoria": "951839",
-     "descripcion": "Subvención nominativa a favor de la Fundació d'ADF del Vallès Occidental, para financiar las actuaciones de prevención activa y pasiva de los incendios forestales de la Comarca.",
-     "descripcionLeng": "Subvenció nominativa a favor de la Fundació d'ADF del Vallès Ocidental per financar actuacions de prevenció activa i passiva dels incendis forestals de la Comarca.",
-     "fechaRecepcion": "2026-12-24",
+     "numeroConvocatoria": "953372",
+     "descripcion": "Ampliación de la subvención nominativa concedida a favor de la Federación de Agrupaciones de Defensa Forestal del Vallès Occidental, destinada a financiar las actuaciones de prevención activa y pasiva de los incendios forestales en la comarca",
+     "descripcionLeng": "Ampliació de la subvenció nominativa concedida a favor de la Federació d'Agrupacions de Defensa Forestal del Vallès Occidental, destinada a finançar les actuacions de prevenció activa i passiva dels incendis forestals a la comarca",
+     "fechaRecepcion": "2026-12-31",
      "nivel1": "LOCAL",
      "nivel2": "CONSELL COMARCAL DE VALLÈS OCCIDENTAL",
      "nivel3": "CONSELL COMARCAL DE VALLÈS OCCIDENTAL",
@@ -485,9 +485,9 @@
   },
   "PLACSP": {
    "fitxers": 4,
-   "expedients": 1235,
+   "expedients": 1016,
    "errors": [],
-   "segons": 150,
+   "segons": 84,
    "trams_pendents": []
   }
  }
